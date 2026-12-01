@@ -1,20 +1,32 @@
 """
 Run the Zircon RFID read test on one or more boards through J-Link RTT and save each run's log.
 
-  python analysis/zircon_run.py <name> <rounds> L=19031 R=19032 [--start 1]
+  python analysis/zircon_run.py <name> <rounds> L=19031:50128329 R=19032:51018004 [--start 1] [--attempts 3]
 
-Each board needs a J-Link session with an RTT telnet port, e.g. (keeps running in the background):
-  JLink.exe -USB <SN> -device nRF54L15_M33 -if SWD -speed 4000 -autoconnect 1 -RTTTelnetPort 19031 -NoGui 1
+Each board is <side>=<RTT telnet port>:<J-Link serial>. The script opens its own J-Link Commander session per
+board (close RTT Viewer first) and closes them at the end. "<side>=<port>" alone uses an RTT session that is
+already running and cannot recover that board.
 
 Every round starts all boards at the same time and waits until all of them finish. The menu answers are the
 lib_aislecorner settings: internal PA, 25 dBm, US, hop all channels, dense reader, Q=2, 120 s, RX gain and
 RSSI calibration unchanged, no EPC filter, auto-sweep ANT1->ANT4 with the default 30 s dwell.
-Logs: <name>_<side>_R<n>.txt in the project root (the board output, with the keys sent marked "  < x").
+
+Recovery: the left board's RTT control block sometimes gets corrupted while the nRF talks to the QM100 (garbage
+read pointer, no more output). If any board fails, the boards still reading are stopped early (any key), every
+board that is not back at the main menu is reset through J-Link and its RTT session reopened, and the whole round
+is repeated (up to --attempts times), so the boards always run together. A reader that runs but reads nothing
+on an antenna (the QM100 stall, cleared only by a power cycle) stops the script.
+
+Logs: <name>_<side>_R<n>.txt in the project root (the board output, with the keys sent marked "  < x");
+failed attempts are kept as <name>_<side>_R<n>_fail<k>.txt.
 """
-import os, socket, sys, threading, time
+import os, re, socket, subprocess, sys, tempfile, threading, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+JLINK = r"C:\Program Files\SEGGER\JLink_V994\JLink.exe"
+DEVICE = ["-device", "nRF54L15_M33", "-if", "SWD", "-speed", "4000", "-autoconnect", "1", "-NoGui", "1"]
 ENTER = "\r"
+SUMMARY = re.compile(r"sweep reads A1-A4 = (\d+)/(\d+)/(\d+)/(\d+) \(total (\d+)\)")
 # (text that must appear after the previous answer, keys to send, needs Enter)
 STEPS = [
     ("rails UP", None, False),                  # after the main-menu "1"
@@ -34,13 +46,64 @@ STEPS = [
 ]
 
 
+def log(msg):
+    print(f"{time.strftime('%H:%M:%S')} {msg}", flush=True)
+
+
 class Board:
-    def __init__(self, side, port):
-        self.side, self.port = side, port
-        self.s = socket.create_connection(("127.0.0.1", port), timeout=5); self.s.settimeout(0.2)
+    def __init__(self, side, port, sn=None):
+        self.side, self.port, self.sn = side, port, sn
+        self.proc, self.s, self.alive = None, None, False
         self.text, self.log, self.lock = "", [], threading.Lock()
-        self.alive = True
+
+    # ---- J-Link session ----
+    def open(self):
+        if self.sn:
+            self.proc = subprocess.Popen([JLINK, "-USB", self.sn, *DEVICE, "-RTTTelnetPort", str(self.port)],
+                                         stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        t0 = time.time()
+        while True:
+            try:
+                self.s = socket.create_connection(("127.0.0.1", self.port), timeout=2); break
+            except OSError:
+                if time.time() - t0 > 25: raise RuntimeError(f"{self.side}: no RTT server on {self.port}")
+                time.sleep(0.5)
+        self.s.settimeout(0.2); self.alive = True
         threading.Thread(target=self._rx, daemon=True).start()
+
+    def close(self):
+        self.alive = False
+        try: self.s.close()
+        except Exception: pass
+        if self.proc:
+            self.proc.kill(); self.proc.wait(); self.proc = None
+            time.sleep(1)
+
+    def jlink_cmd(self, *cmds):
+        f = tempfile.NamedTemporaryFile("w", suffix=".jlink", delete=False)
+        f.write("\n".join(["connect", *cmds, "exit"]) + "\n"); f.close()
+        out = subprocess.run([JLINK, "-USB", self.sn, *DEVICE, "-CommandFile", f.name],
+                             capture_output=True, text=True, timeout=60).stdout
+        os.unlink(f.name)
+        return out
+
+    def reset(self):
+        """Reset the board through J-Link and reopen RTT (a session open across a reset goes stale)."""
+        self.close()
+        self.jlink_cmd("r", "g")
+        time.sleep(1.5)
+        self.open()
+        self.drain()
+        with self.lock:
+            ok = "Quit:" in self.text[-300:]
+        return ok
+
+    def drain(self, quiet=2.0, limit=30):
+        """Wait until no output arrives for `quiet` s (J-Link replays buffered output to a new client)."""
+        t0 = time.time()
+        while time.time() - t0 < limit:
+            n = len(self.text); time.sleep(quiet)
+            if n == len(self.text): return
 
     def _rx(self):
         while self.alive:
@@ -55,23 +118,26 @@ class Board:
             with self.lock:
                 self.text += t; self.log.append(t)
 
+    # ---- menu driving ----
     def send(self, keys):
         self.s.sendall(keys.encode())
         with self.lock:
             self.log.append(f"\n  < {keys.strip() or '<Enter>'}\n")
 
-    def wait_for(self, needle, since, timeout):
-        """Wait until `needle` shows up in the output received after position `since`; returns its end."""
+    def wait_for(self, needle, since, timeout, abort=None):
+        """Wait until `needle` shows up in the output received after `since`; returns its end, -1 on timeout,
+        -2 if `abort` is set first."""
         t0 = time.time()
         while time.time() - t0 < timeout:
             with self.lock:
                 i = self.text.find(needle, since)
             if i >= 0: return i + len(needle)
+            if abort is not None and abort.is_set(): return -2
             time.sleep(0.05)
         return -1
 
     def wait_prompt(self, since, timeout=5):
-        """After a prompt's title, wait for the line that asks for input (ends with ':' and no newline yet)."""
+        """After a prompt's title, wait for the line that asks for input."""
         t0 = time.time()
         while time.time() - t0 < timeout:
             with self.lock:
@@ -83,74 +149,124 @@ class Board:
         return False
 
 
-def run_one(b, name, n, results):
-    """Drive one run on board b; save the log; results[side] = (ok, message)."""
+def run_one(b, abort, res):
+    """Drive one run on board b. res[side] = dict(ok, state, msg, text). state: 'menu' when the board ended
+    back at the main menu, 'unknown' otherwise."""
     with b.lock:
         b.text, b.log = "", []
     b.send("1")
-    pos = 0
+    pos, r = 0, dict(ok=False, state="unknown", msg="")
     for i, (needle, keys, enter) in enumerate(STEPS):
-        timeout = 30 if i <= 1 else 15   # firmware download comes before the TX power question
-        p = b.wait_for(needle, pos, timeout)
+        p = b.wait_for(needle, pos, 30 if i <= 1 else 15, abort)
         if p < 0:
-            results[b.side] = (False, f"stuck waiting for '{needle}'"); break
+            r["msg"] = "aborted (other board failed)" if p == -2 else f"stuck waiting for '{needle}'"
+            abort.set(); break
         pos = p
         if keys is None: continue
         if not b.wait_prompt(pos):
-            results[b.side] = (False, f"no input prompt after '{needle}'"); break
+            r["msg"] = f"no input prompt after '{needle}'"; abort.set(); break
         if keys: b.send(keys)
         if enter:
             time.sleep(0.3); b.send(ENTER)
-        # the next question must appear; if it doesn't, the firmware may want an Enter after the key
-        nxt = STEPS[i + 1][0]
-        if b.wait_for(nxt, pos, 4) < 0:
+        if b.wait_for(STEPS[i + 1][0], pos, 4) < 0:
             b.send("\n" if enter else ENTER)
     else:
-        results[b.side] = (True, "reading")
-        p = b.wait_for("rails DOWN", pos, 120 + 60)
-        results[b.side] = (p >= 0, "done" if p >= 0 else "no 'rails DOWN' within 180 s")
-        time.sleep(0.5)
+        # reading: wait for the end; if another board fails meanwhile, stop this one early
+        t0, stopped = time.time(), False
+        while True:
+            p = b.wait_for("rails DOWN", pos, 1)
+            if p >= 0: break
+            if abort.is_set() and not stopped:
+                b.send("x"); stopped = True
+            if time.time() - t0 > 180:
+                r["msg"] = "no 'rails DOWN' within 180 s"; abort.set(); break
+        if p >= 0:
+            # after a reboot J-Link streams raw memory, which can contain the "rails DOWN" string itself: only
+            # trust the end of the run if the firmware's read summary is there too
+            with b.lock:
+                r["state"] = "menu" if SUMMARY.search(b.text, pos) else "unknown"
+            if stopped:
+                r["msg"] = "stopped early (other board failed)"
+            else:
+                time.sleep(0.5)
+                with b.lock:
+                    m = SUMMARY.findall(b.text)
+                if not m:
+                    r["msg"] = "no read summary"; abort.set()
+                else:
+                    a = [int(x) for x in m[-1]]
+                    r["counts"] = a
+                    if 0 in a[:4]:
+                        r["msg"], r["stall"] = f"reader stall: A1-A4 = {a[0]}/{a[1]}/{a[2]}/{a[3]}", True
+                        abort.set()
+                    else:
+                        r["ok"], r["msg"] = True, f"A1-A4 = {a[0]}/{a[1]}/{a[2]}/{a[3]} (total {a[4]})"
+    time.sleep(0.5)
     with b.lock:
-        txt = "".join(b.log)
-    path = os.path.join(ROOT, f"{name}_{b.side}_R{n}.txt")
-    if os.path.exists(path):
-        path = path.replace(".txt", f"_{int(time.time())}.txt")
-    open(path, "w", encoding="utf-8").write(txt)
-    reads = txt.count(" EPC ")
-    summ = [l.strip() for l in txt.split("\n") if "read(s)" in l]
-    results[b.side] = (*results[b.side], os.path.basename(path), reads, summ[-1] if summ else "")
+        r["text"] = "".join(b.log)
+    res[b.side] = r
+
+
+def save(name, side, n, text, suffix=""):
+    path = os.path.join(ROOT, f"{name}_{side}_R{n}{suffix}.txt")
+    k = 1
+    while os.path.exists(path):
+        path = os.path.join(ROOT, f"{name}_{side}_R{n}{suffix}_{k}.txt"); k += 1
+    open(path, "w", encoding="utf-8").write(text)
+    return os.path.basename(path)
 
 
 def main():
     name, rounds = sys.argv[1], int(sys.argv[2])
-    start = int(sys.argv[sys.argv.index("--start") + 1]) if "--start" in sys.argv else 1
+    opt = lambda f, d: sys.argv[sys.argv.index(f) + 1] if f in sys.argv else d
+    start, attempts = int(opt("--start", 1)), int(opt("--attempts", 3))
     # short diagnostic runs: --dur <menu index, 0=10 s 1=30 s 2=60 s 4=120 s>  --dwell <s per antenna, 5-60>
-    for flag, step in (("--dur", "Duration choice"), ("--dwell", "Antenna switch time"),
-                       ("--power", "QM100 TX power")):  # --power <menu index, 1=5 dBm ... 5=25 dBm 6=30 dBm>
-
+    # --power <menu index, 1=5 dBm ... 5=25 dBm 6=30 dBm>
+    for flag, step in (("--dur", "Duration choice"), ("--dwell", "Antenna switch time"), ("--power", "QM100 TX power")):
         if flag in sys.argv:
-            v = sys.argv[sys.argv.index(flag) + 1]
+            v = opt(flag, None)
             STEPS[:] = [(n, v if n == step else k, e) for n, k, e in STEPS]
-    boards = [Board(a.split("=")[0], int(a.split("=")[1])) for a in sys.argv[3:] if "=" in a]
-    # J-Link replays RTT output it buffered while no client was connected: wait until every board is quiet for
-    # 2 s, so that old output does not end up in (or confuse) the first run's log
-    t0 = time.time()
-    while time.time() - t0 < 30:
-        sizes = [len(b.text) for b in boards]; time.sleep(2)
-        if sizes == [len(b.text) for b in boards]: break
-    for n in range(start, start + rounds):
-        print(f"{time.strftime('%H:%M:%S')} round R{n}: starting {', '.join(b.side for b in boards)}", flush=True)
-        results = {}
-        th = [threading.Thread(target=run_one, args=(b, name, n, results)) for b in boards]
-        for t in th: t.start()
-        for t in th: t.join()
+    boards = []
+    for a in sys.argv[3:]:
+        if "=" not in a or a.startswith("-"): continue
+        side, rest = a.split("=")
+        port, _, sn = rest.partition(":")
+        boards.append(Board(side, int(port), sn or None))
+    try:
         for b in boards:
-            r = results[b.side]
-            print(f"   {b.side}: {'OK ' if r[0] else 'FAIL'} {r[1]} -> {r[2]}, {r[3]} reads | {r[4]}", flush=True)
-        if not all(results[b.side][0] for b in boards):
-            print("stopping: a board did not finish cleanly", flush=True); return
-        time.sleep(5)
-    print(f"{time.strftime('%H:%M:%S')} all rounds done", flush=True)
+            b.open()
+        for b in boards:
+            b.drain()
+        for n in range(start, start + rounds):
+            for k in range(1, attempts + 1):
+                log(f"round R{n} attempt {k}: starting {', '.join(b.side for b in boards)}")
+                abort, res = threading.Event(), {}
+                th = [threading.Thread(target=run_one, args=(b, abort, res)) for b in boards]
+                for t in th: t.start()
+                for t in th: t.join()
+                ok = all(res[b.side]["ok"] for b in boards)
+                for b in boards:
+                    r = res[b.side]
+                    f = save(name, b.side, n, r["text"], "" if ok else f"_fail{k}")
+                    log(f"   {b.side}: {'OK  ' if r['ok'] else 'FAIL'} {r['msg']} -> {f}")
+                if ok: break
+                if any(res[b.side].get("stall") for b in boards):
+                    log("stopping: a reader is stalled (0 reads on an antenna); power-cycle that board"); return
+                for b in boards:
+                    if res[b.side]["state"] != "menu":
+                        if not b.sn:
+                            log(f"stopping: {b.side} is not at the menu and has no J-Link serial to reset it"); return
+                        log(f"   {b.side}: resetting through J-Link")
+                        if not b.reset():
+                            log(f"stopping: {b.side} did not come back to the main menu"); return
+                time.sleep(3)
+            else:
+                log(f"stopping: round R{n} failed {attempts} times"); return
+            time.sleep(5)
+        log("all rounds done")
+    finally:
+        for b in boards:
+            b.close()
 
 
 if __name__ == "__main__":

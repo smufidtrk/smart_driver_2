@@ -1,0 +1,9 @@
+
+  < 1
+    QM100 25 dBm: sweep reads A1-A4 = 132/0/0/0 (total 132)
+[pwr] reader rails DOWN
+
+  [1] Run RFID read           [2] Scan Jammer
+  [3] Scan RSSI/channels      [4] Hold CW carrier
+  [5] Peek TX power + RX gain (no changes)
+  [Q] Quit: 
