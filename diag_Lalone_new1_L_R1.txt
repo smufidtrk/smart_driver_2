@@ -1,0 +1,37 @@
+
+  < 1
+*** Booting nRF Connect SDK v3.3.0-ba167d9f3db4 ***
+*** Using Zephyr OS v4.3.99-fd9204a02d52 ***
+[pwr] rails configured, OFF
+
+================================================================
+   TRACKONOMY ZIRCON — RFID-ONLY BRING-UP TEST
+   nRF54L15 + MagicRF QM100 + RFPA0133 PA + SKY13414 4-ANT MUX
+================================================================
+   Console : SEGGER RTT over SWD (J7)
+   Input   : type keys in this RTT terminal (Y / N / digits / any key)
+================================================================
+
+
+  [1] Run RFID read           [2] Scan Jammer
+  [3] Scan RSSI/channels      [4] Hold CW carrier
+  [5] Peek TX power + RX gain (no changes)
+  [Q] Quit: *** Booting nRF Connect SDK v3.3.0-ba167d9f3db4 ***
+*** Using Zephyr OS v4.3.99-fd9204a02d52 ***
+[pwr] rails configured, OFF
+
+================================================================
+   TRACKONOMY ZIRCON — RFID-ONLY BRING-UP TEST
+   nRF54L15 + MagicRF QM100 + RFPA0133 PA + SKY13414 4-ANT MUX
+================================================================
+   Console : SEGGER RTT over SWD (J7)
+   Input   : type keys in this RTT terminal (Y / N / digits / any key)
+================================================================
+
+
+  [1] Run RFID read           [2] Scan Jammer
+  [3] Scan RSSI/channels      [4] Hold CW carrier
+  [5] Peek TX power + RX gain (no changes)
+  [Q] Quit: pGC!���@K���X�P�pG!����pG!����@�0 @�0 @@                         @               @ @      @  @@    @ ��A@����C �C 0 @ !2"# 121���C �!@�*pG!�����������
+������!���
+��("�A	@ǐ

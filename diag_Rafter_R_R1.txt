@@ -1,0 +1,103 @@
+
+  < 1
+1
+[pwr] reader rails UP
+    QM100 firmware download (V1.3.1): 14992 bytes...
+      baud 9600 set failed
+    QM100 firmware download: FAILED
+    Select the TX power SOURCE:
+      [1] QM100 / MagicRF internal PA (choose power in dBm)
+      [2] External RFPA0133 PA via the DAC (QM100 PA disabled)
+    Choice [1/2]: 
+  < 1
+1
+    QM100 TX power:
+      [1] 5 dBm
+      [2] 10 dBm
+      [3] 15 dBm
+      [4] 20 dBm
+      [5] 25 dBm
+      [6] 30 dBm
+    Choice [1-6]: 
+  < 5
+5
+    Region:
+      [0] Europe   (865.100-867.900 MHz)
+      [1] America  (902.250-927.750 MHz)
+    Choice [0/1]: 
+  < 1
+1
+    Frequency:
+      [0] Hop across all channels (normal)
+      [1] Fixed single channel (hopping off)
+    Choice [0/1]: 
+  < 0
+0
+    Reader sensitivity:
+      [0] High sensitivity (longer range)
+      [1] Dense reader (many readers nearby)
+    Choice [0/1]: 
+  < 1
+1
+    Query Q value (Gen2 anti-collision) (0-15) [Enter=4]: 
+  < 2
+2
+  < <Enter>
+
+    Scan duration:
+      [0] 10 s
+      [1] 30 s
+      [2] 60 s
+      [3] 90 s
+      [4] 120 s
+      [5] 150 s
+      [6] 180 s
+      [7] 210 s
+      [8] 240 s
+      [9] 270 s
+      [10] 300 s
+    Duration choice (0-10) [Enter=0]: 
+  < 1
+1
+  < <Enter>
+
+    QM100 setPaPower 25 dBm (req 25, max 30) -> PA_OUT + APC bias
+    [getPaPower raw 0 B]:
+    setPaPower READBACK: no 0xB7 reply
+    [getRevDemodulatorParam raw 0 B]:
+    RX gain: no 0xF1 reply (module default in effect)
+    Change RX gain (mixer/IF gain, also sets LNA gain)? [Y/n]: 
+  < n
+n
+    RSSI calibration: antenna gain 3 dB, coupling -10 dB (currently applied)
+    Change RSSI calibration (antenna gain / coupling)? [Y/n]: 
+  < n
+n
+    Configured: QM100 25 dBm | region=US | mode=dense | Q=2 | freq=hop-all | duration=30 s
+    Filter tags by EPC suffix range? [Y/n]: 
+  < n
+n
+    RFID read mode:
+      [1] Auto-sweep ANT1->2->3->4 (you'll set the per-antenna time next)
+      [2] Select ONE antenna
+    Choice [1/2]: 
+  < 1
+1
+    Antenna switch time (dwell per antenna, 5-60 s) (0-60) [Enter=30]: 
+  < 5
+5
+  < <Enter>
+
+    Sweeping ANT1..ANT4 (~5 s each) for 30 s. Reading (timestamp/EPC/RSSI/ANT)...
+    Press any key to stop early.
+    [temp] nRF die-temp 29.00 C
+    [temp] nRF die-temp 29.00 C
+    [temp] nRF die-temp 29.00 C
+    [temp] nRF die-temp 29.00 C
+    QM100 25 dBm: sweep reads A1-A4 = 0/0/0/0 (total 0)
+[pwr] reader rails DOWN
+
+  [1] Run RFID read           [2] Scan Jammer
+  [3] Scan RSSI/channels      [4] Hold CW carrier
+  [5] Peek TX power + RX gain (no changes)
+  [Q] Quit: 

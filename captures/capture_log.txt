@@ -1,0 +1,36 @@
+09:54:07 capture started, name 'run'
+09:54:07 connected to J-Link RTT
+09:58:05 J-Link RTT connection lost (closed); reconnecting
+09:58:09 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+09:58:16 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+09:58:23 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+09:58:30 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+09:58:37 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+09:58:44 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+09:58:51 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+09:58:58 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+09:59:05 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+09:59:12 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+09:59:19 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+09:59:26 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+09:59:33 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+09:59:40 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+09:59:47 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+09:59:54 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:00:01 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:00:08 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:00:15 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:00:22 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:00:29 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:00:36 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:00:43 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:00:50 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:00:57 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:01:04 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:01:11 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:01:18 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:01:25 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:01:32 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:01:40 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:01:47 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s
+10:01:54 no J-Link RTT server on 19021 (is RTT Viewer connected?); retrying in 5 s

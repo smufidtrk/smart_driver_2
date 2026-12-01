@@ -1,0 +1,193 @@
+
+  < 1
+1
+[pwr] reader rails UP
+    QM100 firmware download (V1.3.1): 14992 bytes...
+      0xFE -> 0xFF OK
+      0xDB -> 0xBF OK (UART path @115200)
+      image + 6x0xD3 sent; booting firmware...
+    QM100 firmware download: OK
+    Select the TX power SOURCE:
+      [1] QM100 / MagicRF internal PA (choose power in dBm)
+      [2] External RFPA0133 PA via the DAC (QM100 PA disabled)
+    Choice [1/2]: 
+  < 1
+1
+    QM100 TX power:
+      [1] 5 dBm
+      [2] 10 dBm
+      [3] 15 dBm
+      [4] 20 dBm
+      [5] 25 dBm
+      [6] 30 dBm
+    Choice [1-6]: 
+  < 5
+5
+    Region:
+      [0] Europe   (865.100-867.900 MHz)
+      [1] America  (902.250-927.750 MHz)
+    Choice [0/1]: -46 dBm (raw)
+    [   42.440 s] ANT2  EPC 1A1122334455667788990073  RSSI -42 dBm (raw)
+    [   42.440 s] ANT2  EPC 1A1122334455667788990075  RSSI -36 dBm (raw)
+    [   42.466 s] ANT2  EPC 1A1122334455667788990056  RSSI -48 dBm (raw)
+    [   42.466 s] ANT2  EPC 1A1122334455667788990081  RSSI -47 dBm (raw)
+    [   42.467 s] ANT2  EPC 1A1122334455667788990079  RSSI -40 dBm (raw)
+    [   42.477 s] ANT2  EPC 1A1122334455667788990079  RSSI -40 dBm (raw)
+    [   42.508 s] ANT2  EPC 1A1122334455667788990205  RSSI -53 dBm (raw)
+    [   42.509 s] ANT2  EPC 1A1122334455667788990082  RSSI -62 dBm (raw)
+    [   42.540 s] ANT2  EPC 1A1122334455667788990060  RSSI -51 dBm (raw)
+    [   42.555 s] ANT2  EPC 1A1122334455667788990064  RSSI -58 dBm (raw)
+    [   42.566 s] ANT2  EPC 1A1122334455667788990064  RSSI -58 dBm (raw)
+    [   42.592 s] ANT2  EPC 1A1122334455667788990057  RSSI -43 dBm (raw)
+    [   42.613 s] ANT2  EPC 1A1122334455667788990057  RSSI -42 dBm (raw)
+    [   42.613 s] ANT2  EPC 1A1122334455667788990207  RSSI -53 dBm (raw)
+    [   42.644 s] ANT2  EPC 1A1122334455667788990066  RSSI -58 dBm (raw)
+    [   42.797 s] ANT2  EPC 1A1122334455667788990055  RSSI -39 dBm (raw)
+    [   42.798 s] ANT2  EPC 1A1122334455667788990070  RSSI -48 dBm (raw)
+    [   42.798 s] ANT2  EPC 1A1122334455667788990061  RSSI -40 dBm (raw)
+    [   42.798 s] ANT2  EPC 1A1122334455667788990199  RSSI -40 dBm (raw)
+    [   42.819 s] ANT2  EPC 1A1122334455667788990199  RSSI -40 dBm (raw)
+    [   42.819 s] ANT2  EPC 1A1122334455667788990067  RSSI -49 dBm (raw)
+    [   42.835 s] ANT2  EPC 1A1122334455667788990203  RSSI -56 dBm (raw)
+    [   42.835 s] ANT2  EPC 1A1122334455667788990204  RSSI -59 dBm (raw)
+    [   42.856 s] ANT2  EPC 1A0000000000000000000009  RSSI -47 dBm (raw)
+    [   42.856 s] ANT2  EPC 1A1122334455667788990084  RSSI -59 dBm (raw)
+    [   42.877 s] ANT2  EPC 1A1122334455667788990058  RSSI -62 dBm (raw)
+    [   42.878 s] ANT2  EPC 1A1122334455667788990084  RSSI -60 dBm (raw)
+    [   42.878 s] ANT2  EPC 1A1122334455667788990089  RSSI -50 dBm (raw)
+    [   42.888 s] ANT2  EPC 1A1122334455667788990065  RSSI -61 dBm (raw)
+    [   42.930 s] ANT2  EPC 1A1122334455667788990202  RSSI -40 dBm (raw)
+    [   42.986 s] ANT2  EPC 1A1122334455667788990068  RSSI -47 dBm (raw)
+    [temp] nRF die-temp 30.25 C
+    [   43.125 s] ANT2  EPC 1A1122334455667788990214  RSSI -51 dBm (raw)
+    [   43.125 s] ANT2  EPC 1A1122334455667788990069  RSSI -53 dBm (raw)
+    [   43.126 s] ANT2  EPC 1A1122334455667788990063  RSSI -55 dBm (raw)
+    [   43.141 s] ANT2  EPC 1A1122334455667788990063  RSSI -54 dBm (raw)
+    [   43.142 s] ANT2  EPC 1A1122334455667788990212  RSSI -62 dBm (raw)
+    [   43.168 s] ANT2  EPC 1A1122334455667788990062  RSSI -56 dBm (raw)
+    QM100 25 dBm: sweep reads A1-A4 = 426/419/80/233 (total 1158)
+[pwr] reader rails DOWN
+
+  [1] Run RFID read           [2] Scan Jammer
+  [3] Scan RSSI/channels      [4] Hold CW carrier
+  [5] Peek TX power + RX gain (no changes)
+  [Q] Quit: 1
+[pwr] reader rails UP
+    QM100 firmware download (V1.3.1): 14992 bytes...
+      0xFE -> 0xFF OK
+      0xDB -> 0xBF OK (UART path @115200)
+      image + 6x0xD3 sent; booting firmware...
+    QM100 firmware download: OK
+    Select the TX power SOURCE:
+      [1] QM100 / MagicRF internal PA (choose power in dBm)
+      [2] External RFPA0133 PA via the DAC (QM100 PA disabled)
+    Choice [1/2]: 1
+    QM100 TX power:
+      [1] 5 dBm
+      [2] 10 dBm
+      [3] 15 dBm
+      [4] 20 dBm
+      [5] 25 dBm
+      [6] 30 dBm
+    Choice [1-6]: 5
+    Region:
+      [0] Europe   (865.100-867.900 MHz)
+      [1] America  (902.250-927.750 MHz)
+    Choice [0/1]: 
+  < 1
+1
+    Frequency:
+      [0] Hop across all channels (normal)
+      [1] Fixed single channel (hopping off)
+    Choice [0/1]: 
+  < 0
+0
+    Reader sensitivity:
+      [0] High sensitivity (longer range)
+      [1] Dense reader (many readers nearby)
+    Choice [0/1]: -46 dBm (raw)
+    [   42.440 s] ANT2  EPC 1A1122334455667788990073  RSSI -42 dBm (raw)
+    [   42.440 s] ANT2  EPC 1A1122334455667788990075  RSSI -36 dBm (raw)
+    [   42.466 s] ANT2  EPC 1A1122334455667788990056  RSSI -48 dBm (raw)
+    [   42.466 s] ANT2  EPC 1A1122334455667788990081  RSSI -47 dBm (raw)
+    [   42.467 s] ANT2  EPC 1A1122334455667788990079  RSSI -4m (raw)
+    [   42.477 s] ANT2  EPC 1A1122334455667788990079  RSSI -40 dBm (raw)
+    [   42.508 s] ANT2  EPC 1A1122334455667788990205  RSSI -53 dBm (raw)
+    [   42.509 s] ANT2  EPC 1A1122334455667788990082  RSSI -62 dBm (raw)
+    [   42.540 s] ANT2  EPC 1A1122334455667788990060  RSSI -51 dBm (raw)
+    [   42.555 s] ANT2  EPC 1A1122334455667788990064  RSSI -58 dBm (raw)
+    [   42.566 s] ANT2  EPC 1A1122334455667788990064  RSSI -58 dBm (raw)
+    [   42.592 s] ANT2  EPC 1A1122334455667788990057  RSSI -43 dBm (raw)
+    [   4��M2.613 s] ANT2  EPC 1A1122334455667788990057  RSSI -42 dBm (raw)
+    [   42.613 s] ANT2  EPC 1A1122334455667788990207  RSSI -53 dBm (raw)
+    [   42.644 s] ANT2  EPC 1A1122334455667788990066  RSSI -58 dBm (raw)
+    [   42.797 s] ANT2  EPC 1A1122334455667788990055  RSSI -39 dBm (raw)
+    [   42.798 s] ANT2  EPC 1A1122334455667788990070  RSSI -48 dBm (raw)
+    [   42.798 s] ANT2  EPC 1A1122334455667788990061  RSSI -40 dBm (raw)
+    [   42.798 s] ANT2  EPC 1A1122334455667788990199  RSSI -40 dBm (raw)
+    [   42.819 s] ANT2  EPC 1A1122334455667788990199  RSSI -40 dBm (raw)
+    [   42.819 s] ANT2  EPC 1A1122334455667788990067  RSSI -49 dBm (raw)
+    [   42.835 s] ANT2  EPC 1A1122334455667788990203  RSSI -56 dBm (raw)
+    [   42.835 s] ANT2  EPC 1A1122334455667788990204  RSSI -59 dBm (raw)
+    [   42.856 s] ANT2  EPC 1A0000000000000000000009  RSSI -47 dBm (raw)
+    [   42.856 s] ANT2  EPC 1A1122334455667788990084  RSSI -59 dBm (raw)
+    [   42.877 s] ANT2  EPC 1A1122334455667788990058  RSSI -62 dBm (raw)
+    [   42.878 s] ANT2  EPC 1A1122334455667788990084  RSSI -60 dBm (raw)
+    [   42.878 s] ANT2  EPC 1A1122334455667788990089  RSSI -50 dBm (raw)
+    [   42.888 s] ANT2  EPC 1A1122334455667788990065  RSSI -61 dBm (raw)
+    [   42.930 s] ANT2  EPC 1A1122334455667788990202  RSSI -40 dBm (raw)
+    [   42.986 s] ANT2  EPC 1A1122334455667788990068  RSSI -47 dBm (raw)
+    [temp] nRF die-temp 30.25 C
+    [   43.125 s] ANT2  EPC 1A1122334455667788990214  RSSI -51 dBm (raw)
+    [   43.125 s] ANT2  EPC 1A1122334455667788990069  RSSI -53 dBm (raw)
+    [   43.126 s] ANT2  EPC 1A1122334455667788990063  RSSI -55 dBm (raw)
+    [   43.141 s] ANT2  EPC 1A1122334455667788990063  RSSI -54 dBm (raw)
+    [   43.142 s] ANT2  EPC 1A1122334455667788990212  RSSI -62 dBm (raw)
+    [   43.168 s] ANT2  EPC 1A1122334455667788990062  RSSI -56 dBm (raw)
+    QM100 25 dBm: sweep reads A1-A4 = 426/419/80/233 (total 1158)
+[pwr] reader rails DOWN
+
+  [1] Run RFID read           [2] Scan Jammer
+  [3] Scan RSSI/channels      [4] Hold CW carrier
+  [5] Peek TX power + RX gain (no changes)
+  [Q] Quit: 1
+[pwr] reader rails UP
+    QM100 firmware download (V1.3.1): 14992 bytes...
+      0xFE -> 0xFF OK
+      0xDB -> 0xBF OK (UART path @115200)
+      image + 6x0xD3 sent; booting firmware...
+    QM100 firmware download: OK
+    Select the TX power SOURCE:
+      [1] QM100 / MagicRF internal PA (choose power in dBm)
+      [2] External RFPA0133 PA via the DAC (QM100 PA disabled)
+    Choice [1/2]: 1
+    QM100 TX power:
+      [1] 5 dBm
+      [2] 10 dBm
+      [3] 15 dBm
+      [4] 20 dBm
+      [5] 25 dBm
+      [6] 30 dBm
+    Choice [1-6]: 5
+    Region:
+      [0] Europe   (865.100-867.900 MHz)
+      [1] America  (902.250-927.750 MHz)
+    Choice [0/1]: 1
+    Frequency:
+      [0] Hop across all channels (normal)
+      [1] Fixed single channel (hopping off)
+    Choice [0/1]: 0
+    Reader sensitivity:
+      [0] High sensitivity (longer range)
+      [1] Dense reader (many readers nearby)
+    Choice [0/1]: 
+  < 1
+1
+    Query Q value (Gen2 anti-collision) (0-15) [Enter=4]: 
+  < 2
+2pGC!���@�V��X�P�pG!����pG!���
+  < <Enter>
+�@�0 @�0 @@                         @               @ @      @  @@    @ �A@����C �C 0 @ !2"# 121���C �!@�*pG!���
+�����!���
+
+  < <Enter>
