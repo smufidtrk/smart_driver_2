@@ -26,7 +26,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JLINK = r"C:\Program Files\SEGGER\JLink_V994\JLink.exe"
 DEVICE = ["-device", "nRF54L15_M33", "-if", "SWD", "-speed", "4000", "-autoconnect", "1", "-NoGui", "1"]
 ENTER = "\r"
-SUMMARY = re.compile(r"sweep reads A1-A4 = (\d+)/(\d+)/(\d+)/(\d+) \(total (\d+)\)")
+SUMMARY = re.compile(r"sweep reads A1-A4 = (\d+)/(\d+)/(\d+)/(\d+) \(total (\d+)\)|live ANT(\d), (\d+) read\(s\)")
 # (text that must appear after the previous answer, keys to send, needs Enter)
 STEPS = [
     ("rails UP", None, False),                  # after the main-menu "1"
@@ -193,8 +193,15 @@ def run_one(b, abort, res):
                     m = SUMMARY.findall(b.text)
                 if not m:
                     r["msg"] = "no read summary"; abort.set()
+                elif m[-1][5]:  # single antenna: "live ANTn, N read(s)"
+                    ant, cnt = int(m[-1][5]), int(m[-1][6])
+                    r["counts"] = [cnt]
+                    if cnt == 0:
+                        r["msg"], r["stall"] = f"reader stall: ANT{ant} 0 reads", True; abort.set()
+                    else:
+                        r["ok"], r["msg"] = True, f"ANT{ant} {cnt} reads"
                 else:
-                    a = [int(x) for x in m[-1]]
+                    a = [int(x) for x in m[-1][:5]]
                     r["counts"] = a
                     if 0 in a[:4]:
                         r["msg"], r["stall"] = f"reader stall: A1-A4 = {a[0]}/{a[1]}/{a[2]}/{a[3]}", True
@@ -207,7 +214,20 @@ def run_one(b, abort, res):
     res[b.side] = r
 
 
+def trim_replay(text):
+    """J-Link can replay the end of an earlier run into a new connection: keep only the run that was configured
+    (from the end of the last earlier run, i.e. the last 'rails DOWN' before this run's 'rails UP')."""
+    L = text.split("\n")
+    cfg = next((i for i, l in enumerate(L) if "Configured:" in l), None)
+    if cfg is None: return text
+    ups = [i for i in range(cfg) if "rails UP" in L[i]]
+    if not ups: return text
+    downs = [i for i in range(ups[-1]) if "rails DOWN" in L[i]]
+    return "\n".join(L[downs[-1] + 1:]) if downs else text
+
+
 def save(name, side, n, text, suffix=""):
+    if not suffix: text = trim_replay(text)
     path = os.path.join(ROOT, f"{name}_{side}_R{n}{suffix}.txt")
     k = 1
     while os.path.exists(path):
@@ -226,6 +246,11 @@ def main():
         if flag in sys.argv:
             v = opt(flag, None)
             STEPS[:] = [(n, v if n == step else k, e) for n, k, e in STEPS]
+    # --ant <1-4>: "Select ONE antenna" instead of the auto-sweep (no dwell question)
+    if "--ant" in sys.argv:
+        ant = opt("--ant", "1")
+        i = [s[0] for s in STEPS].index("RFID read mode")
+        STEPS[i:i + 2] = [("RFID read mode", "2", False), ("Which antenna", ant, True)]
     boards = []
     for a in sys.argv[3:]:
         if "=" not in a or a.startswith("-"): continue

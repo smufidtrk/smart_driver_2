@@ -1,0 +1,204 @@
+
+  < 1
+1
+[pwr] reader rails UP
+    QM100 firmware download (V1.3.1): 14992 bytes...
+      0xFE -> 0xFF OK
+      0xDB -> 0xBF OK (UART path @115200)
+      image + 6x0xD3 sent; booting firmware...
+    QM100 firmware download: OK
+    Select the TX power SOURCE:
+      [1] QM100 / MagicRF internal PA (choose power in dBm)
+      [2] External RFPA0133 PA via the DAC (QM100 PA disabled)
+    Choice [1/2]: 
+  < 1
+1
+    QM100 TX power:
+      [1] 5 dBm
+      [2] 10 dBm
+      [3] 15 dBm
+      [4] 20 dBm
+      [5] 25 dBm
+      [6] 30 dBm
+    Choice [1-6]: 
+  < 5
+5
+    Region:
+      [0] Europe   (865.100-867.900 MHz)
+      [1] America  (902.250-927.750 MHz)
+    Choice [0/1]: 
+  < 1
+1
+    Frequency:
+      [0] Hop across all channels (normal)
+      [1] Fixed single channel (hopping off)
+    Choice [0/1]: 
+  < 0
+0
+    Reader sensitivity:
+      [0] High sensitivity (longer range)
+      [1] Dense reader (many readers nearby)
+    Choice [0/1]: 
+  < 1
+1
+    Query Q value (Gen2 anti-collision) (0-15) [Enter=4]: 
+  < 2
+2
+  < <Enter>
+
+    Scan duration:
+      [0] 10 s
+      [1] 30 s
+      [2] 60 s
+      [3] 90 s
+      [4] 120 s
+      [5] 150 s
+      [6] 180 s
+      [7] 210 s
+      [8] 240 s
+      [9] 270 s
+      [10] 300 s
+    Duration choice (0-10) [Enter=0]: 
+  < 2
+2
+  < <Enter>
+
+    QM100 setPaPower 25 dBm (req 25, max 30) -> PA_OUT + APC bias
+    [getPaPower raw 9 B]: BB 01 B7 00 02 09 C4 87 7E
+    setPaPower READBACK: 25.00 dBm (module's own reported setting, not a measurement)
+    [getRevDemodulatorParam raw 11 B]: BB 01 F1 00 04 01 02 00 42 3B 7E
+    RX gain: mixer(=LNA) 3 dB, IF 21 dB, threshold 0x0042
+    Change RX gain (mixer/IF gain, also sets LNA gain)? [Y/n]: 
+  < n
+n
+    RSSI calibration: antenna gain 3 dB, coupling -10 dB (currently applied)
+    Change RSSI calibration (antenna gain / coupling)? [Y/n]: 
+  < n
+n
+    Configured: QM100 25 dBm | region=US | mode=dense | Q=2 | freq=hop-all | duration=60 s
+    Filter tags by EPC suffix range? [Y/n]: 
+  < n
+n
+    RFID read mode:
+      [1] Auto-sweep ANT1->2->3->4 (you'll set the per-antenna time next)
+      [2] Select ONE antenna
+    Choice [1/2]: 
+  < 2
+2
+    Which antenna [1-4] (0-4) [Enter=1]: 
+  < 3
+3
+  < <Enter>
+
+    SP4T on ANT3. Place a UHF tag in front. Reading (timestamp/EPC/RSSI) for 60 s...
+    Press any key to stop early.
+    [temp] nRF die-temp 33.00 C
+    [  257.039 s] ANT3  EPC 1A1122334455667788990209  RSSI -41 dBm (raw)
+    [  257.127 s] ANT3  EPC 1A1122334455667788990202  RSSI -53 dBm (raw)
+    [  258.434 s] ANT3  EPC 1A1122334455667788990209  RSSI -48 dBm (raw)
+    [  259.675 s] ANT3  EPC 1A1122334455667788990202  RSSI -47 dBm (raw)
+    [  260.625 s] ANT3  EPC 1A1122334455667788990205  RSSI -48 dBm (raw)
+    [  263.092 s] ANT3  EPC 1A1122334455667788990199  RSSI -48 dBm (raw)
+    [  263.731 s] ANT3  EPC 1A1122334455667788990200  RSSI -45 dBm (raw)
+    [  264.344 s] ANT3  EPC 1A1122334455667788990211  RSSI -48 dBm (raw)
+    [  264.650 s] ANT3  EPC 1A1122334455667788990204  RSSI -48 dBm (raw)
+    [  264.681 s] ANT3  EPC 1A1122334455667788990209  RSSI -43 dBm (raw)
+    [  264.774 s] ANT3  EPC 1A1122334455667788990202  RSSI -46 dBm (raw)
+    [  264.800 s] ANT3  EPC 1A1122334455667788990199  RSSI -49 dBm (raw)
+    [  264.968 s] ANT3  EPC 1A1122334455667788990200  RSSI -48 dBm (raw)
+    [  266.056 s] ANT3  EPC 1A1122334455667788990211  RSSI -50 dBm (raw)
+    [temp] nRF die-temp 33.25 C
+    [  266.614 s] ANT3  EPC 1A1122334455667788990204  RSSI -46 dBm (raw)
+    [  266.640 s] ANT3  EPC 1A1122334455667788990211  RSSI -53 dBm (raw)
+    [  266.757 s] ANT3  EPC 1A1122334455667788990206  RSSI -49 dBm (raw)
+    [  267.646 s] ANT3  EPC 1A0000000000000000000009  RSSI -50 dBm (raw)
+    [  267.994 s] ANT3  EPC 1A1122334455667788990199  RSSI -51 dBm (raw)
+    [  268.025 s] ANT3  EPC 1A1122334455667788990204  RSSI -45 dBm (raw)
+    [  268.046 s] ANT3  EPC 1A1122334455667788990209  RSSI -43 dBm (raw)
+    [  268.056 s] ANT3  EPC 1A1122334455667788990089  RSSI -53 dBm (raw)
+    [  268.138 s] ANT3  EPC 1A1122334455667788990208  RSSI -52 dBm (raw)
+    [  268.813 s] ANT3  EPC 1A1122334455667788990211  RSSI -43 dBm (raw)
+    [  269.620 s] ANT3  EPC 1A1122334455667788990209  RSSI -41 dBm (raw)
+    [  271.269 s] ANT3  EPC 1A1122334455667788990211  RSSI -48 dBm (raw)
+    [  271.464 s] ANT3  EPC 1A1122334455667788990209  RSSI -44 dBm (raw)
+    [  271.776 s] ANT3  EPC 1A1122334455667788990210  RSSI -49 dBm (raw)
+    [  273.114 s] ANT3  EPC 1A1122334455667788990211  RSSI -49 dBm (raw)
+    [  274.794 s] ANT3  EPC 1A1122334455667788990210  RSSI -51 dBm (raw)
+    [  274.912 s] ANT3  EPC 1A1122334455667788990211  RSSI -48 dBm (raw)
+    [  274.933 s] ANT3  EPC 1A1122334455667788990209  RSSI -40 dBm (raw)
+    [  274.999 s] ANT3  EPC 1A1122334455667788990204  RSSI -44 dBm (raw)
+    [  275.071 s] ANT3  EPC 1A1122334455667788990204  RSSI -43 dBm (raw)
+    [temp] nRF die-temp 33.50 C
+    [  276.951 s] ANT3  EPC 1A1122334455667788990208  RSSI -51 dBm (raw)
+    [  277.018 s] ANT3  EPC 1A1122334455667788990205  RSSI -51 dBm (raw)
+    [  278.305 s] ANT3  EPC 1A1122334455667788990202  RSSI -52 dBm (raw)
+    [  278.438 s] ANT3  EPC 1A1122334455667788990214  RSSI -51 dBm (raw)
+    [  279.761 s] ANT3  EPC 1A1122334455667788990211  RSSI -47 dBm (raw)
+    [  279.776 s] ANT3  EPC 1A1122334455667788990089  RSSI -46 dBm (raw)
+    [  280.134 s] ANT3  EPC 1A1122334455667788990208  RSSI -52 dBm (raw)
+    [  280.604 s] ANT3  EPC 1A1122334455667788990210  RSSI -50 dBm (raw)
+    [  280.651 s] ANT3  EPC 1A1122334455667788990200  RSSI -44 dBm (raw)
+    [  281.340 s] ANT3  EPC 1A1122334455667788990209  RSSI -42 dBm (raw)
+    [  281.928 s] ANT3  EPC 1A1122334455667788990200  RSSI -49 dBm (raw)
+    [  285.247 s] ANT3  EPC 1A1122334455667788990089  RSSI -56 dBm (raw)
+    [  285.247 s] ANT3  EPC 1A1122334455667788990209  RSSI -46 dBm (raw)
+    [  285.370 s] ANT3  EPC 1A1122334455667788990208  RSSI -54 dBm (raw)
+    [  285.386 s] ANT3  EPC 1A1122334455667788990211  RSSI -49 dBm (raw)
+    [  286.239 s] ANT3  EPC 1A1122334455667788990206  RSSI -53 dBm (raw)
+    [  286.254 s] ANT3  EPC 1A1122334455667788990199  RSSI -50 dBm (raw)
+    [  286.280 s] ANT3  EPC 1A1122334455667788990202  RSSI -49 dBm (raw)
+    [  286.327 s] ANT3  EPC 1A1122334455667788990205  RSSI -49 dBm (raw)
+    [temp] nRF die-temp 33.75 C
+    [  286.404 s] ANT3  EPC 1A1122334455667788990200  RSSI -50 dBm (raw)
+    [  287.114 s] ANT3  EPC 1A1122334455667788990211  RSSI -47 dBm (raw)
+    [  288.559 s] ANT3  EPC 1A1122334455667788990204  RSSI -47 dBm (raw)
+    [  288.688 s] ANT3  EPC 1A1122334455667788990209  RSSI -46 dBm (raw)
+    [  288.989 s] ANT3  EPC 1A1122334455667788990082  RSSI -51 dBm (raw)
+    [  291.945 s] ANT3  EPC 1A1122334455667788990202  RSSI -48 dBm (raw)
+    [  292.226 s] ANT3  EPC 1A1122334455667788990214  RSSI -52 dBm (raw)
+    [  292.314 s] ANT3  EPC 1A1122334455667788990208  RSSI -55 dBm (raw)
+    [  292.932 s] ANT3  EPC 1A1122334455667788990209  RSSI -42 dBm (raw)
+    [temp] nRF die-temp 34.00 C
+    [  297.273 s] ANT3  EPC 1A1122334455667788990211  RSSI -46 dBm (raw)
+    [  297.687 s] ANT3  EPC 1A1122334455667788990203  RSSI -45 dBm (raw)
+    [  298.550 s] ANT3  EPC 1A1122334455667788990214  RSSI -51 dBm (raw)
+    [  300.664 s] ANT3  EPC 1A1122334455667788990209  RSSI -41 dBm (raw)
+    [  301.502 s] ANT3  EPC 1A1122334455667788990208  RSSI -54 dBm (raw)
+    [  301.518 s] ANT3  EPC 1A1122334455667788990204  RSSI -46 dBm (raw)
+    [  301.605 s] ANT3  EPC 1A1122334455667788990211  RSSI -51 dBm (raw)
+    [  301.723 s] ANT3  EPC 1A1122334455667788990202  RSSI -49 dBm (raw)
+    [  302.055 s] ANT3  EPC 1A1122334455667788990199  RSSI -49 dBm (raw)
+    [  302.622 s] ANT3  EPC 1A1122334455667788990214  RSSI -49 dBm (raw)
+    [  302.852 s] ANT3  EPC 1A1122334455667788990209  RSSI -43 dBm (raw)
+    [  302.919 s] ANT3  EPC 1A1122334455667788990206  RSSI -52 dBm (raw)
+    [  303.016 s] ANT3  EPC 1A1122334455667788990204  RSSI -50 dBm (raw)
+    [  303.032 s] ANT3  EPC 1A1122334455667788990204  RSSI -47 dBm (raw)
+    [  303.048 s] ANT3  EPC 1A1122334455667788990205  RSSI -50 dBm (raw)
+    [  303.553 s] ANT3  EPC 1A1122334455667788990208  RSSI -49 dBm (raw)
+    [  303.962 s] ANT3  EPC 1A1122334455667788990211  RSSI -46 dBm (raw)
+    [  304.371 s] ANT3  EPC 1A1122334455667788990209  RSSI -44 dBm (raw)
+    [  305.234 s] ANT3  EPC 1A1122334455667788990208  RSSI -50 dBm (raw)
+    [  305.546 s] ANT3  EPC 1A1122334455667788990209  RSSI -42 dBm (raw)
+    [  305.613 s] ANT3  EPC 1A1122334455667788990202  RSSI -46 dBm (raw)
+    [  305.639 s] ANT3  EPC 1A1122334455667788990211  RSSI -51 dBm (raw)
+    [  305.726 s] ANT3  EPC 1A1122334455667788990205  RSSI -51 dBm (raw)
+    [temp] nRF die-temp 34.25 C
+    [  306.886 s] ANT3  EPC 1A1122334455667788990211  RSSI -50 dBm (raw)
+    [  308.198 s] ANT3  EPC 1A1122334455667788990209  RSSI -46 dBm (raw)
+    [  308.337 s] ANT3  EPC 1A1122334455667788990204  RSSI -48 dBm (raw)
+    [  308.511 s] ANT3  EPC 1A1122334455667788990204  RSSI -45 dBm (raw)
+    [  309.190 s] ANT3  EPC 1A1122334455667788990200  RSSI -47 dBm (raw)
+    [  310.498 s] ANT3  EPC 1A1122334455667788990209  RSSI -47 dBm (raw)
+    [  310.927 s] ANT3  EPC 1A1122334455667788990211  RSSI -49 dBm (raw)
+    [  311.315 s] ANT3  EPC 1A1122334455667788990214  RSSI -50 dBm (raw)
+    [  313.164 s] ANT3  EPC 1A1122334455667788990211  RSSI -44 dBm (raw)
+    [  313.486 s] ANT3  EPC 1A1122334455667788990208  RSSI -48 dBm (raw)
+    [  313.512 s] ANT3  EPC 1A1122334455667788990205  RSSI -49 dBm (raw)
+    [  315.932 s] ANT3  EPC 1A1122334455667788990209  RSSI -44 dBm (raw)
+    QM100 25 dBm: live ANT3, 97 read(s)
+[pwr] reader rails DOWN
+
+  [1] Run RFID read           [2] Scan Jammer
+  [3] Scan RSSI/channels      [4] Hold CW carrier
+  [5] Peek TX power + RX gain (no changes)
+  [Q] Quit: 
