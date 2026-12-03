@@ -1,0 +1,14 @@
+[
+ {
+  "A": "run1_A.txt",
+  "B": "run1_B.txt"
+ },
+ {
+  "A": "run2_A.txt",
+  "B": "run2_B.txt"
+ },
+ {
+  "A": "run3_A.txt",
+  "B": "run3_B.txt"
+ }
+]

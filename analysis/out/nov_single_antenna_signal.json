@@ -1,0 +1,20 @@
+{
+ "Nov aisle middle, left board port 4": {
+  "face": "L",
+  "own": -31.916666666666668,
+  "margin": 14.125000000000004,
+  "auc_all": 0.9894097222222222,
+  "auc_adj": 0.9787326388888888,
+  "heard": 1.0,
+  "reads": 28.708333333333332
+ },
+ "Nov aisle middle, right board port 3": {
+  "face": "R",
+  "own": -36.625,
+  "margin": 5.979166666666671,
+  "auc_all": 0.9381944444444444,
+  "auc_adj": 0.8472222222222222,
+  "heard": 1.0,
+  "reads": 27.333333333333332
+ }
+}

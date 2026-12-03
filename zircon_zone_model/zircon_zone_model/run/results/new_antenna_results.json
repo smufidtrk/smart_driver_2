@@ -1,0 +1,133 @@
+{
+ "hand_built": {
+  "Aisle middle, left board port 4": {
+   "face": "L",
+   "own": -31.291666666666668,
+   "margin": 8.124999999999996,
+   "auc_all": 0.9918402777777777,
+   "auc_adj": 0.984375,
+   "heard": 1.0,
+   "reads": 22.75
+  },
+  "Aisle middle, right board port 3": {
+   "face": "R",
+   "own": -34.041666666666664,
+   "margin": 6.625000000000007,
+   "auc_all": 0.9130208333333333,
+   "auc_adj": 0.8519965277777778,
+   "heard": 1.0,
+   "reads": 17.395833333333332
+  },
+  "Aisle middle, right board port 3 (rerun)": {
+   "face": "R",
+   "own": -35.541666666666664,
+   "margin": 5.271135265700487,
+   "auc_all": 0.8828125,
+   "auc_adj": 0.78515625,
+   "heard": 1.0,
+   "reads": 14.270833333333334
+  },
+  "Aisle middle, left board port 4 (port-4 setup)": {
+   "face": "L",
+   "own": -38.375,
+   "margin": 5.479166666666671,
+   "auc_all": 0.8699652777777778,
+   "auc_adj": 0.7465277777777778,
+   "heard": 1.0,
+   "reads": 25.645833333333332
+  },
+  "Aisle middle, right board port 4 (port-4 setup)": {
+   "face": "R",
+   "own": -39.291666666666664,
+   "margin": 4.895833333333336,
+   "auc_all": 0.8807291666666667,
+   "auc_adj": 0.7886284722222222,
+   "heard": 1.0,
+   "reads": 23.375
+  },
+  "Wall middle, left board port 3": {
+   "face": "R",
+   "own": -45.3125,
+   "margin": 3.125,
+   "auc_all": 0.7340277777777777,
+   "auc_adj": 0.6011284722222222,
+   "heard": 0.6666666666666666,
+   "reads": 4.25
+  },
+  "Wall middle, right board port 4": {
+   "face": "R",
+   "own": -37.0,
+   "margin": 9.01136363636364,
+   "auc_all": 0.9866319444444445,
+   "auc_adj": 0.9665798611111112,
+   "heard": 1.0,
+   "reads": 19.770833333333332
+  }
+ },
+ "standard": {
+  "aisle middle + lib: antenna 3 (named, L)": {
+   "own": -32.291666666666664,
+   "margin": 11.0625,
+   "auc_all": 0.9414173789173789,
+   "auc_adj": 0.8836805555555556,
+   "heard": 1.0,
+   "reads": 26.333333333333332
+  },
+  "aisle middle + lib: antenna 4 (lib, L)": {
+   "own": -32.5,
+   "margin": 8.333333333333336,
+   "auc_all": 0.9547720797720798,
+   "auc_adj": 0.9162326388888888,
+   "heard": 1.0,
+   "reads": 25.791666666666668
+  },
+  "aisle middle + lib: antenna 5 (named, R)": {
+   "own": -39.791666666666664,
+   "margin": 8.140151515151516,
+   "auc_all": 0.9326923076923077,
+   "auc_adj": 0.8454861111111112,
+   "heard": 1.0,
+   "reads": 22.041666666666668
+  },
+  "aisle middle + lib: antenna 6 (lib, R)": {
+   "own": -35.75,
+   "margin": 7.484042553191486,
+   "auc_all": 0.8616452991452992,
+   "auc_adj": 0.7894965277777778,
+   "heard": 1.0,
+   "reads": 25.125
+  },
+  "wall middle + lib: antenna 3 (named, L)": {
+   "own": -36.208333333333336,
+   "margin": 11.769444444444439,
+   "auc_all": 0.9836182336182336,
+   "auc_adj": 0.9600694444444444,
+   "heard": 1.0,
+   "reads": 27.75
+  },
+  "wall middle + lib: antenna 4 (lib, L)": {
+   "own": -32.041666666666664,
+   "margin": 12.3125,
+   "auc_all": 0.9837962962962963,
+   "auc_adj": 0.9670138888888888,
+   "heard": 1.0,
+   "reads": 23.875
+  },
+  "wall middle + lib: antenna 5 (named, R)": {
+   "own": -34.416666666666664,
+   "margin": 15.539855072463773,
+   "auc_all": 0.9987535612535613,
+   "auc_adj": 0.9969618055555556,
+   "heard": 1.0,
+   "reads": 28.875
+  },
+  "wall middle + lib: antenna 6 (lib, R)": {
+   "own": -34.916666666666664,
+   "margin": 9.0625,
+   "auc_all": 0.9259259259259259,
+   "auc_adj": 0.90234375,
+   "heard": 1.0,
+   "reads": 25.5
+  }
+ }
+}

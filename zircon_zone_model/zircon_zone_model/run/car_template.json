@@ -1,0 +1,42 @@
+{
+ "_help": "zones in physical order along the car. For every Zircon, give what is plugged into ports 1-4: the zone and the antenna type. type_order = named type first, lib last. Leave a port out if nothing is connected.",
+ "zones": [
+  "Z1",
+  "Z2",
+  "Z3"
+ ],
+ "type_order": [
+  "wall_middle",
+  "lib"
+ ],
+ "zircons": {
+  "A": {
+   "1": {
+    "zone": "Z1",
+    "type": "wall_middle"
+   },
+   "2": {
+    "zone": "Z1",
+    "type": "lib"
+   },
+   "3": {
+    "zone": "Z2",
+    "type": "wall_middle"
+   },
+   "4": {
+    "zone": "Z2",
+    "type": "lib"
+   }
+  },
+  "B": {
+   "1": {
+    "zone": "Z3",
+    "type": "wall_middle"
+   },
+   "2": {
+    "zone": "Z3",
+    "type": "lib"
+   }
+  }
+ }
+}

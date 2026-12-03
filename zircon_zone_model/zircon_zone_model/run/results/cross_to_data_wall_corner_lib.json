@@ -1,0 +1,214 @@
+{
+ "train": [
+  "data_dry_car4",
+  "data_aisle_middle_lib",
+  "data_wall_middle_lib"
+ ],
+ "test": "data_wall_corner_lib",
+ "res": {
+  "all8|four|real": {
+   "same": [
+    85.5,
+    96.0
+   ],
+   "new": [
+    81.5,
+    96.0
+   ],
+   "perzone": {
+    "NL": 0.9375,
+    "L": 0.6041666666666666,
+    "R": 0.9583333333333334,
+    "NR": 0.8958333333333334
+   }
+  },
+  "all8|four|control": {
+   "same": [
+    43.5,
+    96.0
+   ],
+   "new": [
+    23.5,
+    96.0
+   ],
+   "perzone": {
+    "NL": null,
+    "L": null,
+    "R": null,
+    "NR": null
+   }
+  },
+  "setA|four|real": {
+   "same": [
+    77.5,
+    96.0
+   ],
+   "new": [
+    75.0,
+    96.0
+   ],
+   "perzone": {
+    "NL": null,
+    "L": null,
+    "R": null,
+    "NR": null
+   }
+  },
+  "setA|four|control": {
+   "same": [
+    33.25,
+    96.0
+   ],
+   "new": [
+    27.0,
+    96.0
+   ],
+   "perzone": {
+    "NL": null,
+    "L": null,
+    "R": null,
+    "NR": null
+   }
+  },
+  "setB|four|real": {
+   "same": [
+    78.5,
+    96.0
+   ],
+   "new": [
+    75.5,
+    96.0
+   ],
+   "perzone": {
+    "NL": null,
+    "L": null,
+    "R": null,
+    "NR": null
+   }
+  },
+  "setB|four|control": {
+   "same": [
+    47.75,
+    96.0
+   ],
+   "new": [
+    21.25,
+    96.0
+   ],
+   "perzone": {
+    "NL": null,
+    "L": null,
+    "R": null,
+    "NR": null
+   }
+  },
+  "all8|six|real": {
+   "same": [
+    112.0,
+    141.0
+   ],
+   "new": [
+    88.0,
+    141.0
+   ],
+   "perzone": {
+    "FL": 0.5833333333333334,
+    "NL": 0.8541666666666666,
+    "L": 0.5416666666666666,
+    "R": 0.8958333333333334,
+    "NR": 0.3958333333333333,
+    "FR": 0.4523809523809524
+   }
+  },
+  "all8|six|control": {
+   "same": [
+    57.25,
+    141.0
+   ],
+   "new": [
+    23.0,
+    141.0
+   ],
+   "perzone": {
+    "FL": null,
+    "NL": null,
+    "L": null,
+    "R": null,
+    "NR": null,
+    "FR": null
+   }
+  },
+  "setA|six|real": {
+   "same": [
+    75.0,
+    141.0
+   ],
+   "new": [
+    68.5,
+    141.0
+   ],
+   "perzone": {
+    "FL": null,
+    "NL": null,
+    "L": null,
+    "R": null,
+    "NR": null,
+    "FR": null
+   }
+  },
+  "setA|six|control": {
+   "same": [
+    33.5,
+    141.0
+   ],
+   "new": [
+    18.5,
+    141.0
+   ],
+   "perzone": {
+    "FL": null,
+    "NL": null,
+    "L": null,
+    "R": null,
+    "NR": null,
+    "FR": null
+   }
+  },
+  "setB|six|real": {
+   "same": [
+    100.5,
+    141.0
+   ],
+   "new": [
+    83.5,
+    141.0
+   ],
+   "perzone": {
+    "FL": null,
+    "NL": null,
+    "L": null,
+    "R": null,
+    "NR": null,
+    "FR": null
+   }
+  },
+  "setB|six|control": {
+   "same": [
+    68.5,
+    141.0
+   ],
+   "new": [
+    23.25,
+    141.0
+   ],
+   "perzone": {
+    "FL": null,
+    "NL": null,
+    "L": null,
+    "R": null,
+    "NR": null,
+    "FR": null
+   }
+  }
+ }
+}

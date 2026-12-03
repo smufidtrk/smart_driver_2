@@ -1,0 +1,527 @@
+<title>Zircon Layouts and New Antenna</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* layout: same system as the 30 Nov Zircon Layout Report. Summary and key numbers first, then layouts, results, the new antenna, recommendation, limits, appendix */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --ink:#14202b; --muted:#566471; --line:#d6dce2; --tint:#ebeff3;
+  --accent:#0f7a73; --accent2:#74aaa5; --zin:#e1f1ef; --amber:#c8690b; --blue:#2468a8; --green:#2f8a58; --violet:#7a4fb0;
+  --ok:#1c7a4a; --bad:#b3372d; --mid:#a8741a;
+  --f-sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f151b; --surface:#17202a; --ink:#e7edf3; --muted:#9aa7b3; --line:#2a3541; --tint:#202b35;
+  --accent:#4fc3b9; --accent2:#2f7b76; --zin:#12302e; --amber:#f0a04b; --blue:#6aaae6; --green:#58c08a; --violet:#b48ee6;
+  --ok:#58c08a; --bad:#ee7b70; --mid:#e0b04f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f151b; --surface:#17202a; --ink:#e7edf3; --muted:#9aa7b3; --line:#2a3541; --tint:#202b35;
+  --accent:#4fc3b9; --accent2:#2f7b76; --zin:#12302e; --amber:#f0a04b; --blue:#6aaae6; --green:#58c08a; --violet:#b48ee6;
+  --ok:#58c08a; --bad:#ee7b70; --mid:#e0b04f; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--f-sans);padding-block:0 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:40px}
+header.top{padding-top:32px;border-bottom:1px solid var(--line);padding-bottom:22px;display:flex;flex-direction:column;gap:8px}
+.eyebrow{font:500 11px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:32px;line-height:1.12;margin:0;font-weight:600;text-wrap:balance}
+h2{font-size:21px;line-height:1.25;margin:0;font-weight:600;text-wrap:balance}
+h3{font-size:14px;margin:0;font-weight:600}
+section{display:flex;flex-direction:column;gap:14px}
+.kicker{font:500 11px var(--f-mono);letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0}
+p{margin:0}
+.lead{color:var(--muted);max-width:70ch;font-size:16px}
+.prose{max-width:72ch;display:flex;flex-direction:column;gap:10px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;min-width:0;display:flex;flex-direction:column;gap:10px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px;min-width:0}
+.tile .big{font:600 28px/1.1 var(--f-mono);display:block;margin-bottom:6px;color:var(--accent);font-variant-numeric:tabular-nums}
+.tile span.t{font-size:13px;color:var(--muted)}
+.short{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.short .panel b{font-size:13px}
+.short .panel p{color:var(--muted);font-size:14px}
+ul.l{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px}
+.lays{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.lcard{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.lcard .d{font-size:12.5px;color:var(--muted)}
+.lcard .n{font-size:12px;color:var(--muted);border-left:3px solid var(--line);padding-left:8px}
+.lcard dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:0;font-size:12.5px}
+.lcard dt{color:var(--muted)} .lcard dd{margin:0;font-family:var(--f-mono);text-align:right;font-variant-numeric:tabular-nums}
+.lcard.new{border-color:var(--violet)}
+svg.tv{background:var(--tint);border-radius:6px;width:100%;height:auto;display:block}
+.z4{fill:var(--zin);stroke:var(--accent);stroke-width:1} .z0{fill:var(--surface);stroke:var(--muted);stroke-width:1;stroke-dasharray:4 3}
+.zl{fill:var(--muted);font:9px var(--f-mono)} .wl{stroke:var(--muted);stroke-width:3;stroke-linecap:round} .sl{fill:var(--muted);font:9px var(--f-sans)}
+.aisle{fill:var(--amber)} .wall{fill:var(--green)} .lib{fill:none;stroke:var(--blue);stroke-width:2.5} .na{fill:var(--violet)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:right;padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font:500 11px var(--f-mono);color:var(--muted);vertical-align:bottom}
+td.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums} td.txt{text-align:left;white-space:normal;color:var(--muted)}
+tr.hi td{background:var(--tint)} tr.flag td{color:var(--muted)}
+.scroll{overflow-x:auto}
+.cap{font-size:12px;color:var(--muted)}
+.ok{color:var(--ok)} .bad{color:var(--bad)} .mid{color:var(--mid)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.legend i.ring{background:none;border:2.5px solid var(--blue);border-radius:50%}
+.callout{background:var(--surface);padding:14px 16px;border-radius:0 8px 8px 0;border:1px solid var(--line);border-left:4px solid var(--accent);display:flex;flex-direction:column;gap:8px}
+.callout.v{border-left-color:var(--violet)}
+.chart text{font:11px var(--f-sans);fill:var(--ink)} .chart .ax{font:10px var(--f-mono);fill:var(--muted)}
+.chart .grid{stroke:var(--line);stroke-width:1} .chart .chance{stroke:var(--muted);stroke-width:1;stroke-dasharray:3 3}
+.chart .b4{fill:var(--accent)} .chart .b6{fill:var(--accent2)} .chart .bn{fill:var(--violet)} .chart .bc{fill:var(--accent)} .chart .bcl{fill:var(--accent2)}
+.chart .err{stroke:var(--ink);stroke-width:1.2} .chart .val{font:500 10.5px var(--f-mono);fill:var(--ink)}
+details.app{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 16px}
+details.app summary{cursor:pointer;font-weight:600;font-size:14px}
+details.app[open] summary{margin-bottom:10px}
+summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tagtab td{font-family:var(--f-mono);font-size:12px} .tagtab td.X{color:var(--bad)} .tagtab td.P{color:var(--mid)}
+a{color:var(--accent)}
+code{font-family:var(--f-mono);font-size:12.5px;background:var(--tint);padding:1px 5px;border-radius:4px}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.photos.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.photos.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+figure.ph{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+figure.ph img{width:100%;aspect-ratio:4/3;object-fit:contain;background:var(--tint);display:block;cursor:zoom-in}
+figure.ph figcaption{font-size:12px;color:var(--muted);padding:8px 10px 10px}
+figure.ph figcaption b{color:var(--ink);font-weight:600}
+dialog.zoom{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+dialog.zoom::backdrop{background:rgba(0,0,0,.8)}
+dialog.zoom img{max-width:96vw;max-height:94vh;display:block;border-radius:6px}
+@media (max-width:860px){.tiles,.lays,.photos,.photos.four{grid-template-columns:1fr 1fr}.short{grid-template-columns:1fr}}
+@media (max-width:520px){.tiles,.lays,.photos,.photos.two,.photos.four{grid-template-columns:1fr} h1{font-size:26px}}
+</style>
+
+<div class="wrap">
+<header class="top">
+  <span class="eyebrow">Zircon zone localization · updated 3 December 2026</span>
+  <h1>Zircon antenna layouts: the 8-antenna results and the new antenna</h1>
+  <p class="lead">Follows the 30 November layout report. Four layouts were recorded with 8 antennas on 2 Zircons and all 48 packages in six 1.5 ft zones, one of them again with the boxes turned. A hand-built antenna was then tested one antenna per zone and compared with the current antenna. On 3 December the best layout, aisle corner + lib, was recorded again with plastic instead of foam behind the antennas.</p>
+</header>
+
+<section>
+  <h2>The short version</h2>
+  <div class="short">
+    <div class="panel"><b>What we did</b><p>Recorded four 8-antenna layouts (aisle corner, aisle middle, wall middle and wall corner, each paired with lib antennas) on the six-zone rack: 48 packages, 3 runs of 120 s at 25 dBm. Repeated wall corner + lib with the boxes turned. Then ran the new antenna, one per zone, 60 s, in four sets.</p></div>
+    <div class="panel"><b>What we found</b><p>Aisle corner + lib is still the best: 96% of the 32 packages in antenna zones, 80% of all 48. Wall middle + lib is a close second (94%) and keeps 93% with one antenna per zone. Zones without an antenna stay near 50 to 60%. Plastic backing instead of foam keeps aisle corner + lib at 95 to 98% on zones 2 to 5.</p></div>
+    <div class="panel"><b>The new antenna</b><p>In the same single-antenna test as the current antenna, it tells left from right as well (99 to 100% against 98% in aisle middle) and places packages in four zones better (68 to 74% against 57%, and 56 to 62% for every current layout). It varies a lot with mounting: one set fell to 24%.</p></div>
+    <div class="panel"><b>What we recommend</b><p>Keep aisle corner + lib for car 4, with wall middle (one antenna per zone) as the lower-cost alternative to test next. Do not swap in the new antenna yet: record it inside an 8-antenna layout in the same session as the current antenna first.</p></div>
+  </div>
+  <div class="tiles">
+    <div class="tile"><span class="big">96%</span><span class="t">right zone, aisle corner + lib, 32 packages in antenna zones</span></div>
+    <div class="tile"><span class="big">80%</span><span class="t">right zone, aisle corner + lib, all 48 packages in six zones</span></div>
+    <div class="tile"><span class="big">93%</span><span class="t">wall middle with one antenna per zone (4 antennas), 32 packages</span></div>
+    <div class="tile"><span class="big">68–74%</span><span class="t">new antenna on four zones, one antenna per zone, against 56–62% for the current antenna</span></div>
+  </div>
+  <p class="cap">How to read the numbers. Accuracy is the share of packages placed in the right zone, measured on packages the model has not seen: the tags are split into 16 random groups, each group is held back while the model learns from the rest, and this is repeated with 5 different splits. With 32 to 48 packages one package is worth 2 to 3 points, and the 95% range of each figure is 10 to 15 points wide.</p>
+</section>
+
+<section>
+  <h2>1. What we tested</h2>
+  <p class="prose">Six zones along the rack, 8 packages each, numbered as on the ground-truth sheet: zone 1 far left (FL), zone 2 new left (NL), zone 3 left (L), zone 4 right (R), zone 5 new right (NR) and zone 6 far right (FR). The goal is to classify zones 2 to 5, which have antennas; zones 1 and 6 have none and are optional. Left Zircon ports 1 and 2 face zone 2 and ports 3 and 4 face zone 3; right Zircon ports 1 and 2 face zone 4 and ports 3 and 4 face zone 5. Odd ports carry the named antenna (aisle or wall side), even ports the lib antenna. In this report "4 zones" means zones 2 to 5 and "6 zones" means all six.</p>
+  <div class="lays" id="lays"></div>
+  <div class="legend"><span><i style="background:var(--amber)"></i>Aisle-side antenna</span><span><i style="background:var(--green)"></i>Wall-side antenna</span><span><i class="ring"></i>Lib antenna</span><span><i style="background:var(--violet)"></i>New antenna</span><span><i style="background:var(--zin);border:1px solid var(--accent)"></i>Zone with antennas</span><span>Positions sketched, not to scale.</span></div>
+  <div class="photos">
+    <figure class="ph"><img src="img/lib_aislecorner.jpg" alt="Two foam-backed lib antennas either side of the centre post, with the Zircon below them" loading="lazy"><figcaption><b>Aisle corner + lib, foam backing.</b> The two lib antennas on the centre post with the Zircon between them.</figcaption></figure>
+    <figure class="ph"><img src="img/lib_wallmiddle.jpg" alt="Front view of the rack: wall antennas on foam along the back wall and two angled lib antennas on the centre post above the boxes" loading="lazy"><figcaption><b>Wall middle + lib.</b> Wall antennas on foam behind the middle of each zone, lib antennas angled from the centre post.</figcaption></figure>
+    <figure class="ph"><img src="img/lib_wallcorner.jpg" alt="Two foam-backed wall antennas at the corner where the back wall meets the post" loading="lazy"><figcaption><b>Wall corner + lib.</b> The pair of wall antennas at the corner of the back wall.</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2>2. How accurate each layout is</h2>
+  <div class="panel">
+    <h3>All 8 antennas, packages held back from training</h3>
+    <div class="scroll"><svg class="chart" id="ch1" viewBox="0 0 640 214" role="img" aria-label="Accuracy of the four layouts on four and six zones"></svg></div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>Four zones with antennas (32 packages)</span><span><i style="background:var(--accent2)"></i>All six zones (48 packages)</span><span>Whiskers: 95% range. Dashed lines: chance (25% and 17%).</span></div>
+  </div>
+  <div class="panel">
+    <div class="scroll"><table>
+      <thead><tr><th>layout</th><th>4 zones<br>per package</th><th>4 zones<br>per run</th><th>4 zones<br>fully blind</th><th>6 zones<br>per package</th><th>6 zones<br>per run</th><th>6 zones<br>fully blind</th><th>plain rule<br>calibrated</th><th>plain rule<br>raw dBm</th></tr></thead>
+      <tbody>
+        <tr class="hi"><td>Aisle corner + lib</td><td class="num">96%</td><td class="num">91%</td><td class="num">90%</td><td class="num">80%</td><td class="num">76%</td><td class="num">75%</td><td class="num">97%</td><td class="num">72%</td></tr>
+        <tr><td>Wall middle + lib</td><td class="num">94%</td><td class="num">94%</td><td class="num">93%</td><td class="num">70%</td><td class="num">69%</td><td class="num">68%</td><td class="num">94%</td><td class="num">93%</td></tr>
+        <tr><td>Wall corner + lib</td><td class="num">86%</td><td class="num">82%</td><td class="num">87%</td><td class="num">71%</td><td class="num">69%</td><td class="num">69%</td><td class="num">84%</td><td class="num">84%</td></tr>
+        <tr><td>Aisle middle + lib</td><td class="num">82%</td><td class="num">83%</td><td class="num">82%</td><td class="num">66%</td><td class="num">66%</td><td class="num">67%</td><td class="num">81%</td><td class="num">79%</td></tr>
+      </tbody>
+    </table></div>
+    <p class="cap"><b>Per package</b>: the three runs of a package combined into one answer. <b>Per run</b>: each 120 s sweep scored on its own, closer to real use. <b>Fully blind</b>: a run and a quarter of the packages that the model saw neither of. <b>Plain rule</b>: the zone whose antennas hear the package loudest, after the per-run calibration or on raw dBm. The 95% ranges overlap (aisle corner + lib 83 to 99%, aisle middle + lib 66 to 92%), so the order is a best estimate.</p>
+  </div>
+  <div class="callout">
+    <p><b>Where the errors are.</b> In the four antenna zones aisle corner + lib gets 29 of 32 packages right in most tests, wall middle + lib 26, wall corner + lib and aisle middle + lib 24. In the two far zones, with no antenna, the best is 12 of 16 (aisle corner + lib), the worst 6 of 16 (wall middle + lib). Packages 088 and 067 are wrong in every layout. The calibrated plain rule matches the model on the antenna zones; the model earns its keep on the far zones and on damaged readings.</p>
+  </div>
+
+  <h3>Each antenna type alone, and together</h3>
+  <div class="panel">
+    <div class="scroll"><table>
+      <thead><tr><th>layout</th><th>4 zones<br>named alone</th><th>4 zones<br>lib alone</th><th>4 zones<br>both (8)</th><th>6 zones<br>named alone</th><th>6 zones<br>lib alone</th><th>6 zones<br>both (8)</th></tr></thead>
+      <tbody>
+        <tr><td>Aisle corner + lib</td><td class="num">84%</td><td class="num">86%</td><td class="num">96%</td><td class="num">65%</td><td class="num">69%</td><td class="num">80%</td></tr>
+        <tr><td>Aisle middle + lib</td><td class="num">85%</td><td class="num">71%</td><td class="num">82%</td><td class="num">66%</td><td class="num">40%</td><td class="num">66%</td></tr>
+        <tr class="hi"><td>Wall middle + lib</td><td class="num">93%</td><td class="num">81%</td><td class="num">94%</td><td class="num">72%</td><td class="num">56%</td><td class="num">70%</td></tr>
+        <tr><td>Wall corner + lib</td><td class="num">75%</td><td class="num">77%</td><td class="num">86%</td><td class="num">71%</td><td class="num">58%</td><td class="num">71%</td></tr>
+      </tbody>
+    </table></div>
+    <p class="cap">"Alone" keeps one antenna per zone (4 antennas). Wall middle on its own is within a point of all 8 antennas. In aisle corner and wall corner the second antenna per zone adds 9 to 12 points on four zones; in aisle middle it adds nothing (82% against 85% for aisle middle alone). Under simulated damage (reflections, a lost antenna, gain errors) one antenna per zone costs wall middle about 2 points and the others 4 to 10. A dead Zircon takes every layout to about half.</p>
+  </div>
+
+  <h3>Boxes turned from front to top (wall corner + lib)</h3>
+  <div class="panel">
+    <div class="scroll"><table>
+      <thead><tr><th>recording</th><th>4 zones<br>per package</th><th>4 zones<br>per run</th><th>4 zones<br>fully blind</th><th>6 zones<br>per package</th><th>6 zones<br>per run</th><th>6 zones<br>fully blind</th></tr></thead>
+      <tbody>
+        <tr><td>Boxes facing front</td><td class="num">86%</td><td class="num">82%</td><td class="num">87%</td><td class="num">71%</td><td class="num">69%</td><td class="num">69%</td></tr>
+        <tr><td>Boxes turned to the top</td><td class="num">78%</td><td class="num">76%</td><td class="num">76%</td><td class="num">66%</td><td class="num">61%</td><td class="num">62%</td></tr>
+      </tbody>
+    </table></div>
+    <p class="cap">Turning the boxes cost 5 to 11 points while read counts stayed within 2 to 4%. Each recording was trained on itself, so this shows how well a layout works with the boxes in each orientation, not a model trained on one orientation meeting the other. Antennas 3 and 5 of wall corner read about 150 times per run against 600 to 1,100 for the others in both recordings, so that weakness comes from their mounting, not the box angle.</p>
+  </div>
+
+  <h3>Shorter reads</h3>
+  <div class="panel">
+    <div class="scroll"><table>
+      <thead><tr><th>read time per antenna</th><th>reads per package per antenna</th><th>4 zones</th><th>6 zones</th></tr></thead>
+      <tbody>
+        <tr><td>full 30 s</td><td class="num">15.4</td><td class="num">91%</td><td class="num">73%</td></tr>
+        <tr><td>first 15 s</td><td class="num">8.2</td><td class="num">87%</td><td class="num">71%</td></tr>
+        <tr><td>first 8 s</td><td class="num">4.7</td><td class="num">89%</td><td class="num">70%</td></tr>
+        <tr><td>first 4 s</td><td class="num">2.7</td><td class="num">88%</td><td class="num">69%</td></tr>
+      </tbody>
+    </table></div>
+    <p class="cap">Average of the four layouts, cut from the raw logs. Four seconds per antenna keeps most of the accuracy, so a sweep of about 16 s per Zircon is enough on this rack.</p>
+  </div>
+</section>
+
+<section>
+  <h2>3. Plastic backing instead of foam (aisle corner + lib)</h2>
+  <div class="prose">
+    <p>The aisle corner + lib layout was recorded again with plastic instead of foam behind each of the 8 antennas, nothing else changed: both Zircons reading at the same time, 30 s per antenna on ports 1 to 4 (120 s per run), 25 dBm, 3 runs. It was recorded twice on 3 December, the second time after the right Zircon board was replaced (antennas and cables unchanged). Both recordings go through the same model and protocol as section 2, and the foam recording was re-run in the same pass as a check (it matched its saved result exactly).</p>
+  </div>
+  <div class="photos">
+    <figure class="ph"><img src="img/lib_aislecorner_plastic_1.jpg" alt="View along the rack from the left end: zone 2 boxes in front, antennas on plastic backing under the shelf above" loading="lazy"><figcaption><b>Plastic backing, left end.</b> Zone 2 boxes (073 to 076) in front; the antennas sit on plastic under the shelf above.</figcaption></figure>
+    <figure class="ph"><img src="img/lib_aislecorner_plastic_2.jpg" alt="The left Zircon on the centre beam with four antennas on blue plastic backing around the post; boxes 07x and 200 below" loading="lazy"><figcaption><b>Left Zircon and its antennas.</b> Four antennas on blue plastic around the centre post; zone 2 (07x) and zone 3 (200) boxes below.</figcaption></figure>
+    <figure class="ph"><img src="img/lib_aislecorner_plastic_3.jpg" alt="Right end of the rack: zone 4 boxes and the right Zircon at the corner of the shelf" loading="lazy"><figcaption><b>Plastic backing, right end.</b> Zone 4 boxes (207, 208, 211, 213) and the right Zircon at the corner.</figcaption></figure>
+  </div>
+  <div class="panel">
+    <h3>Zone accuracy, foam against plastic</h3>
+    <div class="scroll"><svg class="chart" id="ch3" viewBox="0 0 640 152" role="img" aria-label="Accuracy of aisle corner plus lib with foam and with plastic backing on zones 2 to 5 and all six zones"></svg></div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>Zones 2 to 5 (32 packages)</span><span><i style="background:var(--accent2)"></i>All six zones (48 packages)</span><span>Dashed lines: chance (25% and 17%).</span></div>
+  </div>
+  <div class="panel">
+    <div class="scroll"><table>
+      <thead><tr><th>recording</th><th>zones 2–5<br>per package</th><th>zones 2–5<br>per run</th><th>zones 2–5<br>range of 5 splits</th><th>6 zones<br>per package</th><th>6 zones<br>per run</th><th>reader reads per run<br>left / right Zircon</th></tr></thead>
+      <tbody>
+        <tr><td>Foam (section 2)</td><td class="num">96%</td><td class="num">91%</td><td class="num">94–97%</td><td class="num">80%</td><td class="num">76%</td><td class="num">left captured by hand</td></tr>
+        <tr><td>Plastic, previous right Zircon</td><td class="num">95%</td><td class="num">92%</td><td class="num">94–97%</td><td class="num">70%</td><td class="num">66%</td><td class="num">3,155 / <span class="bad">1,251</span></td></tr>
+        <tr class="hi"><td>Plastic, right Zircon replaced</td><td class="num">98%</td><td class="num">95%</td><td class="num">97–100%</td><td class="num">74%</td><td class="num">72%</td><td class="num">2,606 / 2,546</td></tr>
+      </tbody>
+    </table></div>
+    <p class="cap">Same hidden-package protocol as section 2 (16 groups held back in turn, 5 splits). Reader reads are the Zircon's own totals for the four antennas, mean of 3 runs. On zones 2 to 5 one package is about 3 points, so all three recordings are within one package of each other.</p>
+  </div>
+  <div class="panel">
+    <h3>Each antenna: which zone it hears loudest</h3>
+    <div class="scroll"><table>
+      <thead><tr><th>antenna</th><th>should face</th><th>foam</th><th>plastic, previous right Zircon</th><th>plastic, right Zircon replaced</th><th>logged reads per run<br>previous → replaced</th></tr></thead>
+      <tbody>
+        <tr><td>1 · left port 1, aisle corner</td><td class="num">zone 2</td><td class="num ok">zone 2</td><td class="num bad">zone 3, own zone 5.7 dB lower</td><td class="num bad">zone 3, own zone 3.3 dB lower</td><td class="num">868 → 742</td></tr>
+        <tr><td>2 · left port 2, lib</td><td class="num">zone 2</td><td class="num ok">zone 2</td><td class="num ok">zone 2</td><td class="num ok">zone 2</td><td class="num">858 → 596</td></tr>
+        <tr><td>3 · left port 3, aisle corner</td><td class="num">zone 3</td><td class="num ok">zone 3</td><td class="num ok">zone 3</td><td class="num ok">zone 3</td><td class="num mid">218 → 290</td></tr>
+        <tr><td>4 · left port 4, lib</td><td class="num">zone 3</td><td class="num ok">zone 3</td><td class="num ok">zone 3</td><td class="num ok">zone 3</td><td class="num">969 → 755</td></tr>
+        <tr><td>5 · right port 1, aisle corner</td><td class="num">zone 4</td><td class="num ok">zone 4</td><td class="num bad">zone 5, own zone 6.9 dB lower</td><td class="num bad">zone 5, own zone 2.1 dB lower</td><td class="num">274 → 575</td></tr>
+        <tr><td>6 · right port 2, lib</td><td class="num">zone 4</td><td class="num ok">zone 4</td><td class="num ok">zone 4</td><td class="num ok">zone 4</td><td class="num">418 → 693</td></tr>
+        <tr><td>7 · right port 3, aisle corner</td><td class="num">zone 5</td><td class="num ok">zone 5</td><td class="num ok">zone 5</td><td class="num ok">zone 5</td><td class="num">202 → 493</td></tr>
+        <tr><td>8 · right port 4, lib</td><td class="num">zone 5</td><td class="num ok">zone 5</td><td class="num ok">zone 5</td><td class="num ok">zone 5</td><td class="num">320 → 607</td></tr>
+      </tbody>
+    </table></div>
+    <p class="cap">Loudest zone: the zone whose packages have the highest mean peak RSSI on that antenna, over the 3 runs. Logged reads count only the 48 packages on the sheet, so they are lower than the reader's totals.</p>
+  </div>
+  <div class="callout">
+    <p><b>Plastic backing works as well as foam on zones 2 to 5.</b> 95% and 98% against 96% for foam, within one package. With the replaced right Zircon two of the five splits placed all 32 packages correctly.</p>
+    <p><b>The previous right Zircon was weak, not its port.</b> It logged 1,251 reads per run against 3,155 on the left. The replacement board, with the same antennas and cables, logged 2,546, and antennas 5 to 8 were 4 to 9 dB louder.</p>
+    <p><b>Two corner antennas point one zone inward.</b> With plastic, antenna 1 (left port 1) hears zone 3 louder than its own zone 2, and antenna 5 (right port 1) hears zone 5 louder than its own zone 4, on both boards; with foam every antenna heard its own zone loudest. The lib antennas facing the same zones cover for them on zones 2 to 5, but zones 1 and 6 fall 6 to 10 points (74% and 70% against 80%), and those outer packages depend on the corner antennas. Antenna 3 also stays the weakest on the left Zircon (218 and 290 reads per run).</p>
+  </div>
+</section>
+
+<section>
+  <h2>4. The new antenna against the current antenna</h2>
+  <div class="prose">
+    <p>Both antennas are compared in the same single-antenna test: one antenna on the left zone (left board) and one on the right zone (right board), one board at a time, about 60 s per run at 25 dBm. The current antenna was recorded this way on 25 November (aisle corner, aisle middle, lid middle, wall corner) and 30 November (wall middle); the new antenna on 1 December (aisle middle in three sets, wall middle once).</p>
+    <p>All sets go through the same model on the same packages, with the left antenna as one input and the right antenna as the other, and are scored on two zones (zone 3 against zone 4, 16 packages) and four zones (zones 2 to 5, 32 packages). Only zones 3 and 4 have an antenna in this test, so the four-zone score is much harder than in the 8-antenna layouts and cannot be compared with them. The 8-antenna recordings are not used here.</p>
+    <p>The new antenna comes in two types, bronze and silver. Every set scored below is bronze. The silver type, tested afterwards in aisle corner and aisle middle, appears in the photos but is not scored in this report yet.</p>
+  </div>
+  <div class="photos four">
+    <figure class="ph"><img src="img/lib_middle_bronze.jpg" alt="Bronze new antenna on foam mounted beside the Zircon under the shelf" loading="lazy"><figcaption><b>Bronze, lib middle.</b> The bronze antenna on foam beside the Zircon.</figcaption></figure>
+    <figure class="ph"><img src="img/wall_middle_bronze.jpg" alt="Bronze new antenna on foam at the wall-side edge of the shelf next to the Zircon" loading="lazy"><figcaption><b>Bronze, wall middle.</b> Mounted at the wall side next to the Zircon.</figcaption></figure>
+    <figure class="ph"><img src="img/aisle_corner_silver_0_3.jpg" alt="Silver new antenna on foam at the aisle corner beside the Zircon" loading="lazy"><figcaption><b>Silver, aisle corner.</b> The silver type at the aisle corner.</figcaption></figure>
+    <figure class="ph"><img src="img/aisle_middle_silver.jpg" alt="Two silver new antennas on foam under the shelf, one beside the Zircon and one further along" loading="lazy"><figcaption><b>Silver, aisle middle.</b> Two silver antennas along the aisle edge.</figcaption></figure>
+  </div>
+
+  <div class="panel">
+    <h3>Zone accuracy, one antenna per zone</h3>
+    <div class="scroll"><svg class="chart" id="ch2" viewBox="0 0 640 392" role="img" aria-label="Accuracy of the new and current antennas on two and four zones"></svg></div>
+    <div class="legend"><span><i style="background:var(--violet)"></i>New antenna (1 Dec)</span><span><i style="background:var(--accent)"></i>Current antenna, same layout (Nov)</span><span><i style="background:var(--accent2)"></i>Current antenna, other layouts (Nov)</span><span>Top bar of each pair: 2 zones, L against R (chance 50%). Bottom bar: 4 zones (chance 25%).</span></div>
+  </div>
+
+  <div class="panel">
+    <div class="scroll"><table>
+      <thead><tr><th>antenna and layout</th><th>runs</th><th>level on<br>own zone</th><th>margin over<br>next zone</th><th>separation from<br>next zone</th><th>reads per<br>package, 30 s</th><th>2 zones<br>model</th><th>4 zones<br>model</th><th>4 zones<br>per run</th></tr></thead>
+      <tbody>
+        <tr><td><b>New</b>, aisle middle: L port 4, R port 3</td><td class="num">3</td><td class="num">−31.3 / −34.0</td><td class="num">8.1 / 6.6 dB</td><td class="num">0.98 / 0.85</td><td class="num">23 / 17</td><td class="num">99%</td><td class="num">68%</td><td class="num">68%</td></tr>
+        <tr><td><b>New</b>, aisle middle: same L, R rerun</td><td class="num">3</td><td class="num">−31.3 / −35.5</td><td class="num">8.1 / 5.3 dB</td><td class="num">0.98 / 0.79</td><td class="num">23 / 14</td><td class="num">100%</td><td class="num">74%</td><td class="num">69%</td></tr>
+        <tr><td><b>New</b>, aisle middle: both port 4, after the setup change</td><td class="num">3</td><td class="num">−38.4 / −39.3</td><td class="num">5.5 / 4.9 dB</td><td class="num">0.75 / 0.79</td><td class="num">26 / 23</td><td class="num bad">63%</td><td class="num bad">24%</td><td class="num bad">23%</td></tr>
+        <tr class="hi"><td><b>Current</b>, aisle middle: L port 4, R port 3</td><td class="num">3</td><td class="num">−31.9 / −36.6</td><td class="num">14.1 / 6.0 dB</td><td class="num">0.98 / 0.85</td><td class="num">29 / 27</td><td class="num">98%</td><td class="num">57%</td><td class="num">55%</td></tr>
+        <tr class="flag"><td><b>New</b>, wall middle: L port 3 (flagged), R port 4</td><td class="num">3</td><td class="num">−45.3 / −37.0</td><td class="num">3.1 / 9.0 dB</td><td class="num">0.60 / 0.97</td><td class="num">4 / 20</td><td class="num">79%</td><td class="num">64%</td><td class="num">61%</td></tr>
+        <tr class="hi"><td><b>Current</b>, wall middle: L port 4, R port 3</td><td class="num">2</td><td class="num">−42.8 / −41.9</td><td class="num">7.2 / 7.0 dB</td><td class="num">0.92 / 0.87</td><td class="num">25 / 28</td><td class="num">83%</td><td class="num">62%</td><td class="num">61%</td></tr>
+        <tr><td><b>Current</b>, lid middle</td><td class="num">3</td><td class="num">−32.3 / −32.1</td><td class="num">11.2 / 5.6 dB</td><td class="num">0.93 / 0.82</td><td class="num">28 / 22</td><td class="num">99%</td><td class="num">59%</td><td class="num">61%</td></tr>
+        <tr><td><b>Current</b>, wall corner</td><td class="num">3</td><td class="num">−33.4 / −36.3</td><td class="num">11.7 / 11.4 dB</td><td class="num">0.96 / 0.89</td><td class="num">23 / 22</td><td class="num">81%</td><td class="num">56%</td><td class="num">58%</td></tr>
+        <tr><td><b>Current</b>, aisle corner (only the 16 L and R boxes)</td><td class="num">3</td><td class="num">−38.5 / −32.5</td><td class="num">9.6 / 5.1 dB</td><td class="num">0.88 / 0.70</td><td class="num">29 / 30</td><td class="num">88%</td><td class="num">n/a</td><td class="num">n/a</td></tr>
+      </tbody>
+    </table></div>
+    <p class="cap">Signal columns give the left / right antenna. Level is the mean peak RSSI of the packages in the zone the antenna faces; margin is how much louder that zone is than its neighbours; separation is the chance that a package in its zone is louder than one in the neighbouring zone (1.00 = always, 0.50 = a coin toss). Model columns: share of packages in the right zone, held back from training, mean of 5 splits; per run scores every run on its own. The current wall-middle left log has only 2 usable runs (the first one partial), so that set uses 2 runs; two other current runs were cut short in the capture (wall corner left and lid middle right, run 1).</p>
+  </div>
+
+  <div class="callout v">
+    <p><b>Left against right, the new antenna matches the best current layouts.</b> With the first two aisle-middle sets it placed 99 to 100% of the 16 packages in L or R, the same as the current antenna in aisle middle (98%) and lid middle (99%), and above wall corner (81%) and aisle corner (88%).</p>
+    <p><b>On four zones it is the best single-antenna result so far.</b> 68 and 74% in aisle middle against 57% for the current antenna in the same layout and 56 to 62% for every other current layout, 4 to 5 more packages of 32. In wall middle the two antennas are level (64% against 62%), even though the new antenna's left run was faulty; the new right antenna had the cleanest signal of any single antenna here (9.0 dB margin, 0.97 separation, against 7.0 dB and 0.87 for the current one).</p>
+    <p><b>It depends strongly on how it is mounted.</b> After the setup change with both antennas on port 4, the margin over the neighbouring zone fell from 6 to 8 dB to about 5 dB and accuracy fell to 63% on two zones and 24% on four, which is chance. The wall-middle left run (port 3) heard the right zone louder than its own and only 4 reads per package in 30 s, so it is flagged as misaimed or faulty.</p>
+  </div>
+  <div class="panel">
+    <h3>Limits of this comparison</h3>
+    <ul class="l">
+      <li>Different days: the current antenna was recorded on 25 and 30 November, the new one on 1 December. Repeat runs of the new antenna moved its four-zone score by 6 points (68% and 74%).</li>
+      <li>Neither antenna heard any of the far-zone packages (055 to 070) in these single-antenna tests, so they are scored on two and four zones only.</li>
+      <li>One mounting of the new antenna (both on port 4) gave chance-level results, and one run (wall middle left) looks misaimed: the new antenna's best results have not yet been repeated on a second day.</li>
+      <li>16 and 32 packages: one package is 6 and 3 points.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>5. Recommendation</h2>
+  <div class="callout">
+    <p><b>Keep aisle corner + lib for car 4.</b> It is still the most accurate (96% on the antenna zones, 80% on all six) and has the most packages right in the zones without antennas (12 of 16).</p>
+    <p><b>Plastic backing is fine for zones 2 to 5.</b> It scored 95 to 98% against 96% with foam. Re-aim antennas 1 and 5 (port 1 on each Zircon) at their own zones before relying on it for zones 1 and 6, and keep the previous right Zircon board out of the rig.</p>
+    <p><b>Test wall middle with one antenna per zone as the cheaper option.</b> With 4 antennas instead of 8 it reached 93%, and it is the only layout where the plain rule on raw dBm already scores 93%, so it relies least on calibration.</p>
+    <p><b>Keep testing the new antenna before switching.</b> It gave the best single-antenna results so far, but one mounting gave chance-level results and the best sets have not been repeated on a second day. Repeat the aisle-middle and wall-middle single-antenna runs with both antennas on the same day, then record it inside an 8-antenna layout.</p>
+  </div>
+  <div class="panel">
+    <h3>Next steps</h3>
+    <ul class="l">
+      <li>Repeat the single-antenna aisle-middle and wall-middle runs with the new and the current antenna on the same day, with the mounting written down, then record the new antenna as the named antenna in wall middle + lib (8 antennas, 48 packages).</li>
+      <li>Fix the mounting of wall corner antennas 3 and 5 before using that layout again.</li>
+      <li>With plastic backing, re-aim aisle corner antennas 1 and 5 so each hears its own zone loudest, check antenna 3 on the left Zircon (about 250 reads per run against 600 to 900 for the others), and record one more run to see if zones 1 and 6 return to the foam level.</li>
+      <li>Score the silver new antenna (aisle corner and aisle middle sets) the same way as the bronze one.</li>
+      <li>Record a second day and a second power level for aisle corner + lib and wall middle + lib.</li>
+      <li>Decide whether the far zones need their own antennas: without them the best layout places 12 of 16.</li>
+      <li>Keep a bench power supply with at least 1 A of headroom per board: the weak supply made boards reboot when the reader started.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>6. What this evidence does not show</h2>
+  <ul class="l prose">
+    <li><b>Small sample.</b> 48 packages, 3 runs, one power level. The four layouts' 95% ranges overlap.</li>
+    <li><b>One rack, one day.</b> The car will have different shelving, packages and metal. A second day has not been recorded, except aisle corner + lib with plastic backing, which changed the backing at the same time.</li>
+    <li><b>Tag orientation.</b> Only one change was tested (boxes turned to the top), and it cost 5 to 11 points.</li>
+    <li><b>The far zones.</b> Zones without an antenna stay near 50 to 60% in every layout.</li>
+    <li><b>The new antenna.</b> Four short sets with one antenna per zone on one day; it has not been run inside an 8-antenna layout.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Appendix</h2>
+  <details class="app">
+    <summary>All 48 packages, fully blind, by layout</summary>
+    <p class="cap">Each package tested 15 times per layout (3 runs × 5 splits) without being seen in training. OK = right in at least half the tests (share shown when under 90%); X = wrong in most, with the zone given most often and the share right.</p>
+    <div class="scroll"><table class="tagtab" id="tagtab"><thead><tr><th>package</th><th>zone</th><th>aisle corner + lib</th><th>aisle middle + lib</th><th>wall middle + lib</th><th>wall corner + lib</th></tr></thead><tbody></tbody></table></div>
+  </details>
+  <details class="app">
+    <summary>The earlier recordings (30 November report)</summary>
+    <div class="scroll"><table>
+      <thead><tr><th>layout (earlier antennas)</th><th>antennas</th><th>original 16 packages</th><th>32 packages</th></tr></thead>
+      <tbody>
+        <tr><td>Aisle corner</td><td class="num">2</td><td class="num">14 / 16</td><td class="num">not recorded</td></tr>
+        <tr><td>Aisle middle</td><td class="num">2</td><td class="num">16 / 16</td><td class="num">62%</td></tr>
+        <tr><td>Lib middle</td><td class="num">2</td><td class="num">15 / 16</td><td class="num">59%</td></tr>
+        <tr><td>Wall corner</td><td class="num">2</td><td class="num">13 / 16</td><td class="num">59%</td></tr>
+        <tr><td>Wall middle</td><td class="num">2</td><td class="num">not run separately</td><td class="num">55%</td></tr>
+        <tr><td>Aisle middle + lib</td><td class="num">4</td><td class="num">16 / 16</td><td class="num">73%</td></tr>
+        <tr><td>Wall middle + lib</td><td class="num">4</td><td class="num">14.5 / 16</td><td class="num">80%</td></tr>
+      </tbody>
+    </table></div>
+    <p class="cap">Two to four antennas, only the two middle zones with antennas, an earlier model version. With antennas on all four middle zones the same rack now reaches 82 to 96%, which confirms the earlier finding that every zone to be told apart needs its own antenna.</p>
+  </details>
+  <details class="app">
+    <summary>Method, data and files</summary>
+    <ul class="l">
+      <li><b>Model.</b> Flat model of the zircon_zone_model package: per-run calibration (median package at −40 dBm and 50 reads per antenna), 260 features from 8 antennas, gradient-boosted trees and logistic regression averaged, training with shifted and damaged copies. The saved, audited results of the package are used for sections 1 and 2; one layout was re-run as a check and matched exactly (wall middle + lib, 94.4% per package, 93.8% per run).</li>
+      <li><b>New against current antenna.</b> The same model and protocol on 2-antenna datasets built from the single-antenna logs (left antenna and right antenna as the two inputs, runs paired by trial number). Packages neither antenna heard in a run count as answers, so a weak antenna is not flattered. Script: <code>analysis/new_antenna_model.py</code>, results in <code>analysis/out/new_antenna_model.json</code>.</li>
+      <li><b>Plastic backing.</b> Logs <code>lib_aislecorner_plastic_*</code> and <code>lib_aislecorner_plastic_newR_*</code> (right Zircon replaced), prepared with the package's <code>prep_layout.py</code> into <code>data_aisle_corner_plastic</code> and <code>data_aisle_corner_plastic_newR</code> and scored with its <code>verify_all</code> hidden-package test; per-antenna check in <code>analysis/port_compare.py</code>.</li>
+      <li><b>Logs.</b> <code>lib_aislecorner_*</code>, <code>lib_aislecenter_*</code>, <code>lib_wallcenter_*</code>, <code>lib_wallcorner_*</code>, <code>lib_wallcorner_boxtop_*</code> (left and right Zircon, runs 1 to 3) and <code>new_antenna/</code> in the smart_driver_2 repository; current-antenna single-antenna logs <code>aisle_corner_*_25db_t1..t3</code>, <code>aisle_middle_*</code>, <code>lid_middle_*</code>, <code>wall_corner_*</code> and <code>wall_middle_*_25db_t123.txt</code>.</li>
+      <li><b>Ground truth.</b> The sheet <code>ground_truth.png</code>: far left 055–062, new left 073–081 (no 078), left 199–206, right 207–215 (no 212), new right 082–089, far right 063–070. Tags 0212, 0216 and 0261 are not on the sheet and are left out.</li>
+      <li><b>Quality.</b> Every 8-antenna run covers the full 120 s and its logged reads match the reader's own totals. The aisle corner recording was captured by hand with about 2.5 times fewer reads on the left Zircon; the others were captured by the run script.</li>
+    </ul>
+  </details>
+</section>
+</div>
+
+<script>
+(function(){
+  const NS="http://www.w3.org/2000/svg";
+  function el(tag,attrs,parent,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e;}
+
+  /* ---- layout cards: top view, wall at the top, aisle at the bottom ---- */
+  const Z=["FL","NL","L","R","NR","FR"], W=300, H=120, X0=12, ZW=46, Y0=26, ZH=56;
+  const zx=i=>X0+i*ZW;
+  // antenna placements per zone index 1..4; corner = at the outer end of each zone pair
+  const corner=i=>(i===1?zx(1)+4:i===2?zx(3)-4:i===3?zx(3)+4:zx(5)-4);
+  const middle=i=>zx(i)+ZW/2;
+  const LAYS=[
+    {t:"Aisle corner + lib",d:"Aisle-side antennas and lib antennas at the outer ends of each zone pair. The car-4 design.",named:"aisle",pos:corner,libpos:corner,
+     dl:[["4 zones","96%"],["6 zones","80%"],["fully blind, 4 zones","90%"]],n:"Left Zircon logged about 2.5 times fewer reads (captured by hand)."},
+    {t:"Wall middle + lib",d:"Wall-side antennas behind the middle of each zone, lib antennas at the pair ends.",named:"wall",pos:middle,libpos:corner,
+     dl:[["4 zones","94%"],["6 zones","70%"],["one antenna per zone","93%"]],n:"Highest plain-rule score on raw dBm (93%)."},
+    {t:"Wall corner + lib",d:"Wall-side antennas and lib antennas at the outer ends of each zone pair.",named:"wall",pos:corner,libpos:corner,
+     dl:[["4 zones","86%"],["6 zones","71%"],["boxes turned to top","78%"]],n:"Antennas 3 and 5 read about 150 times per run: check their mounting."},
+    {t:"Aisle middle + lib",d:"Aisle-side antennas in front of the middle of each zone, lib antennas at the pair ends.",named:"aisle",pos:middle,libpos:corner,
+     dl:[["4 zones","82%"],["6 zones","66%"],["aisle middle alone","85%"]],n:"Lib alone is weakest here (71% on four zones)."},
+    {t:"Wall corner + lib, boxes to the top",d:"Same antennas as wall corner + lib; every box turned so its front faces up.",named:"wall",pos:corner,libpos:corner,
+     dl:[["4 zones","78%"],["6 zones","66%"],["change from front","−8 / −5 pts"]],n:"Read counts changed by only 2 to 4%."},
+    {t:"New antenna, one per zone",d:"Hand-built antenna on L (left board) and R (right board), aisle middle or wall middle, one board at a time, 60 s.",named:"new",pos:middle,only:[2,3],
+     dl:[["2 zones (L vs R)","99–100%"],["4 zones","68–74%"],["after setup change","24%"]],n:"Never heard the far-zone packages.",cls:"new"}
+  ];
+  const host=document.getElementById("lays");
+  LAYS.forEach(L=>{
+    const card=document.createElement("div"); card.className="lcard"+(L.cls?" "+L.cls:"");
+    const h=document.createElement("h3"); h.textContent=L.t; card.appendChild(h);
+    const svg=el("svg",{class:"tv",viewBox:`0 0 ${W} ${H}`,role:"img","aria-label":"Top view of "+L.t},card);
+    el("line",{class:"wl",x1:X0,y1:Y0-8,x2:X0+6*ZW,y2:Y0-8},svg); el("text",{class:"sl",x:X0,y:Y0-12},svg,"wall");
+    el("text",{class:"sl",x:X0,y:Y0+ZH+26},svg,"aisle");
+    Z.forEach((z,i)=>{const on=L.only?L.only.includes(i):(i>=1&&i<=4);
+      el("rect",{class:on?"z4":"z0",x:zx(i)+1,y:Y0,width:ZW-2,height:ZH,rx:3},svg);
+      el("text",{class:"zl",x:zx(i)+ZW/2,y:Y0+ZH/2+3,"text-anchor":"middle"},svg,z);});
+    const idx=L.only||[1,2,3,4];
+    idx.forEach(i=>{const x=L.pos(i); const y=L.named==="wall"?Y0-4:Y0+ZH+4;
+      el("rect",{class:L.named==="new"?"na":L.named,x:x-5,y:y-5,width:10,height:10,rx:1.5},svg);
+      if(L.libpos){el("circle",{class:"lib",cx:L.libpos(i),cy:Y0+12,r:5},svg);}});
+    const d=document.createElement("p"); d.className="d"; d.textContent=L.d; card.appendChild(d);
+    const dl=document.createElement("dl"); L.dl.forEach(([k,v])=>{const dt=document.createElement("dt");dt.textContent=k;const dd=document.createElement("dd");dd.textContent=v;dl.append(dt,dd);}); card.appendChild(dl);
+    const n=document.createElement("p"); n.className="n"; n.textContent=L.n; card.appendChild(n);
+    host.appendChild(card);
+  });
+
+  /* ---- chart 1: layouts, four and six zones, with 95% ranges ---- */
+  function axis(svg,x0,x1,y0,y1,ticks){ticks.forEach(t=>{const x=x0+(x1-x0)*t/100;el("line",{class:"grid",x1:x,y1:y0,x2:x,y2:y1},svg);el("text",{class:"ax",x:x,y:y1+14,"text-anchor":"middle"},svg,t+"%");});}
+  (function(){
+    const svg=document.getElementById("ch1"), x0=170, x1=600, y0=8;
+    const D=[["Aisle corner + lib",96,83,99,80,67,89],["Wall middle + lib",94,81,99,70,56,81],["Wall corner + lib",86,70,94,71,57,82],["Aisle middle + lib",82,66,92,66,52,78]];
+    const row=44, bh=15, y1=y0+D.length*row;
+    axis(svg,x0,x1,y0,y1,[0,25,50,75,100]);
+    const sx=v=>x0+(x1-x0)*v/100;
+    [[25,"25%"],[16.7,""]].forEach(([c])=>el("line",{class:"chance",x1:sx(c),y1:y0,x2:sx(c),y2:y1},svg));
+    D.forEach((r,i)=>{const y=y0+i*row+6;
+      el("text",{x:x0-10,y:y+bh+4,"text-anchor":"end"},svg,r[0]);
+      [[r[1],r[2],r[3],"b4",0],[r[4],r[5],r[6],"b6",bh+2]].forEach(([v,lo,hi,c,dy])=>{
+        el("rect",{class:c,x:x0,y:y+dy,width:sx(v)-x0,height:bh,rx:2},svg);
+        el("line",{class:"err",x1:sx(lo),y1:y+dy+bh/2,x2:sx(hi),y2:y+dy+bh/2},svg);
+        el("line",{class:"err",x1:sx(lo),y1:y+dy+3,x2:sx(lo),y2:y+dy+bh-3},svg);
+        el("line",{class:"err",x1:sx(hi),y1:y+dy+3,x2:sx(hi),y2:y+dy+bh-3},svg);
+        el("text",{class:"val",x:sx(hi)+5,y:y+dy+bh-3},svg,v+"%");});});
+  })();
+
+  /* ---- chart 3: foam vs plastic backing, zones 2-5 and six zones ---- */
+  (function(){
+    const svg=document.getElementById("ch3"), x0=210, x1=590, y0=8;
+    const D=[["Foam",96,80],["Plastic, previous right Zircon",95,70],["Plastic, right Zircon replaced",98,74]];
+    const row=40, bh=15, y1=y0+D.length*row;
+    const sx=v=>x0+(x1-x0)*v/100;
+    axis(svg,x0,x1,y0,y1,[0,25,50,75,100]);
+    [25,16.7].forEach(c=>el("line",{class:"chance",x1:sx(c),y1:y0,x2:sx(c),y2:y1},svg));
+    D.forEach((r,i)=>{const y=y0+i*row+4;
+      el("text",{x:x0-10,y:y+bh+4,"text-anchor":"end"},svg,r[0]);
+      [[r[1],"b4",0],[r[2],"b6",bh+2]].forEach(([v,c,dy])=>{
+        el("rect",{class:c,x:x0,y:y+dy,width:sx(v)-x0,height:bh,rx:2},svg);
+        el("text",{class:"val",x:sx(v)+5,y:y+dy+bh-3},svg,v+"%");});});
+  })();
+
+  /* ---- photos: click to enlarge ---- */
+  (function(){
+    const dlg=document.createElement("dialog"); dlg.className="zoom"; const im=document.createElement("img"); dlg.appendChild(im); document.body.appendChild(dlg);
+    dlg.addEventListener("click",()=>dlg.close());
+    document.querySelectorAll("figure.ph img").forEach(p=>p.addEventListener("click",()=>{im.src=p.src; im.alt=p.alt; if(dlg.showModal) dlg.showModal();}));
+  })();
+
+  /* ---- chart 2: new vs current antenna, two and four zones ---- */
+  (function(){
+    const svg=document.getElementById("ch2"), x0=250, x1=590, y0=8;
+    const D=[["New: aisle middle, first set",99,68,"bn"],["New: aisle middle, R rerun",100,74,"bn"],["New: aisle middle, both port 4",63,24,"bn"],
+             ["Current: aisle middle",98,57,"bc"],["New: wall middle (L flagged)",79,64,"bn"],["Current: wall middle",83,62,"bc"],
+             ["Current: lid middle",99,59,"bcl"],["Current: wall corner",81,56,"bcl"],["Current: aisle corner (2 zones only)",88,null,"bcl"]];
+    const row=40, bh=14, y1=y0+D.length*row;
+    const sx=v=>x0+(x1-x0)*v/100;
+    axis(svg,x0,x1,y0,y1,[0,25,50,75,100]);
+    D.forEach((r,i)=>{const y=y0+i*row+5;
+      el("text",{x:x0-10,y:y+bh+4,"text-anchor":"end"},svg,r[0]);
+      [[r[1],0,1],[r[2],bh+2,.62]].forEach(([v,dy,op])=>{
+        if(v==null){el("text",{class:"ax",x:x0+4,y:y+dy+bh-3},svg,"not recorded: only the L and R boxes");return;}
+        el("rect",{class:r[3],x:x0,y:y+dy,width:sx(v)-x0,height:bh,rx:2,"fill-opacity":op},svg);
+        el("text",{class:"val",x:sx(v)+5,y:y+dy+bh-3},svg,v+"%");});});
+  })();
+
+  /* ---- appendix: all 48 packages ---- */
+  const T=`0055 FL|X NL 40|OK 60|X NL 33|X NL 20
+0056 FL|OK 86|OK 86|OK 73|OK 73
+0057 FL|X FR 0|OK 80|OK 80|OK
+0058 FL|X NL 13|X FR 26|X FR 40|OK
+0059 FL|OK 60|OK|X FR 46|OK
+0060 FL|OK 73|X NL 40|X NL 26|OK 86
+0061 FL|OK|OK 86|OK 73|OK
+0062 FL|OK 73|OK 66|X FR 33|X FR 13
+0073 NL|X FL 26|OK 66|X FL 0|OK 73
+0074 NL|OK 80|X FL 0|OK 60|OK
+0075 NL|OK|OK|OK|OK
+0076 NL|OK 53|OK|X FL 13|OK 80
+0077 NL|OK|OK|X L 6|X L 26
+0079 NL|OK|OK 86|OK|OK 60
+0080 NL|OK|OK|OK 60|OK
+0081 NL|OK 60|OK|OK|X FL 20
+0199 L|OK|OK|OK|OK
+0200 L|OK|X NL 0|OK|X FR 46
+0201 L|OK|OK|OK|X R 33
+0202 L|OK|OK 66|OK|X FR 40
+0203 L|OK|OK 80|OK|OK
+0204 L|OK 86|OK|OK|OK 60
+0205 L|OK|OK|OK|OK
+0206 L|OK 60|OK|OK|OK 80
+0207 R|OK|X NL 20|OK|OK
+0208 R|OK|OK|OK|OK 60
+0209 R|OK|OK|OK|OK
+0210 R|OK|OK|OK|OK
+0211 R|OK|OK|OK|OK
+0213 R|OK 66|X NR 40|OK|OK
+0214 R|OK 66|X FR 13|OK|OK
+0215 R|OK|OK|OK|OK
+0082 NR|OK|OK 53|X FR 33|OK 80
+0083 NR|X FR 20|X FR 46|OK 60|OK
+0084 NR|OK|OK|X FR 46|OK 73
+0085 NR|OK 60|X R 0|OK|X R 0
+0086 NR|OK|OK|OK 86|X FR 46
+0087 NR|OK|OK 86|OK 80|OK 66
+0088 NR|X R 0|X FR 13|X FR 13|X FR 20
+0089 NR|OK|OK 60|OK|OK
+0063 FR|OK 60|OK 86|X FL 40|OK 80
+0064 FR|OK 86|OK|X NR 26|X NR 0
+0065 FR|OK 86|OK|X NR 13|OK 73
+0066 FR|OK|X NR 46|OK|OK 73
+0067 FR|X R 0|X NR 0|X FL 13|X L 46
+0068 FR|OK 73|X FL 0|OK 60|X R 13
+0069 FR|OK 53|X NR 26|OK|OK
+0070 FR|OK 73|X NR 6|X NR 13|X NR 0`;
+  const tb=document.querySelector("#tagtab tbody");
+  T.split("\n").forEach(line=>{const [head,...cells]=line.split("|"); const [tag,zone]=head.split(" ");
+    const tr=document.createElement("tr"); [tag,zone].forEach(v=>{const td=document.createElement("td");td.textContent=v;tr.appendChild(td);});
+    cells.forEach(c=>{const td=document.createElement("td"); const p=c.split(" ");
+      if(p[0]==="OK"){td.textContent=p[1]?"OK "+p[1]+"%":"OK"; if(p[1]) td.className="P";}
+      else {td.textContent="X "+p[1]+" ("+p[2]+"% right)"; td.className="X";}
+      tr.appendChild(td);});
+    tb.appendChild(tr);});
+})();
+</script>

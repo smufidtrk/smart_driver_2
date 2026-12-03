@@ -1,0 +1,90 @@
+<title>Zircon Zone Model and Features</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* layout: a sticky section index and seven short sections, each: what it is, then the details */
+:root{--bg:#f4f6f8;--surface:#fff;--ink:#15212c;--muted:#5a6773;--line:#d8dee4;--tint:#eaeff3;--a:#2b6aa3;--ok:#1d7a4c;--warn:#8a6a10;
+--f-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--f-head:"Space Grotesk","Inter",system-ui,sans-serif;--f-mono:ui-monospace,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f151b;--surface:#172029;--ink:#e8eef3;--muted:#9aa8b4;--line:#2a3541;--tint:#202b35;--a:#6aaae6;--ok:#58c08a;--warn:#e0b04f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f151b;--surface:#172029;--ink:#e8eef3;--muted:#9aa8b4;--line:#2a3541;--tint:#202b35;--a:#6aaae6;--ok:#58c08a;--warn:#e0b04f;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 var(--f-body);padding-block:0 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:960px;margin:0 auto} p{margin:0}
+h1{font:600 30px/1.15 var(--f-head);margin:6px 0 8px} h2{font:600 21px/1.25 var(--f-head);margin:0 0 6px} h3{font:600 16px/1.3 var(--f-head);margin:18px 0 6px}
+.eyebrow{font:500 11px var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)} .lead{color:var(--muted);max-width:70ch}
+header{padding-top:28px;padding-bottom:12px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:8px 0}
+nav a{font:500 13.5px var(--f-body);color:var(--muted);text-decoration:none;padding:7px 12px;border-radius:6px;white-space:nowrap} nav a:hover{background:var(--tint);color:var(--ink)}
+section{padding-top:30px;display:flex;flex-direction:column;gap:12px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;min-width:0}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px;font-size:13.5px;min-width:0} .step b{display:block;margin-bottom:4px} .step span{color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:13.5px} th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top} th{font:500 11.5px var(--f-body);color:var(--muted)}
+td.n{font-variant-numeric:tabular-nums;text-align:right} td.t{color:var(--muted)} code{font:12.5px var(--f-mono);background:var(--tint);padding:1px 5px;border-radius:4px}
+.scroll{overflow-x:auto} .facts{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:7px}
+.note{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--warn);border-radius:0 8px 8px 0;padding:12px 16px;color:var(--muted);font-size:14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 14px} summary{cursor:pointer;font-weight:600;font-size:14px} pre{white-space:pre-wrap;word-break:break-word;font:12px/1.6 var(--f-mono);margin:10px 0 0;color:var(--muted)}
+@media (max-width:820px){.steps{grid-template-columns:1fr 1fr}} @media (max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+<div class="wrap">
+<header><p class="eyebrow">Zircon zone test</p><h1>The model and its features</h1>
+<p class="lead">What the model does with the readings of a Zircon reader, step by step, and every number it looks at. Results are in the companion page; the code and documentation are in the project folder.</p></header>
+<nav><a href="#flow">1 Flow</a><a href="#calib">2 Calibration</a><a href="#features">3 Features</a><a href="#classifier">4 Classifier</a><a href="#adaptive">5 Adaptive model</a><a href="#mainapp">6 Main app ideas</a><a href="#limits">7 Limits</a></nav>
+
+<section id="flow"><p class="eyebrow">1</p><h2>From readings to a zone</h2>
+<p class="lead">The QM100 reader gives two things per antenna and tag: how many reads, and their RSSI. Nothing else (no phase). Each Zircon reads its 4 antennas one after another, 30 s each.</p>
+<div class="steps">
+<div class="step"><b>1 Aggregate</b><span>Per antenna and tag: reads, peak, average, median and standard deviation of RSSI, over all reads of the antenna's turn.</span></div>
+<div class="step"><b>2 Calibrate</b><span>Per scan, shift each antenna so its typical tag is at -40 dBm with 50 reads.</span></div>
+<div class="step"><b>3 Describe</b><span>260 numbers: levels, counts, how each antenna compares with the others.</span></div>
+<div class="step"><b>4 Classify</b><span>HistGB and logistic regression each give a probability per zone; the two are averaged.</span></div>
+<div class="step"><b>5 Answer</b><span>The tag's runs are combined; the top zone is the answer, its probability the confidence.</span></div></div></section>
+
+<section id="calib"><p class="eyebrow">2</p><h2>Calibration</h2>
+<div class="panel"><p>For every antenna in a scan, all tags are shifted so the <b>median tag's peak is -40 dBm</b>, and read counts are scaled so the <b>median tag has 50 reads</b>. Median and average shift with the peak; the standard deviation is unchanged. It uses no zone labels.</p>
+<ul class="facts" style="margin-top:10px"><li>It cancels reader power, cable loss, antenna gain and a global change in read rate. That is why power and read-count changes cost nothing in the robustness tests.</li>
+<li>The plain rule baseline ("the zone whose antennas hear it loudest") uses the same calibration. On raw dBm it is much worse for the aisle corner recording (72% against 97%).</li></ul></div></section>
+
+<section id="features"><p class="eyebrow">3</p><h2>The 260 features</h2>
+<p class="lead">For 8 antennas. With n antennas the count is 11n + 6 x n(n-1)/2 + 4.</p>
+<div class="panel scroll"><table><thead><tr><th>Group</th><th>Count</th><th>Names</th><th>What it tells the model</th></tr></thead><tbody><tr><td><b>Per antenna</b></td><td class='n'>48</td><td><code>pk_i, med_i, avg_i, seen_i, heard_i, rel_i</code></td><td class='t'>For each of the 8 antennas: the peak, median and average RSSI, log2(reads + 1), a heard flag, and the peak relative to the loudest antenna.</td></tr><tr><td><b>Antenna pairs</b></td><td class='n'>112</td><td><code>dpk_ij, dmed_ij, davg_ij, dseen_ij</code></td><td class='t'>For every pair of antennas (28 pairs): the difference in peak, median, average and read count. This is how the model sees which antenna heard the tag better.</td></tr><tr><td><b>Overall</b></td><td class='n'>4</td><td><code>top_peak, mean_peak, tot_seen, n_heard</code></td><td class='t'>The loudest peak, the mean peak of the antennas that heard, total reads, and how many antennas heard the tag.</td></tr><tr><td><b>Rule score</b></td><td class='n'>36</td><td><code>algo_i, dalgo_ij</code></td><td class='t'>A per-antenna score avg + 0.7 x peak + 15 x log2(reads + 1), minus 20 when reads are 3 or fewer, and its pair differences.</td></tr><tr><td><b>WCL shares</b></td><td class='n'>16</td><td><code>wclp_i, wcls_i</code></td><td class='t'>Each antenna&#x27;s share of the total power (10^(peak/30)) and of the total reads.</td></tr><tr><td><b>Read spread</b></td><td class='n'>36</td><td><code>std_i, dstd_ij</code></td><td class='t'>The standard deviation of the RSSI of all reads, per antenna, and its pair differences.</td></tr><tr><td><b>Spike indicator</b></td><td class='n'>8</td><td><code>spk_i</code></td><td class='t'>Peak minus median: a big gap suggests a reflection.</td></tr>
+<tr><td><b>Total</b></td><td class="n"><b>260</b></td><td></td><td class="t">48 + 112 + 4 + 36 + 16 + 36 + 8</td></tr></tbody></table></div>
+<h3>What each group does by itself</h3>
+<div class="panel scroll"><table><thead><tr><th>Group alone</th><th>Four zones, clean</th><th>Four zones, damaged</th></tr></thead><tbody>
+<tr><td>Antenna-pair differences</td><td>97%</td><td>88%</td></tr><tr><td>Peak level (peak, relative peak, top and mean peak)</td><td>95%</td><td>85%</td></tr><tr><td>Median and average level</td><td>95%</td><td>83%</td></tr><tr><td>Rule score</td><td>97%</td><td>83%</td></tr><tr><td>WCL shares</td><td>95%</td><td>83%</td></tr>
+<tr><td>Read counts and heard flags</td><td>86%</td><td>77%</td></tr><tr><td>Read spread</td><td>66%</td><td>60%</td></tr><tr><td>Spike indicator</td><td>72%</td><td>65%</td></tr><tr><td><b>All 260</b></td><td><b>97%</b></td><td><b>86%</b></td></tr></tbody></table></div>
+<p class="lead">The groups overlap: removing any one changes damaged accuracy by about 2 points or less. Read counts and WCL shares add nothing on these recordings; read spread and the spike indicator are weak alone and their value against real reflections is unproven.</p>
+<details><summary>All 260 feature names (generated from the code)</summary><pre>pk_1 pk_2 pk_3 pk_4 pk_5 pk_6 pk_7 pk_8 med_1 med_2 med_3 med_4 med_5 med_6 med_7 med_8 avg_1 avg_2 avg_3 avg_4 avg_5 avg_6 avg_7 avg_8 seen_1 seen_2 seen_3 seen_4 seen_5 seen_6 seen_7 seen_8 heard_1 heard_2 heard_3 heard_4 heard_5 heard_6 heard_7 heard_8 rel_1 rel_2 rel_3 rel_4 rel_5 rel_6 rel_7 rel_8 dpk_12 dmed_12 davg_12 dseen_12 dpk_13 dmed_13 davg_13 dseen_13 dpk_14 dmed_14 davg_14 dseen_14 dpk_15 dmed_15 davg_15 dseen_15 dpk_16 dmed_16 davg_16 dseen_16 dpk_17 dmed_17 davg_17 dseen_17 dpk_18 dmed_18 davg_18 dseen_18 dpk_23 dmed_23 davg_23 dseen_23 dpk_24 dmed_24 davg_24 dseen_24 dpk_25 dmed_25 davg_25 dseen_25 dpk_26 dmed_26 davg_26 dseen_26 dpk_27 dmed_27 davg_27 dseen_27 dpk_28 dmed_28 davg_28 dseen_28 dpk_34 dmed_34 davg_34 dseen_34 dpk_35 dmed_35 davg_35 dseen_35 dpk_36 dmed_36 davg_36 dseen_36 dpk_37 dmed_37 davg_37 dseen_37 dpk_38 dmed_38 davg_38 dseen_38 dpk_45 dmed_45 davg_45 dseen_45 dpk_46 dmed_46 davg_46 dseen_46 dpk_47 dmed_47 davg_47 dseen_47 dpk_48 dmed_48 davg_48 dseen_48 dpk_56 dmed_56 davg_56 dseen_56 dpk_57 dmed_57 davg_57 dseen_57 dpk_58 dmed_58 davg_58 dseen_58 dpk_67 dmed_67 davg_67 dseen_67 dpk_68 dmed_68 davg_68 dseen_68 dpk_78 dmed_78 davg_78 dseen_78 top_peak mean_peak tot_seen n_heard algo_1 algo_2 algo_3 algo_4 algo_5 algo_6 algo_7 algo_8 wclp_1 wclp_2 wclp_3 wclp_4 wclp_5 wclp_6 wclp_7 wclp_8 wcls_1 wcls_2 wcls_3 wcls_4 wcls_5 wcls_6 wcls_7 wcls_8 dalgo_12 dalgo_13 dalgo_14 dalgo_15 dalgo_16 dalgo_17 dalgo_18 dalgo_23 dalgo_24 dalgo_25 dalgo_26 dalgo_27 dalgo_28 dalgo_34 dalgo_35 dalgo_36 dalgo_37 dalgo_38 dalgo_45 dalgo_46 dalgo_47 dalgo_48 dalgo_56 dalgo_57 dalgo_58 dalgo_67 dalgo_68 dalgo_78 std_1 std_2 std_3 std_4 std_5 std_6 std_7 std_8 dstd_12 dstd_13 dstd_14 dstd_15 dstd_16 dstd_17 dstd_18 dstd_23 dstd_24 dstd_25 dstd_26 dstd_27 dstd_28 dstd_34 dstd_35 dstd_36 dstd_37 dstd_38 dstd_45 dstd_46 dstd_47 dstd_48 dstd_56 dstd_57 dstd_58 dstd_67 dstd_68 dstd_78 spk_1 spk_2 spk_3 spk_4 spk_5 spk_6 spk_7 spk_8</pre></details></section>
+
+<section id="classifier"><p class="eyebrow">4</p><h2>Classifier and training</h2>
+<div class="panel"><ul class="facts"><li><b>HistGradientBoosting</b>: 150 iterations, depth 3, learning rate 0.05, at least 10 samples per leaf, L2 = 1.0.</li>
+<li><b>Logistic regression</b> on standardised features, C = 0.3.</li><li>Their probabilities are averaged. A tag's runs are combined by averaging probabilities; the highest zone is the answer and its probability the confidence (the tag is flagged "unsure" below 70%).</li>
+<li><b>Augmentation</b>: each training tag is used 7 times: as is, all antennas -3 dB, all +3 dB, per-antenna noise of 1.5 dB, two copies with one antenna 4 to 9 dB too strong or weak, and one copy with one antenna hearing nothing.</li>
+<li>HistGB, logistic regression and a small neural network are within a few points of each other on this small data.</li></ul></div></section>
+
+<section id="adaptive"><p class="eyebrow">5</p><h2>The adaptive model: any number of Zircons and zones</h2>
+<p class="lead">The flat model has one feature per antenna and per pair, so it is tied to 8 antennas and would need about 63,000 features at 144. The adaptive model does not use antenna numbers.</p>
+<div class="panel"><ul class="facts"><li>A <b>layout file</b> lists the zones in physical order and, for each zone, its antennas (any number).</li>
+<li>Per tag it finds the <b>loudest zone</b> and takes a <b>window</b> of one zone on each side with 2 antenna slots per zone. The window is described with the same kind of features (160) plus 3 "zone exists" and 3 "zone has antennas" flags: 166.</li>
+<li>The classifier predicts the <b>offset</b> of the true zone from the loudest one (-1, 0, +1).</li>
+<li>Training pools the four recordings and <b>randomly changes their structure</b> (one antenna per zone, a shorter chain, a zone with no antenna).</li>
+<li>Cost per tag is constant, whatever the size of the car. Zones are assumed to be in one line.</li>
+<li>Trained on three recordings and tested on the fourth with unseen tags, it scored 88% on the zones with antennas (as good as a model trained on the layout itself) and 66% on all six zones.</li></ul></div></section>
+
+<section id="mainapp"><p class="eyebrow">6</p><h2>Ideas from the main app model</h2>
+<div class="panel scroll"><table><thead><tr><th>Main app idea</th><th>Tested here</th><th>Result on this rig</th></tr></thead><tbody>
+<tr><td>WCL coordinate over zone positions</td><td>yes</td><td>about +1 to +2 points per scan on four zones, nothing on six</td></tr>
+<tr><td>Zone-level shares of reads and power</td><td>yes</td><td>about +2.5 points per scan on four zones, nothing on six</td></tr>
+<tr><td>Antenna ranks and gaps</td><td>yes</td><td>no change</td></tr>
+<tr><td>Zone signature table (fingerprint likelihood)</td><td>yes</td><td>no gain (-1 point per tag, +1 per scan)</td></tr>
+<tr><td>All four together</td><td>yes</td><td>does not stack</td></tr>
+<tr><td>Rule scores as inputs</td><td>partly (rule score and pair differences are in the 260)</td><td>included</td></tr>
+<tr><td>Reference tags, listening flags, two-cycle pooling, three-network ensemble</td><td>no</td><td>not applicable or not tested</td></tr></tbody></table></div>
+<p class="lead">The main app's larger gains come from its setting: 36 zones in three dimensions, 80 antennas, strong cross-talk and a hand-calibrated rule with layout bonuses, where a plain peak-RSSI baseline is far weaker than on this small, clean rig.</p></section>
+
+<section id="limits"><p class="eyebrow">7</p><h2>Limits</h2>
+<div class="note"><ul class="facts"><li>48 tags, one car, a few sessions: the 95% range is 10 to 15 points, and the four layouts cannot be statistically separated.</li>
+<li>Tag orientation, a different day, a loaded car and a larger rig have not been tested on real data. The damage tests are simulated.</li>
+<li>The adaptive model assumes zones in one line, and has not been tested on a car of another size.</li>
+<li>The median RSSI uses all reads; an earlier version used the last 8. Some tests were run before the change (see PROTOCOL.md).</li></ul></div></section>
+</div>
