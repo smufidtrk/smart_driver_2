@@ -11,9 +11,12 @@ REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 sys.path.insert(0, os.path.join(REPO, "zircon_zone_model", "zircon_zone_model", "code"))
 import prep_layout as P
 
-LAB = json.load(open(os.path.join(REPO, "zircon_zone_model", "zircon_zone_model", "run", "labels", "layout6_sheet.json")))["tags"]
+_lf = sys.argv[sys.argv.index("--labels") + 1] if "--labels" in sys.argv else "layout6_sheet.json"   # e.g. --labels layout6_newgt.json
+LAB = json.load(open(os.path.join(REPO, "zircon_zone_model", "zircon_zone_model", "run", "labels", _lf)))["tags"]
 ZN = {"FL": 1, "NL": 2, "L": 3, "R": 4, "NR": 5, "FR": 6}
 FACES = {1: 2, 2: 2, 3: 3, 4: 3, 5: 4, 6: 4, 7: 5, 8: 5}   # antenna -> zone it should face
+if "--faces" in sys.argv:   # e.g. --faces 2,2,3,3,5,5,4,4 (zone faced by A1..A8)
+    FACES = {a: int(z) for a, z in enumerate(sys.argv[sys.argv.index("--faces") + 1].split(","), 1)}
 
 
 def runs(name):
@@ -51,7 +54,8 @@ def table(name):
 
 
 if __name__ == "__main__":
-    names = sys.argv[1:]
+    opt = ("--labels", "--faces")
+    names = [a for i, a in enumerate(sys.argv[1:], 1) if a not in opt and sys.argv[i - 1] not in opt]
     T = {n: table(n) for n in names}
     for n in names:
         print(f"\n{n}  ({T[n][0]} rounds)")

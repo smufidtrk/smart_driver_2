@@ -33,6 +33,7 @@ def main():
     ap.add_argument("--labels", default="labels/layout6_sheet.json", help="JSON {\"tags\": {EPC: zone}} with zones FL,NL,L,R,NR,FR")
     ap.add_argument("--seta-name", default="set A"); ap.add_argument("--seta-ports", default="1,3,5,7")
     ap.add_argument("--setb-name", default="set B"); ap.add_argument("--setb-ports", default="2,4,6,8")
+    ap.add_argument("--ant-zones", default="NL,NL,L,L,R,R,NR,NR", help="zone each antenna 1-8 faces (left ports 1-4, right ports 1-4)")
     ap.add_argument("--src", default="raw_logs", help="folder holding the logs")
     ap.add_argument("--photos", nargs="*", default=[], help="optional photo files for the page")
     a = ap.parse_args()
@@ -54,7 +55,7 @@ def main():
     print(f"labelled tags: {len(lab)}; heard in at least one run: {len([e for e in lab if e in heard])}; never heard: {miss}")
     cfg = dict(title=a.title, short=os.path.basename(a.out.rstrip('/\\')), runs=len(a.left),
                setA=dict(name=a.seta_name, ports=[int(x) for x in a.seta_ports.split(",")]), setB=dict(name=a.setb_name, ports=[int(x) for x in a.setb_ports.split(",")]),
-               antenna_zone={str(i): z for i, z in zip(range(1, 9), ["NL", "NL", "L", "L", "R", "R", "NR", "NR"])}, zones=["FL", "NL", "L", "R", "NR", "FR"], with_antennas=["NL", "L", "R", "NR"], photos=a.photos)
+               antenna_zone={str(i): z for i, z in zip(range(1, 9), a.ant_zones.split(","))}, zones=["FL", "NL", "L", "R", "NR", "FR"], with_antennas=["NL", "L", "R", "NR"], photos=a.photos)
     json.dump(cfg, open(os.path.join(a.out, "config.json"), "w"), indent=1)
     # which zone is each antenna loudest on? (check against the assumed ports 1,2 = NL ... 7,8 = NR)
     import zircon_v3 as v
