@@ -1,0 +1,11 @@
+
+  < 1
+1
+[pwr] reader rails UP
+    QM100 firmware download (V1.3.1): 14992 bytes...
+      0xFE -> 0xFF OK
+      0xDB -> 0xBF OK (UART path @115200)
+      image + 6x0xD3 sent; booting firmware...
+pGC!���@�iG��X�P�pG!����pG!����@�0 @�0 @@                         @               @ @      @  @@    @ �A@����C �C 0 @ !2"# 121���C �!@�*pG!����
+�����!���
+�("�A	@ǐ�JrG!�+��

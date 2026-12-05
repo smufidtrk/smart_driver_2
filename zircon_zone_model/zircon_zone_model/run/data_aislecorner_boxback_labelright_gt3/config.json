@@ -1,0 +1,48 @@
+{
+ "title": "Aisle corner + lib, boxes back, labels right, 3-row ground truth",
+ "short": "data_aislecorner_boxback_labelright_gt3",
+ "runs": 3,
+ "setA": {
+  "name": "aisle corner",
+  "ports": [
+   1,
+   3,
+   5,
+   7
+  ]
+ },
+ "setB": {
+  "name": "lib",
+  "ports": [
+   2,
+   4,
+   6,
+   8
+  ]
+ },
+ "antenna_zone": {
+  "1": "NL",
+  "2": "NL",
+  "3": "L",
+  "4": "L",
+  "5": "R",
+  "6": "R",
+  "7": "NR",
+  "8": "NR"
+ },
+ "zones": [
+  "FL",
+  "NL",
+  "L",
+  "R",
+  "NR",
+  "FR"
+ ],
+ "with_antennas": [
+  "NL",
+  "L",
+  "R",
+  "NR"
+ ],
+ "photos": []
+}
