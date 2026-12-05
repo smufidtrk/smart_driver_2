@@ -37,6 +37,28 @@ All numbers are from simulation (see [sim/](sim/)) and need to be confirmed on a
 
 ---
 
+## Folder layout
+
+| Folder | What is in it |
+|---|---|
+| `logs/lib/` | 8-antenna Zircon runs (`<name>_{L,R}_R1..R3.txt`), written by `analysis/zircon_run.py`; failed attempts in `logs/lib/failed/` |
+| `logs/new_antenna/` | hand-built (bronze/silver) antenna runs, one antenna per zone |
+| `logs/single_antenna/` | November single-antenna placement logs (`<layout>_{L,R}_<pwr>db_t*.txt`) |
+| `logs/beam/` | Zircon beam-steering logs (`zircon_beam*_<pwr>db.txt`) |
+| `logs/diag/` | board / power diagnostic captures |
+| `ground_truth/` | box-to-zone sheets: `ground_truth.png` (48 boxes), `new_ground_truth.png` (sheet 2), `ground_truth_3.png` (sheet 3) |
+| `photos/` | setup photos (originals; resized copies used by the reports are in `report/img/` and `report/photos/`) |
+| `zircon_zone_model/` | zone model package; datasets in `zircon_zone_model/zircon_zone_model/run/data_*`, labels in `run/labels/` |
+| `analysis/` | analysis and run scripts; results in `analysis/out/` |
+| `report/` | HTML reports and their build scripts |
+| `docs/` | earlier write-ups (experiment notes, layout report) |
+| `archives/` | zipped copies (zone model package, beam-measurement project) |
+| `sessions/`, `capture/`, `capture_silion/`, `captures/`, `sim/`, `tools/` | R700/Silion sessions and capture tools, RTT captures, simulation, zone UI |
+
+`shelf_config*.json` stay in the root because the capture tool looks for them there.
+
+---
+
 ## What carried over from the Walmart work, and what changed
 
 Walmart used a moving tag: the phase V-shape is centered on the photo-eye (PE)

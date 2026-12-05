@@ -17,12 +17,13 @@ board that is not back at the main menu is reset through J-Link and its RTT sess
 is repeated (up to --attempts times), so the boards always run together. A reader that runs but reads nothing
 on an antenna (the QM100 stall, cleared only by a power cycle) stops the script.
 
-Logs: <name>_<side>_R<n>.txt in the project root (the board output, with the keys sent marked "  < x");
-failed attempts are kept as <name>_<side>_R<n>_fail<k>.txt.
+Logs: logs/lib/<name>_<side>_R<n>.txt (the board output, with the keys sent marked "  < x");
+failed attempts are kept as logs/lib/failed/<name>_<side>_R<n>_fail<k>.txt.
 """
 import os, re, socket, subprocess, sys, tempfile, threading, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LOGS = os.path.join(ROOT, "logs", "lib")
 JLINK = r"C:\Program Files\SEGGER\JLink_V994\JLink.exe"
 DEVICE = ["-device", "nRF54L15_M33", "-if", "SWD", "-speed", "4000", "-autoconnect", "1", "-NoGui", "1"]
 ENTER = "\r"
@@ -228,10 +229,11 @@ def trim_replay(text):
 
 def save(name, side, n, text, suffix=""):
     if not suffix: text = trim_replay(text)
-    path = os.path.join(ROOT, f"{name}_{side}_R{n}{suffix}.txt")
+    d = os.path.join(LOGS, "failed") if suffix else LOGS; os.makedirs(d, exist_ok=True)
+    path = os.path.join(d, f"{name}_{side}_R{n}{suffix}.txt")
     k = 1
     while os.path.exists(path):
-        path = os.path.join(ROOT, f"{name}_{side}_R{n}{suffix}_{k}.txt"); k += 1
+        path = os.path.join(d, f"{name}_{side}_R{n}{suffix}_{k}.txt"); k += 1
     open(path, "w", encoding="utf-8").write(text)
     return os.path.basename(path)
 

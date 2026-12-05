@@ -35,7 +35,7 @@ BOX = (40, 40, 40)
 NOTE = (150, 60, 0)
 
 # 2.jpeg: aisle-side view of the whole 4-zone setup
-im = Image.open(os.path.join(ROOT, "2.jpeg")).convert("RGB")
+im = Image.open(os.path.join(ROOT, "photos", "2.jpeg")).convert("RGB")
 d = ImageDraw.Draw(im)
 for n, (x, y) in enumerate([(88, 352), (325, 345), (597, 345), (862, 362)], 1):
     label(d, (x - 34, y - 72), f"Ant {n}", 22, bg=ANT, arrow_to=(x, y - 8))
@@ -52,7 +52,7 @@ label(d, (690, 640), "Aisle edge (antenna side)", 18, bg=NOTE)
 im.save(os.path.join(OUT, "setup_aisle_view.jpg"), quality=88)
 
 # 3.jpeg: view along the shelf from one end
-im = Image.open(os.path.join(ROOT, "3.jpeg")).convert("RGB")
+im = Image.open(os.path.join(ROOT, "photos", "3.jpeg")).convert("RGB")
 d = ImageDraw.Draw(im)
 label(d, (300, 70), "Antennas: roof, aisle edge,", 20, bg=ANT, arrow_to=(205, 165))
 label(d, (300, 104), "tilted 45° down", 20, bg=ANT)
@@ -63,7 +63,7 @@ label(d, (60, 900), "Metal shelf floor", 20, bg=NOTE)
 im.save(os.path.join(OUT, "setup_end_view.jpg"), quality=88)
 
 # 1.jpeg: close-up from above
-im = Image.open(os.path.join(ROOT, "1.jpeg")).convert("RGB")
+im = Image.open(os.path.join(ROOT, "photos", "1.jpeg")).convert("RGB")
 d = ImageDraw.Draw(im)
 label(d, (420, 600), "RFID tag label on the box top", 20, bg=BOX, arrow_to=(362, 470))
 label(d, (600, 520), "Blue tape = zone divider", 20, bg=ZONE, arrow_to=(578, 470))
@@ -78,7 +78,7 @@ K = 1600 / 1200
 
 
 def load_new(name):
-    im = ImageOps.exif_transpose(Image.open(os.path.join(ROOT, name))).convert("RGB")
+    im = ImageOps.exif_transpose(Image.open(os.path.join(ROOT, "photos", name))).convert("RGB")
     return im.resize((1600, 1200), Image.LANCZOS)
 
 

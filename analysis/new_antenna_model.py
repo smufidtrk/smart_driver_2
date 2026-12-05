@@ -4,8 +4,8 @@
 Every set is the same kind of test: one antenna per zone, the left one on the L zone (left board), the right one on the
 R zone (right board), one board at a time, about 60 s, 25 dBm (aisle corner: 20 s files). The left antenna becomes
 antenna 3 and the right one antenna 5.
-  new antenna     : new_antenna/<layout>_bronze_{L,R}_R{k}.txt (bronze type, 1 December)
-  current antenna : the November single-antenna logs in the repo root (<layout>_{L,R}_25db_t123.txt, aisle corner
+  new antenna     : logs/new_antenna/<layout>_bronze_{L,R}_R{k}.txt (bronze type, 1 December)
+  current antenna : the November single-antenna logs in logs/single_antenna (<layout>_{L,R}_25db_t123.txt, aisle corner
                     as separate t1..t3 files); runs are paired by trial number, as many as both sides have
 Scored with the package's flat model, same calibration, features and hidden-tag protocol as verify_sets.py (16 random
 tag folds per seed, per tag = mean over the runs), on 2 zones (L, R: 16 tags) and 4 zones (NL..NR: 32 tags; not for
@@ -24,7 +24,8 @@ import prep_layout as P
 REPO = os.path.abspath(os.path.join(os.getcwd(), "..", "..", ".."))
 sys.path.insert(0, os.path.join(REPO, "analysis"))
 import placement_parse as PP
-NEW = os.path.join(REPO, "new_antenna")
+NEW = os.path.join(REPO, "logs", "new_antenna")
+CUR = os.path.join(REPO, "logs", "single_antenna")
 OUTD = os.path.join(REPO, "analysis", "out", "new_antenna_model")
 LABELS = "labels/layout6_sheet.json"
 ORDERS = {2: ["L", "R"], 4: ["NL", "L", "R", "NR"]}
@@ -48,9 +49,9 @@ def trials(src):
     """List of runs, each {epc: [rssi, ...]} (duplicate log lines removed, known tag prefix only)."""
     kind, f = src
     if kind == "t123":
-        runs = [{e: g.rssi.astype(float).tolist() for e, g in df.groupby("epc")} for df in PP.parse(os.path.join(REPO, f))]
+        runs = [{e: g.rssi.astype(float).tolist() for e, g in df.groupby("epc")} for df in PP.parse(os.path.join(CUR, f))]
     else:
-        base = NEW if kind == "new" else REPO; runs = []
+        base = NEW if kind == "new" else CUR; runs = []
         for k in (1, 2, 3):
             p = os.path.join(base, f.format(k=k))
             if os.path.exists(p):

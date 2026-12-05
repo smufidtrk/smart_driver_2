@@ -1,7 +1,7 @@
 """Per-antenna signal of 8-antenna runs, in the user's zone numbers (zone 1..6), several runs side by side.
   python analysis/port_compare.py lib_aislecorner lib_aislecorner_plastic lib_aislecorner_plastic_newR
 
-For each run name, reads <name>_{L,R}_R{1,2,3}.txt in the repo root. Antenna = board port (L 1-4 -> A1-A4, R 1-4 -> A5-A8).
+For each run name, reads logs/lib/<name>_{L,R}_R{1,2,3}.txt. Antenna = board port (L 1-4 -> A1-A4, R 1-4 -> A5-A8).
 Per antenna: reads per round, tags heard per round, the zone it should face, the zone it hears loudest (mean peak RSSI
 over the heard tags of that zone), its level there, and how far the zone it should face is behind the loudest one."""
 import json, os, sys
@@ -24,7 +24,7 @@ def runs(name):
     for k in (1, 2, 3):
         r = {}
         for side, off in (("L", 0), ("R", 4)):
-            p = os.path.join(REPO, f"{name}_{side}_R{k}.txt")
+            p = os.path.join(REPO, "logs", "lib", f"{name}_{side}_R{k}.txt")
             if not os.path.exists(p):
                 continue
             for (port, e), rs in P.parse(p).items():

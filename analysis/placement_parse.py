@@ -44,7 +44,7 @@ def parse(path):
 
 if __name__ == "__main__":
     parts = []
-    for f in sorted(glob.glob(os.path.join(ROOT, "*_[LR]_*db_t*.txt"))):
+    for f in sorted(glob.glob(os.path.join(ROOT, "logs", "single_antenna", "*_[LR]_*db_t*.txt"))):
         parts += parse(f)
     D = pd.concat(parts, ignore_index=True)
     D["tag"] = D.epc.str[-3:]
