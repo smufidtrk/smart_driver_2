@@ -204,7 +204,14 @@ def run_one(b, abort, res):
                 else:
                     a = [int(x) for x in m[-1][:5]]
                     r["counts"] = a
-                    if 0 in a[:4]:
+                    with b.lock:
+                        n_reads = len(re.findall(r"\] ANT\d\s+EPC", b.text[pos:]))
+                    if n_reads < 0.5 * a[4]:
+                        # a board that resets mid-run can make J-Link stream old RTT memory, including an earlier
+                        # run's summary: only trust a summary backed by this run's read lines
+                        r["msg"] = f"summary {a[4]} reads but only {n_reads} read lines (board reset, old memory replayed)"
+                        abort.set()
+                    elif 0 in a[:4]:
                         r["msg"], r["stall"] = f"reader stall: A1-A4 = {a[0]}/{a[1]}/{a[2]}/{a[3]}", True
                         abort.set()
                     else:

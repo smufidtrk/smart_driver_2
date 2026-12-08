@@ -1,0 +1,205 @@
+
+  < 1
+1
+[pwr] reader rails UP
+    QM100 firmware download (V1.3.1): 14992 bytes...
+      0xFE -> 0xFF OK
+      0xDB -> 0xBF OK (UART path @115200)
+      image + 6x0xD3 sent; booting firmware...
+    QM100 firmware download: OK
+    Select the TX power SOURCE:
+      [1] QM100 / MagicRF internal PA (choose power in dBm)
+      [2] External RFPA0133 PA via the DAC (QM100 PA disabled)
+    Choice [1/2]: 
+  < 1
+1
+    QM100 TX power:
+      [1] 5 dBm
+      [2] 10 dBm
+      [3] 15 dBm
+      [4] 20 dBm
+      [5] 25 dBm
+      [6] 30 dBm
+    Choice [1-6]: 
+  < 5
+5
+    Region:
+      [0] Europe   (865.100-867.900 MHz)
+      [1] America  (902.250-927.750 MHz)
+    Choice [0/1]: 
+  < 1
+1
+    Frequency:
+      [0] Hop across all channels (normal)
+      [1] Fixed single channel (hopping off)
+    Choice [0/1]: ternal RFPA0133 PA via the DAC (QM100 PA disabled)
+    Choice [1/2]: 1
+    QM100 TX power:
+      [1] 5 dBm
+      [2] 10 dBm
+      [3] 15 dBm
+      [4] 20 dBm
+      [5] 25 dBm
+      [6] 30 dBm
+    Choice [1-6]: 5
+    Region:
+      [0] Europe   (865.100-867.900 MHz)
+      [1] America  (902.250-927.750 MHz)
+    Choice [0/1]: 1
+    Frequency:
+      [0] Hop across all channels (normal)
+      [1] Fixed single channel (hopping off)
+    Choice [0/1]: 
+  < 0
+0
+    Reader sensitivity:
+      [0] High sensitivity (longer range)
+      [1] Dense reader (many readers nearby)
+    Choice [0/1]: 
+  < 1
+1
+    Query Q value (Gen2 anti-collision) (0-15) [Enter=4]: 
+  < 2
+2
+  < <Enter>
+
+    Scan duration:
+      [0] 10 s
+      [1] 30 s
+      [2] 60 s
+      [3] 90 s
+      [4] 120 s
+      [5] 150 s
+      [6] 180 s
+      [7] 210 s
+      [8] 240 s
+      [9] 270 s
+      [10] 300 s
+    Duration choice (0-10) [Enter=0]: 
+  < 4
+4
+  < <Enter>
+
+    QM100 setPaPower 25 dBm (req 25, max 30) -> PA_OUT + APC bias
+    [getPaPower raw 9 B]: BB 01 B7 00 02 09 C4 87 7E
+    setPaPower READBACK: 25.00 dBm (module's own reported setting, not a measurement)
+    [getRevDemodulatorParam raw 11 B]: BB 01 F1 00 04 01 02 00 42 3B 7E
+    RX gain: mixer(=LNA) 3 dB, IF 21 dB, threshold 0x0042
+    Change RX gain (mixer/IF gain, also sets LNA gain)? [Y/n]: 
+  < n
+n
+    RSSI calibration: antenna gain 3 dB, coupling -10 dB (currently applied)
+    Change RSSI calibration (antenna gain / coupling)? [Y/n]: 
+  < n
+n
+    Configured: QM100 25 dBm | region=US | mode=dense | Q=2 | freq=hop-all | duration=120 s
+    Filter tags by EPC suffix range? [Y/n]: 
+  < n
+n
+    RFID read mode:
+      [1] Auto-sweep ANT1->2->3->4 (you'll set the per-antenna time next)
+      [2] Select ONE antenna
+    Choice [1/2]: 
+  < 1
+1
+    Antenna switch time (dwell per antenna, 5-60 s) (0-60) [Enter=30]: 
+  < <Enter>
+
+    Sweeping ANT1..ANT4 (~30 s each) for 120 s. Reading (timestamp/EPC/RSSI/ANT)...
+    Press any key to stop early.
+    [temp] nRF die-t����20.50 C�.620 s] ANT4  EPC 1A1122334455667788990105  RSSI -46 dBm (raw)
+    [  406.641 s] ANT4  EPC 1A1122334455667788990105  RSSI -46 dBm (raw)
+    [  406.642 s] ANT4  EPC 1A1122334455667788990212  RSSI -57 dBm (raw)
+    [  406.652 s] ANT4  EPC 1A1122334455667788990210  RSSI -58 dBm (raw)
+    [  406.668 s] ANT4  EPC 1A1122334455667788990109  RSSI -63 dBm (raw)
+    [  406.719 s] ANT4  EPC 1A1122334455667788990207  RSSI -42 dBm (raw)
+    [  406.903 s] ANT4  EPC 1A1122334455667788990082  RSSI -47 dBm (raw)
+    [  406.919 s] ANT4  EPC 1A1122334455667788990118  RSSI -52 dBm (raw)
+    [  406.950 s] ANT4  EPC 1A1122334455667788990206  RSSI -36 dBm (raw)
+    [  406.950 s] ANT4  EPC 1A1122334455667788990215  RSSI -53 dBm (raw)
+    [  406.971 s] ANT4  EPC 1A1122334455667788990202  RSSI -49 dBm (raw)
+    [  406.992 s] ANT4  EPC 1A1122334455667788990203  RSSI -45 dBm (raw)
+    [  407.018 s] ANT4  EPC 1A5F7CBE5D77EE2A06760369  RSSI -52 dBm (raw)
+    [  407.044 s] ANT4  EPC 1A1122334455667788990204  RSSI -44 dBm (raw)
+    [  407.176 s] ANT4  EPC 1A1122334455667788990199  RSSI -37 dBm (raw)
+    [  407.177 s] ANT4  EPC 1A1122334455667788990200  RSSI -37 dBm (raw)
+    [  407.177 s] ANT4  EPC 1A1122334455667788990213  RSSI -44 dBm (raw)
+    [  407.193 s] ANT4  EPC 1A1122334455667788990163  RSSI -27 dBm (raw)
+    [  407.208 s] ANT4  EPC 1A1122334455667788990213  RSSI -42 dBm (raw)
+    [  407.245 s] ANT4  EPC 1A1122334455667788990118  RSSI -41 dBm (raw)
+    [  407.245 s] ANT4  EPC 1A1122334455667788990061  RSSI -44 dBm (raw)
+    QM100 25 dBm: sweep reads A1-A4 = 152/958/135/1252 (total 2497)
+[pwr] reader rails DOWN
+
+  [1] Run RFID read           [2] Scan Jammer
+  [3] Scan RSSI/channels      [4] Hold CW carrier
+  [5] Peek TX power + RX gain (no changes)
+  [Q] Quit: 1
+[pwr] reader rails UP
+    QM100 firmware download (V1.3.1): 14992 bytes...
+      0xFE -> 0xFF OK
+      0xDB -> 0xBF OK (UART path @115200)
+      image + 6x0xD3 sent; booting firmware...
+    QM100 firmware download: OK
+    Select the TX power SOURCE:
+      [1] QM100 / MagicRF internal PA (choose power in dBm)
+      [2] External RFPA0133 PA via the DAC (QM100 PA disabled)
+    Choice [1/2]: 1
+    QM100 TX power:
+      [1] 5 dBm
+      [2] 10 dBm
+      [3] 15 dBm
+      [4] 20 dBm
+      [5] 25 dBm
+      [6] 30 dBm
+    Choice [1-6]: 5
+    Region:
+      [0] Europe   (865.100-867.900 MHz)
+      [1] America  (902.250-927.750 MHz)
+    Choice [0/1]: 1
+    Frequency:
+      [0] Hop across all channels (normal)
+      [1] Fixed single channel (hopping off)
+    Choice [0/1]: 0
+    Reader sensitivity:
+      [0] High sensitivity (longer range)
+      [1] Dense reader (many readers nearby)
+    Choice [0/1]: 1
+    Query Q value (Gen2 anti-collision) (0-15) [Enter=4]: 2
+    Scan duration:
+      [0] 10 s
+      [1] 30 s
+      [2] 60 s
+      [3] 90 s
+      [4] 120 s
+      [5] 150 s
+      [6] 180 s
+      [7] 210 s
+      [8] 240 s
+      [9] 270 s
+      [10] 300 s
+    Duration choice (0-10) [Enter=0]: 4
+    QM100 setPaPower 25 dBm (req 25, max 30) -> PA_OUT + APC bias
+    [getPaPower raw 9 B]: BB 01 B7 00 02 09 C4 87 7E
+    setPaPower READBACK: 25.00 dBm (module's own reported setting, not a measurement)
+    [getRevDemodulatorParam raw 11 B]: BB 01 F1 00 04 01 02 00 42 3B 7E
+    RX gain: mixer(=LNA) 3 dB, IF 21 dB, threshold 0x0042
+    Change RX gain (mixer/IF gain, also sets LNA gain)? [Y/n]: n
+    RSSI calibration: antenna gain 3 dB, coupling -10 dB (currently applied)
+    Change RSSI calibration (antenna gain / coupling)? [Y/n]: n
+    Configured: QM100 25 dBm | region=US | mode=dense | Q=2 | freq=hop-all | duration=120 s
+    Filter tags by EPC suffix range? [Y/n]: n
+    RFID read mode:
+      [1] Auto-sweep ANT1->2->3->4 (you'll set the per-antenna time next)
+      [2] Select ONE antenna
+    Choice [1/2]: 1
+    Antenna switch time (dwell per antenna, 5-60 s) (0-60) [Enter=30]: 
+    Sweeping ANT1..ANT4 (~30 s each) for 120 s. Reading (timestamp/EPC/RSSI/ANT)...
+    Press any key to stop early.
+    [temp] nRF die-temp 20.50 C
+    [ 1067.379 s] ANT1  EPC 1A1122334455667788990201  RSSI -43 dBm (raw)
+    [ 1067.471 s] ANT1  EPC 1A1122334455667788990075  RSSI -47 dBm (raw)
+    [ 1067.507 s] ANT1  EPC 1A5F7CBE5D77EE2A06760369  RSSI -42 dBm (raw)
+    [ 1067.768 s] ANT1  EPC 1A1122334455667788990166  RSSI -48 dBm (raw)
+    [ 1067.876 s] ANT1  EPC 1A1122334455667788990125  RSSI -48 dBm (raw)
+    [ 1068.039 s] ANT1  EPC 1A1122334455667788990114  RSSI -50 dBm (raw)
