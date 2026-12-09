@@ -1,0 +1,300 @@
+
+  < 1
+1
+[pwr] reader rails UP
+    QM100 firmware download (V1.3.1): 14992 bytes...
+      0xFE -> 0xFF OK
+      0xDB -> 0xBF OK (UART path @115200)
+      image + 6x0xD3 sent; booting firmware...
+    QM100 firmware download: OK
+    Select the TX power SOURCE:
+      [1] QM100 / MagicRF internal PA (choose power in dBm)
+      [2] External RFPA0133 PA via the DAC (QM100 PA disabled)
+    Choice [1/2]: 
+  < 1
+1
+    QM100 TX power:
+      [1] 5 dBm
+      [2] 10 dBm
+      [3] 15 dBm
+      [4] 20 dBm
+      [5] 25 dBm
+      [6] 30 dBm
+    Choice [1-6]: 
+  < 5
+5
+    Region:
+      [0] Europe   (865.100-867.900 MHz)
+      [1] America  (902.250-927.750 MHz)
+    Choice [0/1]: 
+  < 1
+1
+    Frequency:
+      [0] Hop across all channels (normal)
+      [1] Fixed single channel (hopping off)
+    Choice [0/1]: 
+  < 0
+0
+    Reader sensitivity:
+      [0] High sensitivity (longer range)
+      [1] Dense reader (many readers nearby)
+    Choice [0/1]: 
+  < 1
+*** Booting nRF Connect SDK v3.3.0-ba167d9f3db4 ***
+*** Using Zephyr OS v4.3.99-fd9204a02d52 ***
+[pwr] rails configured, OFF
+
+================================================================
+   TRACKONOMY ZIRCON — RFID-ONLY BRING-UP TEST
+   nRF54L15 + MagicRF QM100 + RFPA0133 PA + SKY13414 4-ANT MUX
+================================================================
+   Console : SEGGER RTT over SWD (J7)
+   Input   : type keys in this RTT terminal (Y / N / digits / any key)
+================================================================
+
+
+  [1] Run RFID read           [2] Scan Jammer
+  [3] Scan RSSI/channels      [4] Hold CW carrier
+  [5] Peek TX power + RX gain (no changes)
+  [Q] Quit: 1
+[pwr] reader rails UP
+    QM100 firmware download (V1.3.1): 14992 bytes...
+      0xFE -> 0xFF OK
+      0xDB -> 0xBF OK (UART path @115200)
+      image + 6x0xD3 sent; booting firmware...
+    QM100 firmware download: OK
+    Select the TX power SOURCE:
+      [1] QM100 / MagicRF internal PA (choose power in dBm)
+      [2] External RFPA0133 PA via the DAC (QM100 PA disabled)
+    Choice [1/2]: 1
+    QM100 TX power:
+      [1] 5 dBm
+      [2] 10 dBm
+      [3] 15 dBm
+      [4] 20 dBm
+      [5] 25 dBm
+      [6] 30 dBm
+    Choice [1-6]: 5
+    Region:
+      [0] Europe   (865.100-867.900 MHz)
+      [1] America  (902.250-927.750 MHz)
+    Choice [0/1]: 1
+    Frequency:
+      [0] Hop across all channels (normal)
+      [1] Fixed single channel (hopping off)
+    Choice [0/1]: 0
+    Reader sensitivity:
+      [0] High sensitivity (longer range)
+      [1] Dense reader (many readers nearby)
+    Choice [0/1]: 1
+    Query Q value (Gen2 anti-collision) (0-15) [Enter=4]: 
+  < 2
+2
+  < <Enter>
+
+    Scan duration:
+      [0] 10 s
+      [1] 30 s
+      [2] 60 s
+      [3] 90 s
+      [4] 120 s
+      [5] 150 s
+      [6] 180 s
+      [7] 210 s
+      [8] 240 s
+      [9] 270 s
+      [10] 300 s
+    Duration choice (0-10) [Enter=0]: 
+  < 4
+4
+  < <Enter>
+
+    QM100 setPaPower 25 dBm (req 25, max 30) -> PA_OUT + APC bias
+    [getPaPower raw 9 B]: BB 01 B7 00 02 09 C4 87 7E
+    setPaPower READBACK: 25.00 dBm (module's own reported setting, not a measurement)
+    [getRevDemodulatorParam raw 11 B]: BB 01 F1 00 04 01 02 00 42 3B 7E
+    RX gain: mixer(=LNA) 3 dB, IF 21 dB, threshold 0x0042
+    Change RX gain (mixer/IF gain, also sets LNA gain)? [Y/n]: 
+  < n
+n
+    RSSI calibration: antenna gain 3 dB, coupling -10 dB (currently applied)
+    Change RSSI calibration (antenna gain / coupling)? [Y/n]: 
+  < n
+n
+    Configured: QM100 25 dBm | region=US | mode=dense | Q=2 | freq=hop-all | duration=120 s
+    Filter tags by EPC suffix range? [Y/n]: 
+  < n
+n
+    RFID read mode:
+      [1] Auto-sweep ANT1->2->3->4 (you'll set the per-antenna time next)
+      [2] Select ONE antenna
+    Choice [1/2]: 
+  < 1
+1
+    Antenna switch time (dwell per antenna, 5-60 s) (0-60) [Enter=30]: 
+  < <Enter>
+
+    Sweeping ANT1..ANT4 (~30 s each) for 120 s. Reading (timestamp/EPC/RSSI/ANT)...
+    Press any key to stop early.
+    [temp] nRF die-temp 33.00 C
+    [   15.679 s] ANT1  EPC 1A1122334455667788990130  RSSI -37 dBm (raw)
+    [   15.710 s] ANT1  EPC 1A1122334455667788990130  RSSI -43 dBm (raw)
+    [   15.741 s] ANT1  EPC 1A1122334455667788990130  RSSI -41 dBm (raw)
+    [   15.864 s] ANT1  EPC 1A1122334455667788990130  RSSI -34 dBm (raw)
+    [   15.977 s] ANT1  EPC 1A1122334455667788990131  RSSI -32 dBm (raw)
+    [   16.003 s] ANT1  EPC 1A1122334455667788990131  RSSI -32 dBm (raw)
+    [   16.217 s] ANT1  EPC 1A1122334455667788990211  RSSI -43 dBm (raw)
+    [   16.218 s] ANT1  EPC 1A1122334455667788990167  RSSI -48 dBm (raw)
+    [   16.243 s] ANT1  EPC 1A1122334455667788990131  RSSI -37 dBm (raw)
+    [   16.259 s] ANT1  EPC 1A1122334455667788990131  RSSI -39 dBm (raw)
+    [   16.295 s] ANT1  EPC 1A1122334455667788990127  RSSI -41 dBm (raw)
+    [   16.296 s] ANT1  EPC 1A1122334455667788990131  RSSI -37 dBm (raw)
+    [   16.311 s] ANT1  EPC 1A1122334455667788990131  RSSI -36 dBm (raw)
+    [   16.337 s] ANT1  EPC 1A1122334455667788990131  RSSI -37 dBm (raw)
+    [   16.536 s] ANT1  EPC 1A1122334455667788990134  RSSI -44 dBm (raw)
+    [   16.578 s] ANT1  EPC 1A1122334455667788990213  RSSI -51 dBm (raw)
+    [   16.609 s] ANT1  EPC 1A1122334455667788990137  RSSI -43 dBm (raw)
+    [   17.216 s] ANT1  EPC 1A1122334455667788990164  RSSI -51 dBm (raw)
+    [   17.258 s] ANT1  EPC 1A1122334455667788990130  RSSI -35 dBm (raw)
+    [   17.549 s] ANT1  EPC 1A1122334455667788990131  RSSI -45 dBm (raw)
+    [   17.947 s] ANT1  EPC 1A1122334455667788990127  RSSI -54 dBm (raw)
+    [   18.014 s] ANT1  EPC 1A1122334455667788990137  RSSI -40 dBm (raw)
+    [   18.193 s] ANT1  EPC 1A1122334455667788990102  RSSI -47 dBm (raw)
+    [   18.239 s] ANT1  EPC 1A1122334455667788990134  RSSI -44 dBm (raw)
+    [   18.505 s] ANT1  EPC 1A1122334455667788990130  RSSI -37 dBm (raw)
+    [   18.505 s] ANT1  EPC 1A1122334455667788990208  RSSI -42 dBm (raw)
+    [   18.582 s] ANT1  EPC 1A1122334455667788990211  RSSI -40 dBm (raw)
+    [   18.690 s] ANT1  EPC 1A1122334455667788990143  RSSI -49 dBm (raw)
+    [   18.838 s] ANT1  EPC 1A1122334455667788990211  RSSI -45 dBm (raw)
+    [   18.951 s] ANT1  EPC 1A1122334455667788990131  RSSI -43 dBm (raw)
+    [   19.304 s] ANT1  EPC 1A1122334455667788990127  RSSI -36 dBm (raw)
+    [   19.840 s] ANT1  EPC 1A1122334455667788990130  RSSI -42 dBm (raw)
+    [   19.851 s] ANT1  EPC 1A1122334455667788990137  RSSI -42 dBm (raw)
+    [   19.882 s] ANT1  EPC 1A1122334455667788990137  RSSI -42 dBm (raw)
+    [   19.907 s] ANT1  EPC 1A1122334455667788990137  RSSI -41 dBm (raw)
+    [   19.979 s] ANT1  EPC 1A1122334455667788990134  RSSI -46 dBm (raw)
+    [   20.260 s] ANT1  EPC 1A1122334455667788990137  RSSI -43 dBm (raw)
+    [   20.858 s] ANT1  EPC 1A1122334455667788990131  RSSI -39 dBm (raw)
+    [   20.858 s] ANT1  EPC 1A1122334455667788990211  RSSI -39 dBm (raw)
+    [   20.899 s] ANT1  EPC 1A1122334455667788990211  RSSI -40 dBm (raw)
+    [   21.247 s] ANT1  EPC 1A1122334455667788990130  RSSI -41 dBm (raw)
+    [   21.267 s] ANT1  EPC 1A1122334455667788990130  RSSI -41 dBm (raw)
+    [   21.916 s] ANT1  EPC 1A1122334455667788990208  RSSI -41 dBm (raw)
+    [   21.932 s] ANT1  EPC 1A1122334455667788990127  RSSI -39 dBm (raw)
+    [   21.963 s] ANT1  EPC 1A1122334455667788990164  RSSI -41 dBm (raw)
+    [   21.978 s] ANT1  EPC 1A1122334455667788990173  RSSI -47 dBm (raw)
+    [   22.494 s] ANT1  EPC 1A1122334455667788990131  RSSI -37 dBm (raw)
+    [   22.541 s] ANT1  EPC 1A1122334455667788990131  RSSI -37 dBm (raw)
+    [   22.541 s] ANT1  EPC 1A1122334455667788990211  RSSI -41 dBm (raw)
+    [   22.541 s] ANT1  EPC 1A1122334455667788990130  RSSI -41 dBm (raw)
+    [   22.618 s] ANT1  EPC 1A1122334455667788990130  RSSI -37 dBm (raw)
+    [   23.951 s] ANT1  EPC 1A1122334455667788990130  RSSI -37 dBm (raw)
+    [   24.145 s] ANT1  EPC 1A1122334455667788990208  RSSI -45 dBm (raw)
+    [   24.186 s] ANT1  EPC 1A1122334455667788990127  RSSI -41 dBm (raw)
+    [   24.187 s] ANT1  EPC 1A1122334455667788990131  RSSI -32 dBm (raw)
+    [   24.212 s] ANT1  EPC 1A1122334455667788990131  RSSI -32 dBm (raw)
+    [   24.300 s] ANT1  EPC 1A1122334455667788990211  RSSI -43 dBm (raw)
+    [   24.320 s] ANT1  EPC 1A1122334455667788990208  RSSI -41 dBm (raw)
+    [   24.321 s] ANT1  EPC 1A1122334455667788990143  RSSI -45 dBm (raw)
+    [   24.515 s] ANT1  EPC 1A1122334455667788990134  RSSI -43 dBm (raw)
+    [   24.571 s] ANT1  EPC 1A1122334455667788990137  RSSI -45 dBm (raw)
+    [   24.868 s] ANT1  EPC 1A1122334455667788990102  RSSI -49 dBm (raw)
+    [   24.919 s] ANT1  EPC 1A1122334455667788990137  RSSI -43 dBm (raw)
+    [   24.935 s] ANT1  EPC 1A1122334455667788990167  RSSI -48 dBm (raw)
+    [   25.190 s] ANT1  EPC 1A1122334455667788990130  RSSI -43 dBm (raw)
+    [   25.507 s] ANT1  EPC 1A1122334455667788990199  RSSI -50 dBm (raw)
+    [temp] nRF die-temp 33.25 C
+    [   25.825 s] ANT1  EPC 1A1122334455667788990131  RSSI -37 dBm (raw)
+    [   26.530 s] ANT1  EPC 1A1122334455667788990130  RSSI -36 dBm (raw)
+    [   26.550 s] ANT1  EPC 1A1122334455667788990130  RSSI -36 dBm (raw)
+    [   26.566 s] ANT1  EPC 1A1122334455667788990127  RSSI -49 dBm (raw)
+    [   26.607 s] ANT1  EPC 1A1122334455667788990211  RSSI -47 dBm (raw)
+    [   26.679 s] ANT1  EPC 1A1122334455667788990137  RSSI -45 dBm (raw)
+    [   26.843 s] ANT1  EPC 1A1122334455667788990127  RSSI -42 dBm (raw)
+    [   26.991 s] ANT1  EPC 1A1122334455667788990208  RSSI -47 dBm (raw)
+    [   27.277 s] ANT1  EPC 1A1122334455667788990137  RSSI -47 dBm (raw)
+    [   27.528 s] ANT1  EPC 1A1122334455667788990131  RSSI -45 dBm (raw)
+    [   27.809 s] ANT1  EPC 1A1122334455667788990130  RSSI -38 dBm (raw)
+    [   27.824 s] ANT1  EPC 1A1122334455667788990130  RSSI -41 dBm (raw)
+    [   28.141 s] ANT1  EPC 1A1122334455667788990211  RSSI -41 dBm (raw)
+    [   28.300 s] ANT1  EPC 1A1122334455667788990127  RSSI -41 dBm (raw)
+    [   28.351 s] ANT1  EPC 1A1122334455667788990208  RSSI -39 dBm (raw)
+    [   28.495 s] ANT1  EPC 1A1122334455667788990208  RSSI -45 dBm (raw)
+    [   28.566 s] ANT1  EPC 1A1122334455667788990208  RSSI -42 dBm (raw)
+    [   28.602 s] ANT1  EPC 1A1122334455667788990143  RSSI -43 dBm (raw)
+    [   28.639 s] ANT1  EPC 1A1122334455667788990134  RSSI -44 dBm (raw)
+    [   28.807 s] ANT1  EPC 1A1122334455667788990211  RSSI -43 dBm (raw)
+    [   28.823 s] ANT1  EPC 1A1122334455667788990208  RSSI -48 dBm (raw)
+    [   28.869 s] ANT1  EPC 1A1122334455667788990199  RSSI -49 dBm (raw)
+    [   28.870 s] ANT1  EPC 1A1122334455667788990131  RSSI -41 dBm (raw)
+    [   28.895 s] ANT1  EPC 1A1122334455667788990131  RSSI -40 dBm (raw)
+    [   28.993 s] ANT1  EPC 1A1122334455667788990208  RSSI -45 dBm (raw)
+    [   29.146 s] ANT1  EPC 1A1122334455667788990130  RSSI -37 dBm (raw)
+    [   29.218 s] ANT1  EPC 1A1122334455667788990167  RSSI -42 dBm (raw)
+    [   29.244 s] ANT1  EPC 1A1122334455667788990085  RSSI -47 dBm (raw)
+    [   29.326 s] ANT1  EPC 1A1122334455667788990213  RSSI -46 dBm (raw)
+    [   29.474 s] ANT1  EPC 1A1122334455667788990137  RSSI -43 dBm (raw)
+    [   29.500 s] ANT1  EPC 1A1122334455667788990137  RSSI -43 dBm (raw)
+    [   30.465 s] ANT1  EPC 1A1122334455667788990130  RSSI -37 dBm (raw)
+    [   30.665 s] ANT1  EPC 1A1122334455667788990130  RSSI -36 dBm (raw)
+    [   30.869 s] ANT1  EPC 1A1122334455667788990130  RSSI -35 dBm (raw)
+    [   30.931 s] ANT1  EPC 1A1122334455667788990211  RSSI -39 dBm (raw)
+    [   31.130 s] ANT1  EPC 1A1122334455667788990137  RSSI -40 dBm (raw)
+    [   31.146 s] ANT1  EPC 1A1122334455667788990134  RSSI -45 dBm (raw)
+    [   31.463 s] ANT1  EPC 1A1122334455667788990131  RSSI -32 dBm (raw)
+    [   31.478 s] ANT1  EPC 1A1122334455667788990127  RSSI -39 dBm (raw)
+    [   32.132 s] ANT1  EPC 1A1122334455667788990213  RSSI -48 dBm (raw)
+    [   32.183 s] ANT1  EPC 1A1122334455667788990130  RSSI -35 dBm (raw)
+    [   32.562 s] ANT1  EPC 1A1122334455667788990200  RSSI -54 dBm (raw)
+    [   32.843 s] ANT1  EPC 1A1122334455667788990134  RSSI -44 dBm (raw)
+    [   32.863 s] ANT1  EPC 1A1122334455667788990211  RSSI -45 dBm (raw)
+    [   32.905 s] ANT1  EPC 1A1122334455667788990137  RSSI -46 dBm (raw)
+    [   32.946 s] ANT1  EPC 1A1122334455667788990131  RSSI -48 dBm (raw)
+    [   32.982 s] ANT1  EPC 1A1122334455667788990199  RSSI -49 dBm (raw)
+    [   33.171 s] ANT1  EPC 1A1122334455667788990173  RSSI -47 dBm (raw)
+    [   33.207 s] ANT1  EPC 1A1122334455667788990101  RSSI -45 dBm (raw)
+    [   33.207 s] ANT1  EPC 1A1122334455667788990213  RSSI -46 dBm (raw)
+    [   33.269 s] ANT1  EPC 1A1122334455667788990127  RSSI -40 dBm (raw)
+    [   33.285 s] ANT1  EPC 1A1122334455667788990208  RSSI -38 dBm (raw)
+    [   33.571 s] ANT1  EPC 1A1122334455667788990130  RSSI -38 dBm (raw)
+    [   33.586 s] ANT1  EPC 1A1122334455667788990127  RSSI -45 dBm (raw)
+    [   33.970 s] ANT1  EPC 1A1122334455667788990211  RSSI -47 dBm (raw)
+    [   34.251 s] ANT1  EPC 1A1122334455667788990199  RSSI -51 dBm (raw)
+    [   34.292 s] ANT1  EPC 1A1122334455667788990134  RSSI -46 dBm (raw)
+    [   34.308 s] ANT1  EPC 1A1122334455667788990137  RSSI -41 dBm (raw)
+    [   34.538 s] ANT1  EPC 1A1122334455667788990096  RSSI -49 dBm (raw)
+    [   34.854 s] ANT1  EPC 1A1122334455667788990131  RSSI -33 dBm (raw)
+    [   35.329 s] ANT1  EPC 1A1122334455667788990204  RSSI -46 dBm (raw)
+    [   35.345 s] ANT1  EPC 1A1122334455667788990127  RSSI -50 dBm (raw)
+    [temp] nRF die-temp 34.00 C
+    [   35.805 s] ANT1  EPC 1A1122334455667788990199  RSSI -50 dBm (raw)
+    [   35.836 s] ANT1  EPC 1A1122334455667788990134  RSSI -44 dBm (raw)
+    [   35.964 s] ANT1  EPC 1A1122334455667788990211  RSSI -46 dBm (raw)
+    [   36.184 s] ANT1  EPC 1A1122334455667788990137  RSSI -47 dBm (raw)
+    [   36.185 s] ANT1  EPC 1A1122334455667788990131  RSSI -52 dBm (raw)
+    [   36.262 s] ANT1  EPC 1A1122334455667788990130  RSSI -38 dBm (raw)
+    [   36.277 s] ANT1  EPC 1A1122334455667788990130  RSSI -36 dBm (raw)
+    [   36.849 s] ANT1  EPC 1A1122334455667788990131  RSSI -38 dBm (raw)
+    [   37.207 s] ANT1  EPC 1A1122334455667788990131  RSSI -34 dBm (raw)
+    [   37.508 s] ANT1  EPC 1A1122334455667788990130  RSSI -39 dBm (raw)
+    [   37.524 s] ANT1  EPC 1A1122334455667788990130  RSSI -40 dBm (raw)
+    [   37.596 s] ANT1  EPC 1A1122334455667788990137  RSSI -42 dBm (raw)
+    [   37.841 s] ANT1  EPC 1A1122334455667788990134  RSSI -45 dBm (raw)
+    [   37.939 s] ANT1  EPC 1A1122334455667788990137  RSSI -42 dBm (raw)
+    [   38.143 s] ANT1  EPC 1A1122334455667788990127  RSSI -45 dBm (raw)
+    [   38.205 s] ANT1  EPC 1A1122334455667788990211  RSSI -38 dBm (raw)
+    [   38.220 s] ANT1  EPC 1A1122334455667788990199  RSSI -49 dBm (raw)
+    [   38.236 s] ANT1  EPC 1A1122334455667788990211  RSSI -41 dBm (raw)
+    [   38.262 s] ANT1  EPC 1A1122334455667788990167  RSSI -47 dBm (raw)
+    [   38.278 s] ANT1  EPC 1A1122334455667788990211  RSSI -40 dBm (raw)
+    [   38.324 s] ANT1  EPC 1A1122334455667788990208  RSSI -49 dBm (raw)
+    [   38.799 s] ANT1  EPC 1A1122334455667788990130  RSSI -36 dBm (raw)
+
+  < x
+    QM100 25 dBm: sweep reads A1-A4 = 150/0/0/0 (total 150)
+[pwr] reader rails DOWN
+
+  [1] Run RFID read           [2] Scan Jammer
+  [3] Scan RSSI/channels      [4] Hold CW carrier
+  [5] Peek TX power + RX gain (no changes)
+  [Q] Quit: 

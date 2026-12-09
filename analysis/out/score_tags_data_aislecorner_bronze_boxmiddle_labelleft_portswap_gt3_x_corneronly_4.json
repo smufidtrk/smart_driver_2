@@ -1,0 +1,381 @@
+{
+ "data": "data_aislecorner_bronze_boxmiddle_labelleft_portswap_gt3_x_corneronly",
+ "six": false,
+ "zones": [
+  "NL",
+  "L",
+  "R",
+  "NR"
+ ],
+ "per_tag_acc": 0.6416666666666666,
+ "per_tag_by_seed": [
+  0.625,
+  0.6111111111111112,
+  0.6527777777777778,
+  0.625,
+  0.6944444444444444
+ ],
+ "per_scan_acc": 0.6342592592592593,
+ "tags": {
+  "0073": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0074": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0075": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0076": {
+   "zone": "NL",
+   "right": 0.0,
+   "given": "L"
+  },
+  "0077": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0079": {
+   "zone": "NL",
+   "right": 0.4,
+   "given": "L"
+  },
+  "0080": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0081": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0082": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0083": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0084": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0085": {
+   "zone": "NR",
+   "right": 0.6,
+   "given": "NR"
+  },
+  "0086": {
+   "zone": "NR",
+   "right": 0.4,
+   "given": "R"
+  },
+  "0087": {
+   "zone": "NR",
+   "right": 0.0,
+   "given": "R"
+  },
+  "0088": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0089": {
+   "zone": "NR",
+   "right": 0.0,
+   "given": "R"
+  },
+  "0093": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0096": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0098": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0099": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0101": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0102": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0103": {
+   "zone": "NR",
+   "right": 0.0,
+   "given": "R"
+  },
+  "0104": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0106": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0107": {
+   "zone": "NR",
+   "right": 0.0,
+   "given": "R"
+  },
+  "0111": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0114": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0118": {
+   "zone": "NL",
+   "right": 0.0,
+   "given": "R"
+  },
+  "0119": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0120": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0121": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0122": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0124": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0125": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0126": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0127": {
+   "zone": "R",
+   "right": 0.8,
+   "given": "R"
+  },
+  "0128": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "NL"
+  },
+  "0130": {
+   "zone": "R",
+   "right": 0.6,
+   "given": "R"
+  },
+  "0131": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0133": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "L"
+  },
+  "0134": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0135": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0136": {
+   "zone": "R",
+   "right": 0.4,
+   "given": "NR"
+  },
+  "0137": {
+   "zone": "R",
+   "right": 0.2,
+   "given": "NR"
+  },
+  "0142": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0143": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0144": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0163": {
+   "zone": "L",
+   "right": 0.0,
+   "given": "NL"
+  },
+  "0164": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0166": {
+   "zone": "L",
+   "right": 0.0,
+   "given": "R"
+  },
+  "0167": {
+   "zone": "L",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0172": {
+   "zone": "L",
+   "right": 0.0,
+   "given": "NL"
+  },
+  "0173": {
+   "zone": "L",
+   "right": 0.0,
+   "given": "R"
+  },
+  "0178": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0179": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0199": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0200": {
+   "zone": "L",
+   "right": 0.4,
+   "given": "R"
+  },
+  "0201": {
+   "zone": "L",
+   "right": 0.8,
+   "given": "L"
+  },
+  "0202": {
+   "zone": "L",
+   "right": 0.8,
+   "given": "L"
+  },
+  "0203": {
+   "zone": "L",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0204": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0205": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0206": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0207": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0208": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "L"
+  },
+  "0209": {
+   "zone": "R",
+   "right": 1.0,
+   "given": "R"
+  },
+  "0210": {
+   "zone": "R",
+   "right": 1.0,
+   "given": "R"
+  },
+  "0211": {
+   "zone": "R",
+   "right": 0.8,
+   "given": "R"
+  },
+  "0213": {
+   "zone": "R",
+   "right": 1.0,
+   "given": "R"
+  },
+  "0214": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "L"
+  },
+  "0215": {
+   "zone": "R",
+   "right": 1.0,
+   "given": "R"
+  }
+ }
+}

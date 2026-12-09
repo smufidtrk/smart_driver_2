@@ -1,0 +1,563 @@
+{
+ "data": "data_aislecorner_bronze_boxmiddle_labelleft_portswap_gt3",
+ "six": true,
+ "zones": [
+  "FL",
+  "NL",
+  "L",
+  "R",
+  "NR",
+  "FR"
+ ],
+ "per_tag_acc": 0.45555555555555555,
+ "per_tag_by_seed": [
+  0.4537037037037037,
+  0.46296296296296297,
+  0.48148148148148145,
+  0.4444444444444444,
+  0.4351851851851852
+ ],
+ "per_scan_acc": 0.44012345679012344,
+ "tags": {
+  "0055": {
+   "zone": "FL",
+   "right": 0.0,
+   "given": "NL"
+  },
+  "0056": {
+   "zone": "FL",
+   "right": 0.8,
+   "given": "FL"
+  },
+  "0057": {
+   "zone": "FL",
+   "right": 1.0,
+   "given": "FL"
+  },
+  "0058": {
+   "zone": "FL",
+   "right": 1.0,
+   "given": "FL"
+  },
+  "0059": {
+   "zone": "FL",
+   "right": 0.0,
+   "given": "L"
+  },
+  "0060": {
+   "zone": "FL",
+   "right": 0.0,
+   "given": "L"
+  },
+  "0061": {
+   "zone": "FL",
+   "right": 0.0,
+   "given": "NL"
+  },
+  "0062": {
+   "zone": "FL",
+   "right": 1.0,
+   "given": "FL"
+  },
+  "0063": {
+   "zone": "FR",
+   "right": 0.0,
+   "given": "L"
+  },
+  "0064": {
+   "zone": "FR",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0065": {
+   "zone": "FR",
+   "right": 0.2,
+   "given": "NR"
+  },
+  "0066": {
+   "zone": "FR",
+   "right": 0.4,
+   "given": "R"
+  },
+  "0067": {
+   "zone": "FR",
+   "right": 0.4,
+   "given": "NR"
+  },
+  "0068": {
+   "zone": "FR",
+   "right": 0.0,
+   "given": "L"
+  },
+  "0069": {
+   "zone": "FR",
+   "right": 0.2,
+   "given": "NR"
+  },
+  "0070": {
+   "zone": "FR",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0073": {
+   "zone": "NL",
+   "right": 0.0,
+   "given": "FL"
+  },
+  "0074": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0075": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0076": {
+   "zone": "NL",
+   "right": 0.4,
+   "given": "FL"
+  },
+  "0077": {
+   "zone": "NL",
+   "right": 0.0,
+   "given": "FL"
+  },
+  "0079": {
+   "zone": "NL",
+   "right": 0.2,
+   "given": "FL"
+  },
+  "0080": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0081": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0082": {
+   "zone": "NR",
+   "right": 0.8,
+   "given": "NR"
+  },
+  "0083": {
+   "zone": "NR",
+   "right": 0.2,
+   "given": "FR"
+  },
+  "0084": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0085": {
+   "zone": "NR",
+   "right": 0.0,
+   "given": "R"
+  },
+  "0086": {
+   "zone": "NR",
+   "right": 0.0,
+   "given": "FR"
+  },
+  "0087": {
+   "zone": "NR",
+   "right": 0.0,
+   "given": "FR"
+  },
+  "0088": {
+   "zone": "NR",
+   "right": 0.0,
+   "given": "R"
+  },
+  "0089": {
+   "zone": "NR",
+   "right": 0.0,
+   "given": "R"
+  },
+  "0091": {
+   "zone": "FR",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0092": {
+   "zone": "FR",
+   "right": 1.0,
+   "given": "FR"
+  },
+  "0093": {
+   "zone": "NR",
+   "right": 0.6,
+   "given": "NR"
+  },
+  "0094": {
+   "zone": "FR",
+   "right": 1.0,
+   "given": "FR"
+  },
+  "0095": {
+   "zone": "FR",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0096": {
+   "zone": "NR",
+   "right": 0.2,
+   "given": "FR"
+  },
+  "0097": {
+   "zone": "FR",
+   "right": 0.0,
+   "given": "FL"
+  },
+  "0098": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0099": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0100": {
+   "zone": "FR",
+   "right": 0.4,
+   "given": "NR"
+  },
+  "0101": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0102": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0103": {
+   "zone": "NR",
+   "right": 0.0,
+   "given": "FR"
+  },
+  "0104": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0105": {
+   "zone": "FR",
+   "right": 0.0,
+   "given": "R"
+  },
+  "0106": {
+   "zone": "NR",
+   "right": 0.0,
+   "given": "FR"
+  },
+  "0107": {
+   "zone": "NR",
+   "right": 0.0,
+   "given": "R"
+  },
+  "0108": {
+   "zone": "FR",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0109": {
+   "zone": "FL",
+   "right": 0.4,
+   "given": "NL"
+  },
+  "0110": {
+   "zone": "FL",
+   "right": 0.6,
+   "given": "FL"
+  },
+  "0111": {
+   "zone": "NL",
+   "right": 0.0,
+   "given": "FL"
+  },
+  "0114": {
+   "zone": "NL",
+   "right": 0.0,
+   "given": "FL"
+  },
+  "0115": {
+   "zone": "FL",
+   "right": 0.2,
+   "given": "L"
+  },
+  "0116": {
+   "zone": "FL",
+   "right": 0.0,
+   "given": "NL"
+  },
+  "0118": {
+   "zone": "NL",
+   "right": 0.0,
+   "given": "L"
+  },
+  "0119": {
+   "zone": "NL",
+   "right": 0.0,
+   "given": "L"
+  },
+  "0120": {
+   "zone": "NL",
+   "right": 0.8,
+   "given": "NL"
+  },
+  "0121": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0122": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0124": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0125": {
+   "zone": "NL",
+   "right": 1.0,
+   "given": "NL"
+  },
+  "0126": {
+   "zone": "NL",
+   "right": 0.6,
+   "given": "NL"
+  },
+  "0127": {
+   "zone": "R",
+   "right": 0.4,
+   "given": "R"
+  },
+  "0128": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "FR"
+  },
+  "0130": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0131": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0132": {
+   "zone": "FR",
+   "right": 1.0,
+   "given": "FR"
+  },
+  "0133": {
+   "zone": "R",
+   "right": 1.0,
+   "given": "R"
+  },
+  "0134": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "FR"
+  },
+  "0135": {
+   "zone": "R",
+   "right": 0.6,
+   "given": "R"
+  },
+  "0136": {
+   "zone": "R",
+   "right": 0.8,
+   "given": "R"
+  },
+  "0137": {
+   "zone": "R",
+   "right": 0.8,
+   "given": "R"
+  },
+  "0138": {
+   "zone": "FR",
+   "right": 1.0,
+   "given": "FR"
+  },
+  "0139": {
+   "zone": "FL",
+   "right": 0.0,
+   "given": "NL"
+  },
+  "0140": {
+   "zone": "FL",
+   "right": 0.0,
+   "given": "NL"
+  },
+  "0142": {
+   "zone": "L",
+   "right": 0.6,
+   "given": "L"
+  },
+  "0143": {
+   "zone": "L",
+   "right": 0.8,
+   "given": "L"
+  },
+  "0144": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0163": {
+   "zone": "L",
+   "right": 0.0,
+   "given": "NL"
+  },
+  "0164": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0166": {
+   "zone": "L",
+   "right": 0.2,
+   "given": "R"
+  },
+  "0167": {
+   "zone": "L",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0172": {
+   "zone": "L",
+   "right": 0.0,
+   "given": "FL"
+  },
+  "0173": {
+   "zone": "L",
+   "right": 0.0,
+   "given": "R"
+  },
+  "0175": {
+   "zone": "FL",
+   "right": 0.4,
+   "given": "NL"
+  },
+  "0176": {
+   "zone": "FL",
+   "right": 0.6,
+   "given": "FL"
+  },
+  "0178": {
+   "zone": "L",
+   "right": 0.4,
+   "given": "FL"
+  },
+  "0179": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0199": {
+   "zone": "L",
+   "right": 0.6,
+   "given": "L"
+  },
+  "0200": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0201": {
+   "zone": "L",
+   "right": 0.2,
+   "given": "NL"
+  },
+  "0202": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0203": {
+   "zone": "L",
+   "right": 0.0,
+   "given": "NL"
+  },
+  "0204": {
+   "zone": "L",
+   "right": 0.4,
+   "given": "R"
+  },
+  "0205": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0206": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0207": {
+   "zone": "R",
+   "right": 0.6,
+   "given": "R"
+  },
+  "0208": {
+   "zone": "R",
+   "right": 0.6,
+   "given": "R"
+  },
+  "0209": {
+   "zone": "R",
+   "right": 1.0,
+   "given": "R"
+  },
+  "0210": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "L"
+  },
+  "0211": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0213": {
+   "zone": "R",
+   "right": 0.8,
+   "given": "R"
+  },
+  "0214": {
+   "zone": "R",
+   "right": 1.0,
+   "given": "R"
+  },
+  "0215": {
+   "zone": "R",
+   "right": 1.0,
+   "given": "R"
+  },
+  "0216": {
+   "zone": "FL",
+   "right": 1.0,
+   "given": "FL"
+  },
+  "0261": {
+   "zone": "FL",
+   "right": 1.0,
+   "given": "FL"
+  }
+ }
+}

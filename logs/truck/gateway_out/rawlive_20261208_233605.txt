@@ -1,0 +1,3 @@
+[23:36:05] STOP: setup is not done: the app is not in test mode
+[23:36:05] No data files to pack.
+[23:36:05] Do not run again. Tell us what it says above.

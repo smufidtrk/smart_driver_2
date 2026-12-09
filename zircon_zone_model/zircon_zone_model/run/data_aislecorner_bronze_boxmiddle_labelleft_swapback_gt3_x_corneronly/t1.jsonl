@@ -1,0 +1,54 @@
+{"epc": "1A1122334455667788990119", "zircon_data": [{"seen_cnt": 17, "avg_rssi": -42.1, "peak_rssi": -34.0, "median_rssi": -43.0, "rssi_stddev": 4.23, "ant_id": 1}, {"seen_cnt": 3, "avg_rssi": -48.3, "peak_rssi": -44.0, "median_rssi": -50.0, "rssi_stddev": 3.79, "ant_id": 3}]}
+{"epc": "1A1122334455667788990125", "zircon_data": [{"seen_cnt": 24, "avg_rssi": -41.6, "peak_rssi": -38.0, "median_rssi": -42.0, "rssi_stddev": 2.38, "ant_id": 1}]}
+{"epc": "1A1122334455667788990205", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -51.0, "peak_rssi": -51.0, "median_rssi": -51.0, "rssi_stddev": 0, "ant_id": 1}, {"seen_cnt": 1, "avg_rssi": -50.0, "peak_rssi": -50.0, "median_rssi": -50.0, "rssi_stddev": 0, "ant_id": 3}]}
+{"epc": "1A1122334455667788990124", "zircon_data": [{"seen_cnt": 15, "avg_rssi": -44.2, "peak_rssi": -40.0, "median_rssi": -44.0, "rssi_stddev": 2.98, "ant_id": 1}]}
+{"epc": "1A1122334455667788990075", "zircon_data": [{"seen_cnt": 3, "avg_rssi": -42.7, "peak_rssi": -42.0, "median_rssi": -42.0, "rssi_stddev": 1.15, "ant_id": 1}, {"seen_cnt": 1, "avg_rssi": -47.0, "peak_rssi": -47.0, "median_rssi": -47.0, "rssi_stddev": 0, "ant_id": 3}]}
+{"epc": "1A1122334455667788990126", "zircon_data": [{"seen_cnt": 11, "avg_rssi": -47.2, "peak_rssi": -42.0, "median_rssi": -46.0, "rssi_stddev": 3.34, "ant_id": 1}]}
+{"epc": "1A1122334455667788990116", "zircon_data": [{"seen_cnt": 5, "avg_rssi": -51.4, "peak_rssi": -47.0, "median_rssi": -50.0, "rssi_stddev": 4.04, "ant_id": 1}]}
+{"epc": "1A1122334455667788990058", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -51.0, "peak_rssi": -51.0, "median_rssi": -51.0, "rssi_stddev": 0, "ant_id": 1}]}
+{"epc": "1A1122334455667788990061", "zircon_data": [{"seen_cnt": 5, "avg_rssi": -48.2, "peak_rssi": -46.0, "median_rssi": -48.0, "rssi_stddev": 2.28, "ant_id": 1}]}
+{"epc": "1A1122334455667788990120", "zircon_data": [{"seen_cnt": 3, "avg_rssi": -49.7, "peak_rssi": -47.0, "median_rssi": -48.0, "rssi_stddev": 3.79, "ant_id": 1}]}
+{"epc": "1A1122334455667788990111", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -51.0, "peak_rssi": -51.0, "median_rssi": -51.0, "rssi_stddev": 0, "ant_id": 1}]}
+{"epc": "1A1122334455667788990216", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -52.0, "peak_rssi": -52.0, "median_rssi": -52.0, "rssi_stddev": 0, "ant_id": 1}]}
+{"epc": "1A1122334455667788990142", "zircon_data": [{"seen_cnt": 23, "avg_rssi": -37.2, "peak_rssi": -31.0, "median_rssi": -37.0, "rssi_stddev": 3.95, "ant_id": 3}, {"seen_cnt": 1, "avg_rssi": -49.0, "peak_rssi": -49.0, "median_rssi": -49.0, "rssi_stddev": 0, "ant_id": 7}]}
+{"epc": "1A1122334455667788990172", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -52.0, "peak_rssi": -52.0, "median_rssi": -52.0, "rssi_stddev": 0, "ant_id": 7}]}
+{"epc": "1A1122334455667788990179", "zircon_data": [{"seen_cnt": 6, "avg_rssi": -44.7, "peak_rssi": -42.0, "median_rssi": -45.0, "rssi_stddev": 1.86, "ant_id": 3}]}
+{"epc": "1A1122334455667788990178", "zircon_data": [{"seen_cnt": 15, "avg_rssi": -42.0, "peak_rssi": -39.0, "median_rssi": -42.0, "rssi_stddev": 1.96, "ant_id": 3}]}
+{"epc": "1A1122334455667788990143", "zircon_data": [{"seen_cnt": 9, "avg_rssi": -42.7, "peak_rssi": -41.0, "median_rssi": -41.0, "rssi_stddev": 2.96, "ant_id": 3}, {"seen_cnt": 7, "avg_rssi": -43.7, "peak_rssi": -41.0, "median_rssi": -43.0, "rssi_stddev": 3.04, "ant_id": 5}]}
+{"epc": "1A1122334455667788990115", "zircon_data": [{"seen_cnt": 7, "avg_rssi": -45.9, "peak_rssi": -41.0, "median_rssi": -46.0, "rssi_stddev": 3.02, "ant_id": 3}]}
+{"epc": "1A1122334455667788990131", "zircon_data": [{"seen_cnt": 19, "avg_rssi": -40.9, "peak_rssi": -28.0, "median_rssi": -39.0, "rssi_stddev": 7.66, "ant_id": 5}, {"seen_cnt": 1, "avg_rssi": -49.0, "peak_rssi": -49.0, "median_rssi": -49.0, "rssi_stddev": 0, "ant_id": 7}]}
+{"epc": "1A1122334455667788990128", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -54.0, "peak_rssi": -54.0, "median_rssi": -54.0, "rssi_stddev": 0, "ant_id": 7}]}
+{"epc": "1A1122334455667788990127", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -47.0, "peak_rssi": -47.0, "median_rssi": -47.0, "rssi_stddev": 0, "ant_id": 3}, {"seen_cnt": 14, "avg_rssi": -43.1, "peak_rssi": -38.0, "median_rssi": -42.0, "rssi_stddev": 5.04, "ant_id": 5}]}
+{"epc": "1A1122334455667788990144", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -55.0, "peak_rssi": -55.0, "median_rssi": -55.0, "rssi_stddev": 0, "ant_id": 7}]}
+{"epc": "1A1122334455667788990199", "zircon_data": [{"seen_cnt": 3, "avg_rssi": -45.7, "peak_rssi": -41.0, "median_rssi": -47.0, "rssi_stddev": 4.16, "ant_id": 3}, {"seen_cnt": 6, "avg_rssi": -49.5, "peak_rssi": -46.0, "median_rssi": -50.0, "rssi_stddev": 2.26, "ant_id": 5}]}
+{"epc": "1A1122334455667788990202", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -48.0, "peak_rssi": -48.0, "median_rssi": -48.0, "rssi_stddev": 0, "ant_id": 5}]}
+{"epc": "1A1122334455667788990206", "zircon_data": [{"seen_cnt": 3, "avg_rssi": -44.3, "peak_rssi": -40.0, "median_rssi": -46.0, "rssi_stddev": 3.79, "ant_id": 3}, {"seen_cnt": 2, "avg_rssi": -52.0, "peak_rssi": -51.0, "median_rssi": -52.0, "rssi_stddev": 1.41, "ant_id": 5}]}
+{"epc": "1A1122334455667788990057", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -50.0, "peak_rssi": -50.0, "median_rssi": -50.0, "rssi_stddev": 0, "ant_id": 3}]}
+{"epc": "1A1122334455667788990163", "zircon_data": [{"seen_cnt": 9, "avg_rssi": -41.2, "peak_rssi": -38.0, "median_rssi": -41.0, "rssi_stddev": 2.33, "ant_id": 3}, {"seen_cnt": 3, "avg_rssi": -46.7, "peak_rssi": -44.0, "median_rssi": -45.0, "rssi_stddev": 3.79, "ant_id": 5}]}
+{"epc": "1A1122334455667788990200", "zircon_data": [{"seen_cnt": 3, "avg_rssi": -52.7, "peak_rssi": -52.0, "median_rssi": -53.0, "rssi_stddev": 0.58, "ant_id": 5}]}
+{"epc": "1A1122334455667788990108", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -45.0, "peak_rssi": -45.0, "median_rssi": -45.0, "rssi_stddev": 0, "ant_id": 3}]}
+{"epc": "1A1122334455667788990085", "zircon_data": [{"seen_cnt": 5, "avg_rssi": -48.2, "peak_rssi": -46.0, "median_rssi": -48.0, "rssi_stddev": 1.48, "ant_id": 5}]}
+{"epc": "1A1122334455667788990134", "zircon_data": [{"seen_cnt": 24, "avg_rssi": -44.8, "peak_rssi": -41.0, "median_rssi": -45.0, "rssi_stddev": 2.12, "ant_id": 5}]}
+{"epc": "1A1122334455667788990167", "zircon_data": [{"seen_cnt": 9, "avg_rssi": -47.2, "peak_rssi": -43.0, "median_rssi": -47.0, "rssi_stddev": 3.35, "ant_id": 5}]}
+{"epc": "1A1122334455667788990101", "zircon_data": [{"seen_cnt": 3, "avg_rssi": -44.3, "peak_rssi": -43.0, "median_rssi": -45.0, "rssi_stddev": 1.15, "ant_id": 5}, {"seen_cnt": 3, "avg_rssi": -46.0, "peak_rssi": -43.0, "median_rssi": -46.0, "rssi_stddev": 3.0, "ant_id": 7}]}
+{"epc": "1A1122334455667788990164", "zircon_data": [{"seen_cnt": 5, "avg_rssi": -47.2, "peak_rssi": -44.0, "median_rssi": -48.0, "rssi_stddev": 2.17, "ant_id": 5}]}
+{"epc": "1A1122334455667788990136", "zircon_data": [{"seen_cnt": 2, "avg_rssi": -47.5, "peak_rssi": -42.0, "median_rssi": -47.5, "rssi_stddev": 7.78, "ant_id": 3}, {"seen_cnt": 2, "avg_rssi": -53.5, "peak_rssi": -53.0, "median_rssi": -53.5, "rssi_stddev": 0.71, "ant_id": 5}]}
+{"epc": "1A1122334455667788990204", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -50.0, "peak_rssi": -50.0, "median_rssi": -50.0, "rssi_stddev": 0, "ant_id": 3}, {"seen_cnt": 11, "avg_rssi": -47.6, "peak_rssi": -45.0, "median_rssi": -47.0, "rssi_stddev": 2.11, "ant_id": 5}]}
+{"epc": "1A1122334455667788990097", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -54.0, "peak_rssi": -54.0, "median_rssi": -54.0, "rssi_stddev": 0, "ant_id": 3}]}
+{"epc": "1A1122334455667788990137", "zircon_data": [{"seen_cnt": 16, "avg_rssi": -43.4, "peak_rssi": -41.0, "median_rssi": -43.5, "rssi_stddev": 1.82, "ant_id": 5}, {"seen_cnt": 1, "avg_rssi": -46.0, "peak_rssi": -46.0, "median_rssi": -46.0, "rssi_stddev": 0, "ant_id": 7}]}
+{"epc": "1A1122334455667788990214", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -53.0, "peak_rssi": -53.0, "median_rssi": -53.0, "rssi_stddev": 0, "ant_id": 5}]}
+{"epc": "1A1122334455667788990211", "zircon_data": [{"seen_cnt": 15, "avg_rssi": -44.5, "peak_rssi": -39.0, "median_rssi": -43.0, "rssi_stddev": 5.22, "ant_id": 5}]}
+{"epc": "1A1122334455667788990130", "zircon_data": [{"seen_cnt": 31, "avg_rssi": -38.4, "peak_rssi": -33.0, "median_rssi": -39.0, "rssi_stddev": 2.43, "ant_id": 5}]}
+{"epc": "1A1122334455667788990208", "zircon_data": [{"seen_cnt": 16, "avg_rssi": -44.4, "peak_rssi": -37.0, "median_rssi": -45.0, "rssi_stddev": 2.78, "ant_id": 5}]}
+{"epc": "1A1122334455667788990096", "zircon_data": [{"seen_cnt": 2, "avg_rssi": -49.5, "peak_rssi": -46.0, "median_rssi": -49.5, "rssi_stddev": 4.95, "ant_id": 5}, {"seen_cnt": 4, "avg_rssi": -44.2, "peak_rssi": -42.0, "median_rssi": -44.5, "rssi_stddev": 1.71, "ant_id": 7}]}
+{"epc": "1A1122334455667788990102", "zircon_data": [{"seen_cnt": 7, "avg_rssi": -47.7, "peak_rssi": -46.0, "median_rssi": -48.0, "rssi_stddev": 1.25, "ant_id": 5}, {"seen_cnt": 15, "avg_rssi": -39.1, "peak_rssi": -35.0, "median_rssi": -37.0, "rssi_stddev": 3.58, "ant_id": 7}]}
+{"epc": "1A1122334455667788990213", "zircon_data": [{"seen_cnt": 4, "avg_rssi": -48.0, "peak_rssi": -44.0, "median_rssi": -47.0, "rssi_stddev": 4.24, "ant_id": 5}]}
+{"epc": "1A1122334455667788990066", "zircon_data": [{"seen_cnt": 2, "avg_rssi": -48.0, "peak_rssi": -47.0, "median_rssi": -48.0, "rssi_stddev": 1.41, "ant_id": 5}]}
+{"epc": "1A1122334455667788990215", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -55.0, "peak_rssi": -55.0, "median_rssi": -55.0, "rssi_stddev": 0, "ant_id": 5}]}
+{"epc": "1A1122334455667788990099", "zircon_data": [{"seen_cnt": 8, "avg_rssi": -40.2, "peak_rssi": -34.0, "median_rssi": -40.5, "rssi_stddev": 3.69, "ant_id": 7}]}
+{"epc": "1A1122334455667788990093", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -44.0, "peak_rssi": -44.0, "median_rssi": -44.0, "rssi_stddev": 0, "ant_id": 7}]}
+{"epc": "1A1122334455667788990098", "zircon_data": [{"seen_cnt": 9, "avg_rssi": -41.6, "peak_rssi": -37.0, "median_rssi": -42.0, "rssi_stddev": 3.09, "ant_id": 7}]}
+{"epc": "1A1122334455667788990095", "zircon_data": [{"seen_cnt": 4, "avg_rssi": -41.5, "peak_rssi": -40.0, "median_rssi": -41.5, "rssi_stddev": 1.29, "ant_id": 7}]}
+{"epc": "1A1122334455667788990103", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -55.0, "peak_rssi": -55.0, "median_rssi": -55.0, "rssi_stddev": 0, "ant_id": 7}]}
+{"epc": "1A1122334455667788990132", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -51.0, "peak_rssi": -51.0, "median_rssi": -51.0, "rssi_stddev": 0, "ant_id": 7}]}
+{"epc": "1A1122334455667788990104", "zircon_data": [{"seen_cnt": 1, "avg_rssi": -43.0, "peak_rssi": -43.0, "median_rssi": -43.0, "rssi_stddev": 0, "ant_id": 7}]}

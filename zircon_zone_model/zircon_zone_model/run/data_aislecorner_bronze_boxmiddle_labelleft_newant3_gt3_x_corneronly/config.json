@@ -1,0 +1,48 @@
+{
+ "title": "Bronze, corner + lib, boxes middle, labels left, new corner antenna 3, sheet 3 (2 runs)",
+ "short": "data_aislecorner_bronze_boxmiddle_labelleft_newant3_gt3",
+ "runs": 2,
+ "setA": {
+  "name": "aisle corner",
+  "ports": [
+   1,
+   3,
+   5,
+   7
+  ]
+ },
+ "setB": {
+  "name": "lib",
+  "ports": [
+   2,
+   4,
+   6,
+   8
+  ]
+ },
+ "antenna_zone": {
+  "1": "NL",
+  "2": "NL",
+  "3": "L",
+  "4": "L",
+  "5": "R",
+  "6": "R",
+  "7": "NR",
+  "8": "NR"
+ },
+ "zones": [
+  "FL",
+  "NL",
+  "L",
+  "R",
+  "NR",
+  "FR"
+ ],
+ "with_antennas": [
+  "NL",
+  "L",
+  "R",
+  "NR"
+ ],
+ "photos": []
+}
