@@ -1,0 +1,261 @@
+{
+ "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal56_gt1",
+ "six": false,
+ "zones": [
+  "L",
+  "R",
+  "NR",
+  "FR"
+ ],
+ "per_tag_acc": 0.8125,
+ "per_tag_by_seed": [
+  0.8125,
+  0.8541666666666666,
+  0.8125,
+  0.7916666666666666,
+  0.7916666666666666
+ ],
+ "per_scan_acc": 0.8111111111111111,
+ "tags": {
+  "0071": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0072": {
+   "zone": "NR",
+   "right": 0.0,
+   "given": "FR"
+  },
+  "0078": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0090": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0112": {
+   "zone": "FR",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0113": {
+   "zone": "FR",
+   "right": 1.0,
+   "given": "FR"
+  },
+  "0123": {
+   "zone": "FR",
+   "right": 1.0,
+   "given": "FR"
+  },
+  "0141": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0145": {
+   "zone": "FR",
+   "right": 1.0,
+   "given": "FR"
+  },
+  "0146": {
+   "zone": "FR",
+   "right": 1.0,
+   "given": "FR"
+  },
+  "0147": {
+   "zone": "FR",
+   "right": 0.8,
+   "given": "FR"
+  },
+  "0148": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0149": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0150": {
+   "zone": "NR",
+   "right": 0.2,
+   "given": "R"
+  },
+  "0151": {
+   "zone": "FR",
+   "right": 1.0,
+   "given": "FR"
+  },
+  "0152": {
+   "zone": "FR",
+   "right": 1.0,
+   "given": "FR"
+  },
+  "0153": {
+   "zone": "FR",
+   "right": 1.0,
+   "given": "FR"
+  },
+  "0154": {
+   "zone": "NR",
+   "right": 0.6,
+   "given": "NR"
+  },
+  "0155": {
+   "zone": "NR",
+   "right": 0.0,
+   "given": "FR"
+  },
+  "0156": {
+   "zone": "NR",
+   "right": 0.0,
+   "given": "R"
+  },
+  "0157": {
+   "zone": "NR",
+   "right": 0.8,
+   "given": "NR"
+  },
+  "0158": {
+   "zone": "FR",
+   "right": 1.0,
+   "given": "FR"
+  },
+  "0159": {
+   "zone": "FR",
+   "right": 1.0,
+   "given": "FR"
+  },
+  "0160": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0161": {
+   "zone": "NR",
+   "right": 1.0,
+   "given": "NR"
+  },
+  "0162": {
+   "zone": "FR",
+   "right": 1.0,
+   "given": "FR"
+  },
+  "0165": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0168": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0171": {
+   "zone": "L",
+   "right": 0.8,
+   "given": "L"
+  },
+  "0174": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0177": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0180": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0181": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0182": {
+   "zone": "R",
+   "right": 1.0,
+   "given": "R"
+  },
+  "0183": {
+   "zone": "R",
+   "right": 1.0,
+   "given": "R"
+  },
+  "0184": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0186": {
+   "zone": "R",
+   "right": 1.0,
+   "given": "R"
+  },
+  "0187": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0188": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0189": {
+   "zone": "R",
+   "right": 0.8,
+   "given": "R"
+  },
+  "0190": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "NR"
+  },
+  "0191": {
+   "zone": "R",
+   "right": 1.0,
+   "given": "R"
+  },
+  "0192": {
+   "zone": "R",
+   "right": 1.0,
+   "given": "R"
+  },
+  "0193": {
+   "zone": "L",
+   "right": 1.0,
+   "given": "L"
+  },
+  "0194": {
+   "zone": "R",
+   "right": 1.0,
+   "given": "R"
+  },
+  "0196": {
+   "zone": "R",
+   "right": 0.0,
+   "given": "L"
+  },
+  "0197": {
+   "zone": "R",
+   "right": 1.0,
+   "given": "R"
+  },
+  "0198": {
+   "zone": "R",
+   "right": 1.0,
+   "given": "R"
+  }
+ }
+}
