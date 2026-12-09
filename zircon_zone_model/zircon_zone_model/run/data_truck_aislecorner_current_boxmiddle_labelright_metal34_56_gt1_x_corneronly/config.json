@@ -1,0 +1,48 @@
+{
+ "title": "Truck, current antennas adjusted, corner + lib, metal pieces between zones 3/4 and 5/6, boxes middle, labels right",
+ "short": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_gt1",
+ "runs": 3,
+ "setA": {
+  "name": "aisle corner",
+  "ports": [
+   3,
+   4,
+   7,
+   8
+  ]
+ },
+ "setB": {
+  "name": "lib",
+  "ports": [
+   1,
+   2,
+   5,
+   6
+  ]
+ },
+ "antenna_zone": {
+  "1": "R",
+  "2": "L",
+  "3": "R",
+  "4": "L",
+  "5": "FR",
+  "6": "NR",
+  "7": "FR",
+  "8": "NR"
+ },
+ "zones": [
+  "FL",
+  "NL",
+  "L",
+  "R",
+  "NR",
+  "FR"
+ ],
+ "with_antennas": [
+  "L",
+  "R",
+  "NR",
+  "FR"
+ ],
+ "photos": []
+}
