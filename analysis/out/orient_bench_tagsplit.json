@@ -1,0 +1,1202 @@
+[
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal2piece_antangle3_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 7,
+   "ctx": 7,
+   "oracle": 9,
+   "gate": 9,
+   "gate2": 8
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal2piece_antangle3_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 1,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 8,
+   "oracle": 6,
+   "gate": 6,
+   "gate2": 8
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal2piece_antangle3_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 10,
+   "ctx": 11,
+   "oracle": 11,
+   "gate": 11,
+   "gate2": 11
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal2piece_antangle3_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 10,
+   "ctx": 10,
+   "oracle": 10,
+   "gate": 10,
+   "gate2": 10
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal34_56_antangle3_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 9,
+   "ctx": 10,
+   "oracle": 10,
+   "gate": 10,
+   "gate2": 11
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal34_56_antangle3_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 1,
+  "n": 12,
+  "hit": {
+   "flat": 6,
+   "ctx": 6,
+   "oracle": 6,
+   "gate": 6,
+   "gate2": 6
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal34_56_antangle3_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 11,
+   "ctx": 12,
+   "oracle": 11,
+   "gate": 11,
+   "gate2": 12
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal34_56_antangle3_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 10,
+   "ctx": 10,
+   "oracle": 10,
+   "gate": 10,
+   "gate2": 10
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal34_56_antangle3_newants_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 6,
+   "ctx": 6,
+   "oracle": 7,
+   "gate": 7,
+   "gate2": 6
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal34_56_antangle3_newants_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 1,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 7,
+   "oracle": 9,
+   "gate": 9,
+   "gate2": 8
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal34_56_antangle3_newants_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 8,
+   "oracle": 10,
+   "gate": 10,
+   "gate2": 10
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal34_56_antangle3_newants_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 11,
+   "ctx": 11,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 11
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_22dbm_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 9,
+   "ctx": 8,
+   "oracle": 9,
+   "gate": 9,
+   "gate2": 9
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_22dbm_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 1,
+  "n": 12,
+  "hit": {
+   "flat": 9,
+   "ctx": 9,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 8
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_22dbm_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 9,
+   "ctx": 9,
+   "oracle": 10,
+   "gate": 10,
+   "gate2": 9
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_22dbm_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 3,
+  "n": 11,
+  "hit": {
+   "flat": 6,
+   "ctx": 5,
+   "oracle": 7,
+   "gate": 7,
+   "gate2": 7
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 9,
+   "ctx": 8,
+   "oracle": 10,
+   "gate": 10,
+   "gate2": 10
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 1,
+  "n": 12,
+  "hit": {
+   "flat": 7,
+   "ctx": 7,
+   "oracle": 6,
+   "gate": 6,
+   "gate2": 7
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 7,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 8
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 9,
+   "oracle": 7,
+   "gate": 7,
+   "gate2": 7
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_newants_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 9,
+   "ctx": 10,
+   "oracle": 10,
+   "gate": 10,
+   "gate2": 10
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_newants_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 1,
+  "n": 12,
+  "hit": {
+   "flat": 7,
+   "ctx": 7,
+   "oracle": 9,
+   "gate": 9,
+   "gate2": 8
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_newants_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 7,
+   "ctx": 7,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 8
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_newants_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 8,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 8
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_antadj1_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 8,
+   "oracle": 6,
+   "gate": 6,
+   "gate2": 7
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_antadj1_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 1,
+  "n": 12,
+  "hit": {
+   "flat": 5,
+   "ctx": 5,
+   "oracle": 7,
+   "gate": 7,
+   "gate2": 7
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_antadj1_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 11,
+   "ctx": 12,
+   "oracle": 10,
+   "gate": 10,
+   "gate2": 10
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_antadj1_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 9,
+   "ctx": 10,
+   "oracle": 10,
+   "gate": 10,
+   "gate2": 10
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 8,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 8
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 1,
+  "n": 12,
+  "hit": {
+   "flat": 5,
+   "ctx": 5,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 5
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 12,
+   "ctx": 12,
+   "oracle": 12,
+   "gate": 12,
+   "gate2": 12
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 10,
+   "ctx": 10,
+   "oracle": 10,
+   "gate": 10,
+   "gate2": 10
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_gt1_early",
+  "ori": "front",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 7,
+   "ctx": 7,
+   "oracle": 7,
+   "gate": 7,
+   "gate2": 7
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_gt1_early",
+  "ori": "front",
+  "seed": 0,
+  "fold": 1,
+  "n": 12,
+  "hit": {
+   "flat": 5,
+   "ctx": 6,
+   "oracle": 7,
+   "gate": 7,
+   "gate2": 7
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_gt1_early",
+  "ori": "front",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 12,
+   "ctx": 12,
+   "oracle": 12,
+   "gate": 12,
+   "gate2": 12
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_gt1_early",
+  "ori": "front",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 9,
+   "ctx": 8,
+   "oracle": 9,
+   "gate": 9,
+   "gate2": 9
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal2piece_antangle3_27dbm_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 8,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 8
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal2piece_antangle3_27dbm_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 1,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 7,
+   "oracle": 6,
+   "gate": 6,
+   "gate2": 7
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal2piece_antangle3_27dbm_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 10,
+   "ctx": 10,
+   "oracle": 10,
+   "gate": 10,
+   "gate2": 10
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal2piece_antangle3_27dbm_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 9,
+   "ctx": 9,
+   "oracle": 11,
+   "gate": 11,
+   "gate2": 11
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal2piece_antangle3_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 5,
+   "ctx": 5,
+   "oracle": 7,
+   "gate": 7,
+   "gate2": 6
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal2piece_antangle3_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 1,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 8,
+   "oracle": 6,
+   "gate": 6,
+   "gate2": 7
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal2piece_antangle3_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 9,
+   "ctx": 9,
+   "oracle": 9,
+   "gate": 9,
+   "gate2": 9
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal2piece_antangle3_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 9,
+   "ctx": 10,
+   "oracle": 9,
+   "gate": 9,
+   "gate2": 10
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal34_56_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 10,
+   "ctx": 11,
+   "oracle": 11,
+   "gate": 11,
+   "gate2": 11
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal34_56_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 1,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 8,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 9
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal34_56_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 12,
+   "ctx": 11,
+   "oracle": 11,
+   "gate": 11,
+   "gate2": 12
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal34_56_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 10,
+   "ctx": 10,
+   "oracle": 10,
+   "gate": 10,
+   "gate2": 10
+  },
+  "side_detected": false
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal56_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 10,
+   "ctx": 10,
+   "oracle": 8,
+   "gate": 10,
+   "gate2": 10
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal56_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 1,
+  "n": 12,
+  "hit": {
+   "flat": 7,
+   "ctx": 7,
+   "oracle": 6,
+   "gate": 6,
+   "gate2": 6
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal56_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 11,
+   "ctx": 11,
+   "oracle": 11,
+   "gate": 9,
+   "gate2": 10
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal56_gt1",
+  "ori": "front",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 10,
+   "ctx": 10,
+   "oracle": 11,
+   "gate": 9,
+   "gate2": 8
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal2piece_antangle3_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 10,
+   "ctx": 10,
+   "oracle": 5,
+   "gate": 5,
+   "gate2": 8
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal2piece_antangle3_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 1,
+  "n": 12,
+  "hit": {
+   "flat": 7,
+   "ctx": 9,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 10
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal2piece_antangle3_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 8,
+   "oracle": 7,
+   "gate": 7,
+   "gate2": 8
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal2piece_antangle3_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 8,
+   "oracle": 5,
+   "gate": 5,
+   "gate2": 6
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle1_27dbm_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 7,
+   "ctx": 7,
+   "oracle": 6,
+   "gate": 6,
+   "gate2": 7
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle1_27dbm_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 1,
+  "n": 11,
+  "hit": {
+   "flat": 9,
+   "ctx": 8,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 8
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle1_27dbm_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 7,
+   "ctx": 7,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 8
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle1_27dbm_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 10,
+   "ctx": 10,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 8
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle1_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 8,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 7
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle1_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 1,
+  "n": 11,
+  "hit": {
+   "flat": 9,
+   "ctx": 8,
+   "oracle": 7,
+   "gate": 7,
+   "gate2": 9
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle1_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 10,
+   "ctx": 10,
+   "oracle": 9,
+   "gate": 9,
+   "gate2": 9
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle1_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 10,
+   "ctx": 8,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 10
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle2_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 7,
+   "ctx": 8,
+   "oracle": 6,
+   "gate": 6,
+   "gate2": 9
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle2_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 1,
+  "n": 11,
+  "hit": {
+   "flat": 8,
+   "ctx": 8,
+   "oracle": 9,
+   "gate": 9,
+   "gate2": 9
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle2_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 8,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 8
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle2_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 9,
+   "oracle": 9,
+   "gate": 9,
+   "gate2": 10
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle3_27dbm_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 9,
+   "ctx": 9,
+   "oracle": 10,
+   "gate": 10,
+   "gate2": 9
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle3_27dbm_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 1,
+  "n": 11,
+  "hit": {
+   "flat": 7,
+   "ctx": 7,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 7
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle3_27dbm_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 9,
+   "ctx": 7,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 8
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle3_27dbm_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 9,
+   "ctx": 9,
+   "oracle": 9,
+   "gate": 9,
+   "gate2": 9
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle3_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 8,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 9
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle3_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 1,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 7,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 8
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle3_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 2,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 7,
+   "oracle": 7,
+   "gate": 7,
+   "gate2": 8
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle3_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 8,
+   "oracle": 8,
+   "gate": 8,
+   "gate2": 8
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 0,
+  "n": 12,
+  "hit": {
+   "flat": 8,
+   "ctx": 9,
+   "oracle": 7,
+   "gate": 7,
+   "gate2": 7
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 1,
+  "n": 12,
+  "hit": {
+   "flat": 9,
+   "ctx": 9,
+   "oracle": 6,
+   "gate": 6,
+   "gate2": 7
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 2,
+  "n": 11,
+  "hit": {
+   "flat": 6,
+   "ctx": 6,
+   "oracle": 6,
+   "gate": 6,
+   "gate2": 6
+  },
+  "side_detected": true
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_gt1",
+  "ori": "right",
+  "seed": 0,
+  "fold": 3,
+  "n": 12,
+  "hit": {
+   "flat": 10,
+   "ctx": 10,
+   "oracle": 7,
+   "gate": 7,
+   "gate2": 8
+  },
+  "side_detected": true
+ }
+]

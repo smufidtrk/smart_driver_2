@@ -101,7 +101,7 @@ dialog.zoom img{max-width:96vw;max-height:94vh;display:block;border-radius:6px}
   <h2>The short version</h2>
   <div class="short">
     <div class="panel"><b>What we did</b><p>Recorded four 8-antenna layouts (aisle corner, aisle middle, wall middle and wall corner, each paired with lib antennas) on the six-zone rack: 48 packages, 3 runs of 120 s at 25 dBm. Repeated wall corner + lib with the boxes turned. Then ran the new antenna, one per zone, 60 s, in four sets. Later sets moved to new box sheets (72 boxes), the bronze antennas in the full rig, and on 8 December a delivery truck.</p></div>
-    <div class="panel"><b>What we found</b><p>Aisle corner + lib is still the best: 96% of the 32 packages in antenna zones, 80% of all 48. Wall middle + lib is a close second (94%) and keeps 93% with one antenna per zone. Zones without an antenna stay near 50 to 60%. Plastic backing instead of foam keeps aisle corner + lib at 95 to 98% on zones 2 to 5. On the 4 December sheets all 8 antennas on the lib scored 84 to 93% on zones 2 to 5, against 73 to 88% for corner + lib, and label direction and box position together moved corner + lib between 77% and 86%. With bronze antennas in the same rig, corner + lib reached 90% with labels facing front, but fell to 68 to 77% with labels facing back or sideways. In a truck, corner + lib with the current antennas scored 63% on its four antenna zones at first, 70% after re-aiming two antennas and 81% with a metal piece between zones 5 and 6. A second piece between zones 3 and 4 took it to 87.5%. With labels facing right it fell to 59%; re-aiming the antennas for those labels brought it back to 73 to 76%, but in those positions labels facing front scored only 64 to 69%.</p></div>
+    <div class="panel"><b>What we found</b><p>Aisle corner + lib is still the best: 96% of the 32 packages in antenna zones, 80% of all 48. Wall middle + lib is a close second (94%) and keeps 93% with one antenna per zone. Zones without an antenna stay near 50 to 60%. Plastic backing instead of foam keeps aisle corner + lib at 95 to 98% on zones 2 to 5. On the 4 December sheets all 8 antennas on the lib scored 84 to 93% on zones 2 to 5, against 73 to 88% for corner + lib, and label direction and box position together moved corner + lib between 77% and 86%. With bronze antennas in the same rig, corner + lib reached 90% with labels facing front, but fell to 68 to 77% with labels facing back or sideways. In a truck, corner + lib with the current antennas scored 63% on its four antenna zones at first, 70% after re-aiming two antennas and 81% with a metal piece between zones 5 and 6. A second piece between zones 3 and 4 took it to 87.5%. With labels facing right it fell to 59%; re-aiming the antennas for those labels brought it back to 73 to 76%, but in those positions labels facing front scored only 64 to 69%. On 10 and 11 December a third Zircon (zones 1 and 2) brought the truck to all six zones: labels back scored 82.9%, labels front or up 67 to 75%, and labels right or left 44 to 51%; grounding the metal divider did not change the signals.</p></div>
     <div class="panel"><b>The new antenna</b><p>In the same single-antenna test as the current antenna, it tells left from right as well (99 to 100% against 98% in aisle middle) and places packages in four zones better (68 to 74% against 57%, and 56 to 62% for every current layout). It varies a lot with mounting: one set fell to 24%. In the full corner + lib rig (7 December) bronze beat the current antennas with labels facing front (90% against 85%) and with the boxes forward (83% against 73%), but lost 8 to 13 points with labels facing back, right or left. Its corner antennas read 4 times more when moved from the metal corner to aisle middle, which points to the corner mounting rather than the antenna itself.</p></div>
     <div class="panel"><b>What we recommend</b><p>Keep aisle corner + lib for car 4, with wall middle (one antenna per zone) as the lower-cost alternative to test next. Do not swap in the bronze antenna yet: it is the best with labels facing front but the worst with labels facing back or sideways, so test both antennas on mixed label directions first. In the truck, use metal dividers between zones, aim the antennas for the label direction expected and stay at 25 dBm.</p></div>
   </div>
@@ -651,7 +651,67 @@ dialog.zoom img{max-width:96vw;max-height:94vh;display:block;border-radius:6px}
 </section>
 
 <section>
-  <h2>10. The new antenna against the current antenna, one antenna per zone</h2>
+  <h2>10. In the truck with three Zircons: all six zones, label direction and a grounded divider (10 and 11 December)</h2>
+  <div class="prose">
+    <p>A third Zircon (E2:8C:5E:07:14:A8) was added for zones 1 and 2, so the truck now has 12 antennas and all 72 boxes are scored on all six zones. Its ports 1 to 4 sit on the zone 2 lib, zone 1 lib, zone 2 corner and zone 1 corner antennas. Before the third recording the Zircon on zones 3 and 4 was replaced (F2:DF:D0:67:93:95 in place of FC:F8:B2:B1:19:FC), and later the metal divider was grounded to the shelf with copper tape. Every recording has 3 complete runs at 25 dBm with a half metal piece behind the antennas, and every box facing the same way.</p>
+    <p>Several things changed between some recordings, so the comparison is indicative: box position, label direction and the grounded divider are not varied one at a time. Scores are the share of boxes placed in the right zone, held back from training. The first four recordings use 5 splits for the six-zone scores and the last five use 3 (zones 3 to 6 always use 5).</p>
+  </div>
+  <div class="tiles">
+    <div class="tile"><span class="big">82.9%</span><span class="t">all six zones, labels back, boxes middle: the best truck result on six zones (splits 82 to 83%)</span></div>
+    <div class="tile"><span class="big">67–75%</span><span class="t">labels front or up, boxes forward, middle or back, with the divider not grounded</span></div>
+    <div class="tile"><span class="big">63.9%</span><span class="t">the 72.7% setup (labels up, boxes front) again with the divider grounded</span></div>
+    <div class="tile"><span class="big">44–51%</span><span class="t">labels facing right or left: half the reads and the weakest results</span></div>
+  </div>
+  <div class="panel">
+    <h3>All six zones, every three-Zircon recording in order</h3>
+    <div class="scroll"><svg class="chart" id="ch11" viewBox="0 0 640 312" role="img" aria-label="Accuracy on all six zones in the truck with three Zircons for nine recordings, with the range over the splits"></svg></div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>Labels front or back</span><span><i style="background:var(--accent2)"></i>Labels up</span><span><i style="background:var(--violet)"></i>Labels right or left</span><span>Whiskers: lowest and highest split. Dashed line: chance (16.7%).</span></div>
+  </div>
+  <div class="panel">
+    <h3>Lib antennas alone against corner antennas alone (six zones)</h3>
+    <div class="scroll"><svg class="chart" id="ch12" viewBox="0 0 640 392" role="img" aria-label="Accuracy on six zones with only the lib antennas and with only the corner antennas, for nine truck recordings"></svg></div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>Lib antennas only (6)</span><span><i style="background:var(--accent2)"></i>Corner antennas only (6)</span><span>Same recordings and scoring, with the other set's reads removed. Dashed lines: chance (25% and 16.7%).</span></div>
+  </div>
+  <div class="panel">
+    <div class="scroll"><table id="t10">
+      <thead><tr><th>truck recording</th><th>zones 3 and 4 board</th><th>6 zones<br><span class="sm">splits</span></th><th>lib only</th><th>corner only</th><th>zones 3–6</th><th>zone 1</th><th>zone 2</th><th>zone 3</th><th>zone 4</th><th>zone 5</th><th>zone 6</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+    <p class="cap">Share of boxes placed in the right zone, mean of the splits (lowest to highest below). Zone columns in % on six zones. Under 70% in red. "old" is FC:F8:B2:B1:19:FC, "new" is F2:DF:D0:67:93:95. Zones 3 to 6 is scored on those four zones alone with their 8 antennas. The last five use 3 splits for six zones.</p>
+  </div>
+  <div class="panel">
+    <h3>Can the label direction be read from the data?</h3>
+    <div class="scroll"><table id="o10">
+      <thead><tr><th>labels</th><th>recordings</th><th>lib reads ÷ corner reads</th><th>lib peak minus corner peak</th><th>lib only (4 zones)</th><th>corner only (4 zones)</th></tr></thead>
+      <tbody>
+        <tr><td>front</td><td class="num">16</td><td class="num">1.43</td><td class="num">+2.7 dB</td><td class="num">63.6%</td><td class="num">60.3%</td></tr>
+        <tr><td>up</td><td class="num">3</td><td class="num">1.22</td><td class="num">+1.7 dB</td><td class="num">60.7% (6 zones)</td><td class="num">61.2% (6 zones)</td></tr>
+        <tr><td>right</td><td class="num">8</td><td class="num">0.95</td><td class="num">+0.4 dB</td><td class="num">53.6%</td><td class="num">60.4%</td></tr>
+      </tbody>
+    </table></div>
+    <p class="cap">Per scan, from the raw reads (the model's own per-antenna normalisation removes this difference). Lib only and corner only are the mean scores of the truck recordings in each direction (lib better in 10 of 13 labels-front recordings, corner better in 5 of 7 labels-right). A simple rule on the two numbers tells labels front from labels right in 92% of scans, and a classifier trained on the other recordings gets the direction of 95% of whole held-out recordings right.</p>
+  </div>
+  <div class="callout">
+    <p><b>With three Zircons labels back gave the best truck result on six zones: 82.9%.</b> Zone 1 scored 100%, zone 2 81%, zone 3 81%, zone 6 89%; zone 4 was the weakest at 64%. Its lib and corner antennas scored 71 and 73% alone, close to each other. Zones 3 to 6 alone scored 78.8%, below the six-zone figure because zones 1 and 2 are easy to place.</p>
+    <p><b>Labels facing front or up, with the divider not grounded, scored 67 to 75% on six zones.</b> The best of them was labels front with the boxes pushed back (75.3%, old zone 3/4 board), then labels up with the boxes forward (72.7%). Replacing the zone 3/4 Zircon changed labels front, boxes forward from 66.9% to 67.5%, inside the spread of the splits. Zones 3 to 5 stayed between 33 and 83% in every layout; the lib antennas carried labels up with the boxes forward (64.4% alone against 55.6% for the corner antennas).</p>
+    <p><b>Labels facing right or left were the weakest: 51.4% and 43.5%.</b> Reads fell to about half (2,200 to 3,000 per board per run against 4,400 to 5,600 with labels up), and both antenna sets were weak (lib 41 and 35%, corner 52 and 32%). The corner antennas held up with labels right but not left, so the two sides do not behave the same.</p>
+    <p><b>Grounding the divider did not change the signal and did not raise accuracy.</b> With labels up and the boxes forward the median peak was −37 dBm both ways and no antenna moved by more than 2.5 dB. Accuracy fell from 72.7% to 63.9% (zones 3 to 6 from 69.2% to 52.9%) but the boxes were set up again, and earlier repeats of one layout differed by 5 to 8 points. This does not support the idea that the loose metal acts as an antenna; it does not show that grounding hurts. A second recording of the grounded setup, untouched, would separate the two.</p>
+    <p><b>The label direction can be read from the data, but a direction-aware model did not help.</b> In the table above a scan's lib to corner read ratio and peak gap separate front from right labels, and lib antennas are better with labels front and corner antennas with labels right. Training a model only on recordings with the same direction, or giving it the two numbers as inputs, was tested on 20 truck recordings with the test boxes kept out of training: 69.6 to 71.9% against 71.1% for the current model. The first version of this test let the same boxes into training and scored 82 to 86% for every variant, so those figures were discarded. There are too few sideways recordings (6 of 20) to train a separate model.</p>
+  </div>
+  <div class="panel">
+    <h3>Limits</h3>
+    <ul class="l">
+      <li>Nine recordings, one truck, one sheet of 72 boxes. Box position, label direction, the zone 3/4 board and the grounded divider changed between recordings, so differences of under about 8 points should not be read as effects.</li>
+      <li>Only the first four of the nine have 5 splits for six zones. The metal pieces were not measured, and the divider grounding was done once.</li>
+      <li>Every recording has all labels one way. A truck with mixed label directions has not been recorded, and mixed directions are what a direction-aware model would need.</li>
+      <li>The gateway's run script finished early in several sessions and packed runs that were still recording. Those runs were copied off the gateway in full, so every recording here has 3 complete runs. A recording on the gateway with no Zircon answering (all three off) was repeated.</li>
+      <li>Labels up with boxes middle (70.6%) was recorded before the divider was grounded and labels back with boxes middle (82.9%) after, so those two are not a like-for-like comparison of label direction.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>11. The new antenna against the current antenna, one antenna per zone</h2>
   <div class="prose">
     <p>Both antennas are compared in the same single-antenna test: one antenna on the left zone (left board) and one on the right zone (right board), one board at a time, about 60 s per run at 25 dBm. The current antenna was recorded this way on 25 November (aisle corner, aisle middle, lid middle, wall corner) and 30 November (wall middle); the new antenna on 1 December (aisle middle in three sets, wall middle once).</p>
     <p>All sets go through the same model on the same packages, with the left antenna as one input and the right antenna as the other, and are scored on two zones (zone 3 against zone 4, 16 packages) and four zones (zones 2 to 5, 32 packages). Only zones 3 and 4 have an antenna in this test, so the four-zone score is much harder than in the 8-antenna layouts and cannot be compared with them. The 8-antenna recordings are not used here.</p>
@@ -706,7 +766,7 @@ dialog.zoom img{max-width:96vw;max-height:94vh;display:block;border-radius:6px}
 </section>
 
 <section>
-  <h2>11. Recommendation</h2>
+  <h2>12. Recommendation</h2>
   <div class="callout">
     <p><b>Keep aisle corner + lib for car 4.</b> It is still the most accurate (96% on the antenna zones, 80% on all six) and has the most packages right in the zones without antennas (12 of 16).</p>
     <p><b>Plastic backing is fine for zones 2 to 5.</b> It scored 95 to 98% against 96% with foam. Keep the previous right Zircon board out of the rig.</p>
@@ -714,6 +774,7 @@ dialog.zoom img{max-width:96vw;max-height:94vh;display:block;border-radius:6px}
     <p><b>Plan for mixed label directions.</b> With the boxes back, corner + lib loses about 5 points when labels face right instead of front or back; labels up and left, recorded with the boxes in the middle, scored as well as the labels as placed there. Corner antennas 1 and 5 are the only ones that read sideways labels well, so a lib layout may still need one side-looking antenna per zone.</p>
     <p><b>Test wall middle with one antenna per zone as the cheaper option.</b> With 4 antennas instead of 8 it reached 93%, and it is the only layout where the plain rule on raw dBm already scores 93%, so it relies least on calibration.</p>
     <p><b>In the truck, use metal dividers and aim the antennas for the label direction expected.</b> With metal between zones 3 and 4 and between 5 and 6, labels facing front reached 87.5% on the antenna zones, the best truck result. Re-aiming took labels facing right from 59% to 73 to 76%, but in those positions labels facing front lost about 20 points (64 to 69%). Photograph and measure every antenna position, put them back to the 87.5% setup to confirm it repeats, then look for one set of positions that serves both directions. 27 dBm gave at most 5 points, within the split spread: stay at 25 dBm.</p>
+    <p><b>In the truck, use three Zircons and expect labels facing sideways to be the weak case.</b> With all six zones covered labels back scored 82.9%, labels front or up 67 to 75% and labels right or left 44 to 51%. Grounding the metal divider made no difference to the signal. A model that knows the label direction did not beat the current one on held-out boxes, so more recordings with sideways labels, and a rack with mixed directions, are needed first.</p>
     <p><b>Do not switch to the bronze antenna yet.</b> In the 8-antenna corner + lib rig it gave the best result so far with labels facing front (90%) and with the boxes forward (83%), but it lost 8 to 13 points with labels facing back, right or left, where the current antennas held 77 to 86%. Real shelves will mix directions, so measure both antennas on mixed directions first. If bronze is kept, its lib antennas need help with sideways labels, and it should not be mounted at the metal corner: the same bronze antennas read about 4 times more in aisle middle (8 December).</p>
   </div>
   <div class="panel">
@@ -729,6 +790,7 @@ dialog.zoom img{max-width:96vw;max-height:94vh;display:block;border-radius:6px}
       <li>Measure the match (SWR or return loss) of the bronze corner antennas with their cables, once at the corner and once away from metal: on 8 December their reads followed the port they were on and rose about 4 times in aisle middle (section 7).</li>
       <li>Record bronze aisle middle + lib with labels front, and re-aim its zone 4 and 5 antennas, which mixed those two zones with labels back.</li>
       <li>In the truck: put the antennas back to the 87.5% positions and repeat that recording; photograph and measure each antenna position; look for positions that serve labels front and right together; check whether a gap between two metal pieces lowers the middle row; fix the gateway run script, which packed some runs before they finished (section 9).</li>
+      <li>In the truck: repeat the grounded-divider recording without touching the setup, and record labels back with the divider not grounded, to separate the effect of grounding from the set-up variation. Record labels up, right and left again with the boxes forward and back, and a rack with mixed label directions, to see whether a direction-aware model can pay off.</li>
       <li>Score the silver new antenna (aisle corner and aisle middle sets) the same way as the bronze one.</li>
       <li>Record a second day and a second power level for aisle corner + lib and wall middle + lib.</li>
       <li>Decide whether the far zones need their own antennas: without them the best layout places 12 of 16.</li>
@@ -738,7 +800,7 @@ dialog.zoom img{max-width:96vw;max-height:94vh;display:block;border-radius:6px}
 </section>
 
 <section>
-  <h2>12. What this evidence does not show</h2>
+  <h2>13. What this evidence does not show</h2>
   <ul class="l prose">
     <li><b>Small sample.</b> 48 packages, 3 runs, one power level. The four layouts' 95% ranges overlap.</li>
     <li><b>One rack, one day.</b> The car will have different shelving, packages and metal. A second day has not been recorded, except aisle corner + lib with plastic backing, which changed the backing at the same time.</li>
@@ -951,6 +1013,28 @@ dialog.zoom img{max-width:96vw;max-height:94vh;display:block;border-radius:6px}
       ["Lib, zone 5","E7:85 port 2",[1291,3.5],[1297,0.0],[664,-5.0],[541,-3.6],[1409,2.8],[1398,1.8]],
       ["Lib, zone 6","E7:85 port 1",[1754,8.4],[1273,4.8],[768,3.8],[1176,2.3],[1486,6.2],[1691,3.6]]];
     document.querySelector("#m9 tbody").innerHTML=M.map(m=>`<tr><td>${m[0]}</td><td>${m[1]}</td>${m.slice(2).map(([n,g])=>`<td class="num${n<300?' bad':''}">${n.toLocaleString("en-US")}<br><span class="sm">${g>0?"+":g<0?"−":""}${Math.abs(g).toFixed(1)} dB</span></td>`).join("")}</tr>`).join("");
+  })();
+
+  /* ---- charts 11 and 12 and the table: truck with three Zircons ---- */
+  (function(){
+    // name, direction (F/B front or back, U up, R sideways), zones 3-4 board, grounded, six zones, split low, split high, splits, lib only, corner only, zones 3-6, zone 1..6
+    const T=[["Labels front · boxes back · half metal", "F", "old", "no", 75.3, 72, 76, 5, 70.3, 61.9, 63.3, 92, 80, 73, 67, 58, 82], ["Labels front · boxes front · half metal", "F", "old", "no", 66.9, 64, 72, 5, 57.2, 56.4, 69.6, 88, 50, 68, 40, 77, 78], ["Labels front · boxes front · half metal", "F", "new", "no", 67.5, 64, 74, 5, 60.6, 58.3, 73.3, 82, 60, 57, 60, 70, 77], ["Labels up · boxes middle · half metal", "U", "new", "no", 70.6, 68, 74, 5, 56.1, 67.8, 65.8, 100, 72, 53, 47, 78, 73], ["Labels up · boxes front · half metal", "U", "new", "no", 72.7, 71, 74, 3, 64.4, 55.6, 69.2, 97, 94, 56, 58, 56, 75], ["Labels up · boxes front · metal grounded", "U", "new", "yes", 63.9, 62, 65, 3, 61.6, 60.2, 52.9, 100, 83, 53, 36, 50, 61], ["Labels right · boxes middle · metal grounded", "R", "new", "yes", 51.4, 50, 53, 3, 40.8, 51.9, 49.6, 69, 61, 33, 53, 44, 47], ["Labels left · boxes middle · metal grounded", "R", "new", "yes", 43.5, 40, 49, 3, 34.7, 31.9, 48.3, 53, 36, 36, 39, 36, 61], ["Labels back · boxes middle · metal grounded", "B", "new", "yes", 82.9, 82, 83, 3, 70.8, 72.7, 78.8, 100, 81, 81, 64, 83, 89]];
+    const cls={F:"b4",B:"b4",U:"b6",R:"bn"};
+    const svg=document.getElementById("ch11"), x0=300, x1=590, y0=8, row=30, bh=18;
+    const y1=y0+T.length*row, sx=v=>x0+(x1-x0)*v/100;
+    axis(svg,x0,x1,y0,y1,[0,25,50,75,100]);
+    el("line",{class:"chance",x1:sx(16.7),y1:y0,x2:sx(16.7),y2:y1},svg);
+    T.forEach((r,i)=>{const y=y0+i*row+6;
+      el("text",{x:x0-10,y:y+bh-5,"text-anchor":"end"},svg,r[0]);
+      const b=el("rect",{class:cls[r[1]],x:x0,y:y,width:sx(r[4])-x0,height:bh,rx:2},svg);
+      el("title",{},b,r[0]+": "+r[4].toFixed(1)+"% (splits "+r[5]+" to "+r[6]+"%)");
+      el("line",{class:"err",x1:sx(r[5]),y1:y+bh/2,x2:sx(r[6]),y2:y+bh/2},svg);
+      el("line",{class:"err",x1:sx(r[5]),y1:y+4,x2:sx(r[5]),y2:y+bh-4},svg);
+      el("line",{class:"err",x1:sx(r[6]),y1:y+4,x2:sx(r[6]),y2:y+bh-4},svg);
+      el("text",{class:"val",x:Math.max(sx(r[4]),sx(r[6]))+5,y:y+bh-5},svg,r[4].toFixed(1)+"%");});
+    pairs("ch12",300,T.map(r=>[r[0],r[8],r[9]]),true);
+    const pc=v=>v<70?' class="num bad"':' class="num"';
+    document.querySelector("#t10 tbody").innerHTML=T.map((r,i)=>`<tr${i===T.length-1?' class="hi"':''}><td>${r[0]}</td><td>${r[2]}</td><td${pc(r[4])}><b>${r[4].toFixed(1)}%</b><br><span class="sm">${r[5]}–${r[6]}</span></td><td${pc(r[8])}>${r[8].toFixed(1)}%</td><td${pc(r[9])}>${r[9].toFixed(1)}%</td><td${pc(r[10])}>${r[10].toFixed(1)}%</td>${r.slice(11).map(v=>`<td${pc(v)}>${v}</td>`).join("")}</tr>`).join("");
   })();
 
   /* ---- photos: click to enlarge ---- */
