@@ -1,0 +1,2714 @@
+[
+ {
+  "data": "data_aisle_corner_plastic",
+  "six": false,
+  "seed": 0,
+  "n": 32,
+  "hit": {
+   "flat": 30,
+   "scorer": 30,
+   "compact": 29,
+   "sc": 30,
+   "sf": 31,
+   "scf": 29
+  }
+ },
+ {
+  "data": "data_aisle_corner_plastic",
+  "six": false,
+  "seed": 1,
+  "n": 32,
+  "hit": {
+   "flat": 30,
+   "scorer": 31,
+   "compact": 29,
+   "sc": 30,
+   "sf": 31,
+   "scf": 30
+  }
+ },
+ {
+  "data": "data_aisle_corner_plastic",
+  "six": true,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 31,
+   "scorer": 32,
+   "compact": 30,
+   "sc": 31,
+   "sf": 32,
+   "scf": 30
+  }
+ },
+ {
+  "data": "data_aisle_corner_plastic",
+  "six": true,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 31,
+   "scorer": 32,
+   "compact": 26,
+   "sc": 29,
+   "sf": 31,
+   "scf": 29
+  }
+ },
+ {
+  "data": "data_aisle_corner_plastic_newR",
+  "six": false,
+  "seed": 0,
+  "n": 32,
+  "hit": {
+   "flat": 31,
+   "scorer": 30,
+   "compact": 28,
+   "sc": 30,
+   "sf": 31,
+   "scf": 30
+  }
+ },
+ {
+  "data": "data_aisle_corner_plastic_newR",
+  "six": false,
+  "seed": 1,
+  "n": 32,
+  "hit": {
+   "flat": 32,
+   "scorer": 29,
+   "compact": 30,
+   "sc": 30,
+   "sf": 31,
+   "scf": 30
+  }
+ },
+ {
+  "data": "data_aisle_corner_plastic_newR",
+  "six": true,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 37,
+   "scorer": 39,
+   "compact": 33,
+   "sc": 37,
+   "sf": 36,
+   "scf": 36
+  }
+ },
+ {
+  "data": "data_aisle_corner_plastic_newR",
+  "six": true,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 36,
+   "scorer": 34,
+   "compact": 31,
+   "sc": 35,
+   "sf": 40,
+   "scf": 35
+  }
+ },
+ {
+  "data": "data_aisle_corner_plastic_newgt",
+  "six": false,
+  "seed": 0,
+  "n": 96,
+  "hit": {
+   "flat": 85,
+   "scorer": 87,
+   "compact": 86,
+   "sc": 88,
+   "sf": 88,
+   "scf": 88
+  }
+ },
+ {
+  "data": "data_aisle_corner_plastic_newgt",
+  "six": false,
+  "seed": 1,
+  "n": 96,
+  "hit": {
+   "flat": 83,
+   "scorer": 87,
+   "compact": 85,
+   "sc": 88,
+   "sf": 87,
+   "scf": 87
+  }
+ },
+ {
+  "data": "data_aisle_corner_plastic_newgt",
+  "six": true,
+  "seed": 0,
+  "n": 112,
+  "hit": {
+   "flat": 88,
+   "scorer": 86,
+   "compact": 83,
+   "sc": 90,
+   "sf": 89,
+   "scf": 89
+  }
+ },
+ {
+  "data": "data_aisle_corner_plastic_newgt",
+  "six": true,
+  "seed": 1,
+  "n": 112,
+  "hit": {
+   "flat": 84,
+   "scorer": 86,
+   "compact": 85,
+   "sc": 90,
+   "sf": 89,
+   "scf": 89
+  }
+ },
+ {
+  "data": "data_aisle_middle_lib",
+  "six": false,
+  "seed": 0,
+  "n": 32,
+  "hit": {
+   "flat": 27,
+   "scorer": 27,
+   "compact": 27,
+   "sc": 27,
+   "sf": 27,
+   "scf": 27
+  }
+ },
+ {
+  "data": "data_aisle_middle_lib",
+  "six": false,
+  "seed": 1,
+  "n": 32,
+  "hit": {
+   "flat": 27,
+   "scorer": 27,
+   "compact": 26,
+   "sc": 27,
+   "sf": 26,
+   "scf": 27
+  }
+ },
+ {
+  "data": "data_aisle_middle_lib",
+  "six": true,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 32,
+   "scorer": 37,
+   "compact": 30,
+   "sc": 36,
+   "sf": 34,
+   "scf": 33
+  }
+ },
+ {
+  "data": "data_aisle_middle_lib",
+  "six": true,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 34,
+   "scorer": 35,
+   "compact": 27,
+   "sc": 32,
+   "sf": 33,
+   "scf": 33
+  }
+ },
+ {
+  "data": "data_aislecorner_boxback_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 61,
+   "scorer": 60,
+   "compact": 61,
+   "sc": 61,
+   "sf": 63,
+   "scf": 61
+  }
+ },
+ {
+  "data": "data_aislecorner_boxback_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 63,
+   "scorer": 61,
+   "compact": 62,
+   "sc": 62,
+   "sf": 62,
+   "scf": 62
+  }
+ },
+ {
+  "data": "data_aislecorner_boxback_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 66,
+   "scorer": 67,
+   "compact": 69,
+   "sc": 67,
+   "sf": 66,
+   "scf": 66
+  }
+ },
+ {
+  "data": "data_aislecorner_boxback_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 63,
+   "scorer": 65,
+   "compact": 68,
+   "sc": 65,
+   "sf": 67,
+   "scf": 67
+  }
+ },
+ {
+  "data": "data_aislecorner_boxback_labelback_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 65,
+   "scorer": 63,
+   "compact": 59,
+   "sc": 61,
+   "sf": 62,
+   "scf": 62
+  }
+ },
+ {
+  "data": "data_aislecorner_boxback_labelback_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 65,
+   "scorer": 63,
+   "compact": 60,
+   "sc": 60,
+   "sf": 64,
+   "scf": 62
+  }
+ },
+ {
+  "data": "data_aislecorner_boxback_labelback_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 62,
+   "scorer": 60,
+   "compact": 60,
+   "sc": 63,
+   "sf": 62,
+   "scf": 63
+  }
+ },
+ {
+  "data": "data_aislecorner_boxback_labelback_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 63,
+   "scorer": 58,
+   "compact": 63,
+   "sc": 61,
+   "sf": 64,
+   "scf": 67
+  }
+ },
+ {
+  "data": "data_aislecorner_boxback_labelright_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 58,
+   "scorer": 60,
+   "compact": 61,
+   "sc": 61,
+   "sf": 58,
+   "scf": 61
+  }
+ },
+ {
+  "data": "data_aislecorner_boxback_labelright_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 58,
+   "scorer": 62,
+   "compact": 59,
+   "sc": 60,
+   "sf": 59,
+   "scf": 59
+  }
+ },
+ {
+  "data": "data_aislecorner_boxback_labelright_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 74,
+   "scorer": 77,
+   "compact": 78,
+   "sc": 83,
+   "sf": 76,
+   "scf": 75
+  }
+ },
+ {
+  "data": "data_aislecorner_boxback_labelright_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 71,
+   "scorer": 75,
+   "compact": 75,
+   "sc": 78,
+   "sf": 74,
+   "scf": 78
+  }
+ },
+ {
+  "data": "data_aislecorner_boxforward_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 55,
+   "scorer": 58,
+   "compact": 57,
+   "sc": 57,
+   "sf": 57,
+   "scf": 56
+  }
+ },
+ {
+  "data": "data_aislecorner_boxforward_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 52,
+   "scorer": 57,
+   "compact": 56,
+   "sc": 58,
+   "sf": 58,
+   "scf": 58
+  }
+ },
+ {
+  "data": "data_aislecorner_boxforward_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 67,
+   "scorer": 73,
+   "compact": 66,
+   "sc": 72,
+   "sf": 71,
+   "scf": 71
+  }
+ },
+ {
+  "data": "data_aislecorner_boxforward_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 67,
+   "scorer": 72,
+   "compact": 72,
+   "sc": 72,
+   "sf": 69,
+   "scf": 71
+  }
+ },
+ {
+  "data": "data_aislecorner_boxmiddle_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 52,
+   "scorer": 60,
+   "compact": 54,
+   "sc": 59,
+   "sf": 56,
+   "scf": 56
+  }
+ },
+ {
+  "data": "data_aislecorner_boxmiddle_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 57,
+   "scorer": 60,
+   "compact": 55,
+   "sc": 59,
+   "sf": 59,
+   "scf": 56
+  }
+ },
+ {
+  "data": "data_aislecorner_boxmiddle_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 66,
+   "scorer": 68,
+   "compact": 73,
+   "sc": 72,
+   "sf": 73,
+   "scf": 73
+  }
+ },
+ {
+  "data": "data_aislecorner_boxmiddle_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 66,
+   "scorer": 69,
+   "compact": 68,
+   "sc": 70,
+   "sf": 70,
+   "scf": 69
+  }
+ },
+ {
+  "data": "data_aislecorner_boxmiddle_labelleft_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 58,
+   "scorer": 58,
+   "compact": 54,
+   "sc": 58,
+   "sf": 58,
+   "scf": 58
+  }
+ },
+ {
+  "data": "data_aislecorner_boxmiddle_labelleft_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 54,
+   "scorer": 56,
+   "compact": 54,
+   "sc": 56,
+   "sf": 54,
+   "scf": 53
+  }
+ },
+ {
+  "data": "data_aislecorner_boxmiddle_labelleft_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 73,
+   "scorer": 66,
+   "compact": 66,
+   "sc": 70,
+   "sf": 77,
+   "scf": 74
+  }
+ },
+ {
+  "data": "data_aislecorner_boxmiddle_labelleft_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 70,
+   "scorer": 67,
+   "compact": 66,
+   "sc": 67,
+   "sf": 71,
+   "scf": 70
+  }
+ },
+ {
+  "data": "data_aislecorner_boxmiddle_labelup_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 57,
+   "scorer": 56,
+   "compact": 53,
+   "sc": 55,
+   "sf": 56,
+   "scf": 56
+  }
+ },
+ {
+  "data": "data_aislecorner_boxmiddle_labelup_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 56,
+   "scorer": 55,
+   "compact": 52,
+   "sc": 54,
+   "sf": 56,
+   "scf": 57
+  }
+ },
+ {
+  "data": "data_aislecorner_boxmiddle_labelup_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 68,
+   "scorer": 69,
+   "compact": 65,
+   "sc": 65,
+   "sf": 65,
+   "scf": 65
+  }
+ },
+ {
+  "data": "data_aislecorner_boxmiddle_labelup_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 65,
+   "scorer": 69,
+   "compact": 68,
+   "sc": 66,
+   "sf": 66,
+   "scf": 69
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxback_labelback_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 53,
+   "scorer": 57,
+   "compact": 60,
+   "sc": 58,
+   "sf": 58,
+   "scf": 59
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxback_labelback_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 60,
+   "scorer": 56,
+   "compact": 59,
+   "sc": 59,
+   "sf": 62,
+   "scf": 60
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxback_labelback_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 59,
+   "scorer": 56,
+   "compact": 65,
+   "sc": 69,
+   "sf": 62,
+   "scf": 67
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxback_labelback_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 54,
+   "scorer": 56,
+   "compact": 67,
+   "sc": 62,
+   "sf": 61,
+   "scf": 64
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxback_labelfront_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 66,
+   "scorer": 64,
+   "compact": 65,
+   "sc": 65,
+   "sf": 65,
+   "scf": 66
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxback_labelfront_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 65,
+   "scorer": 64,
+   "compact": 64,
+   "sc": 65,
+   "sf": 64,
+   "scf": 64
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxback_labelfront_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 84,
+   "scorer": 82,
+   "compact": 80,
+   "sc": 83,
+   "sf": 81,
+   "scf": 83
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxback_labelfront_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 83,
+   "scorer": 82,
+   "compact": 80,
+   "sc": 80,
+   "sf": 83,
+   "scf": 82
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxback_labelright_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 51,
+   "scorer": 50,
+   "compact": 51,
+   "sc": 52,
+   "sf": 53,
+   "scf": 52
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxback_labelright_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 47,
+   "scorer": 51,
+   "compact": 50,
+   "sc": 51,
+   "sf": 52,
+   "scf": 49
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxback_labelright_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 107,
+  "hit": {
+   "flat": 59,
+   "scorer": 59,
+   "compact": 66,
+   "sc": 68,
+   "sf": 64,
+   "scf": 66
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxback_labelright_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 107,
+  "hit": {
+   "flat": 61,
+   "scorer": 60,
+   "compact": 66,
+   "sc": 65,
+   "sf": 64,
+   "scf": 64
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxforward_labelfront_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 60,
+   "scorer": 63,
+   "compact": 59,
+   "sc": 62,
+   "sf": 61,
+   "scf": 61
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxforward_labelfront_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 61,
+   "scorer": 63,
+   "compact": 60,
+   "sc": 62,
+   "sf": 62,
+   "scf": 61
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxforward_labelfront_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 76,
+   "scorer": 73,
+   "compact": 72,
+   "sc": 74,
+   "sf": 76,
+   "scf": 75
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxforward_labelfront_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 71,
+   "scorer": 72,
+   "compact": 69,
+   "sc": 72,
+   "sf": 75,
+   "scf": 71
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxfullback_labelfront_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 64,
+   "scorer": 62,
+   "compact": 64,
+   "sc": 64,
+   "sf": 65,
+   "scf": 65
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxfullback_labelfront_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 64,
+   "scorer": 60,
+   "compact": 64,
+   "sc": 64,
+   "sf": 65,
+   "scf": 64
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxfullback_labelfront_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 79,
+   "scorer": 79,
+   "compact": 79,
+   "sc": 82,
+   "sf": 84,
+   "scf": 83
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxfullback_labelfront_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 77,
+   "scorer": 76,
+   "compact": 80,
+   "sc": 83,
+   "sf": 84,
+   "scf": 83
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelleft_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 71,
+  "hit": {
+   "flat": 49,
+   "scorer": 53,
+   "compact": 51,
+   "sc": 52,
+   "sf": 51,
+   "scf": 53
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelleft_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 71,
+  "hit": {
+   "flat": 46,
+   "scorer": 53,
+   "compact": 51,
+   "sc": 54,
+   "sf": 50,
+   "scf": 52
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelleft_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 107,
+  "hit": {
+   "flat": 51,
+   "scorer": 58,
+   "compact": 57,
+   "sc": 64,
+   "sf": 61,
+   "scf": 61
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelleft_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 107,
+  "hit": {
+   "flat": 55,
+   "scorer": 62,
+   "compact": 60,
+   "sc": 61,
+   "sf": 62,
+   "scf": 62
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelleft_newant3_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 52,
+   "scorer": 51,
+   "compact": 51,
+   "sc": 51,
+   "sf": 53,
+   "scf": 52
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelleft_newant3_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 52,
+   "scorer": 52,
+   "compact": 50,
+   "sc": 50,
+   "sf": 51,
+   "scf": 53
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelleft_newant3_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 64,
+   "scorer": 61,
+   "compact": 62,
+   "sc": 62,
+   "sf": 60,
+   "scf": 62
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelleft_newant3_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 62,
+   "scorer": 61,
+   "compact": 62,
+   "sc": 63,
+   "sf": 62,
+   "scf": 62
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelleft_portswap_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 53,
+   "scorer": 53,
+   "compact": 52,
+   "sc": 55,
+   "sf": 53,
+   "scf": 53
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelleft_portswap_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 47,
+   "scorer": 53,
+   "compact": 53,
+   "sc": 56,
+   "sf": 49,
+   "scf": 54
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelleft_portswap_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 44,
+   "scorer": 60,
+   "compact": 52,
+   "sc": 54,
+   "sf": 51,
+   "scf": 53
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelleft_portswap_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 54,
+   "scorer": 56,
+   "compact": 56,
+   "sc": 57,
+   "sf": 55,
+   "scf": 57
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelleft_swapback_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 71,
+  "hit": {
+   "flat": 47,
+   "scorer": 52,
+   "compact": 54,
+   "sc": 58,
+   "sf": 54,
+   "scf": 56
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelleft_swapback_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 71,
+  "hit": {
+   "flat": 51,
+   "scorer": 53,
+   "compact": 51,
+   "sc": 54,
+   "sf": 53,
+   "scf": 54
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelleft_swapback_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 107,
+  "hit": {
+   "flat": 42,
+   "scorer": 59,
+   "compact": 56,
+   "sc": 59,
+   "sf": 51,
+   "scf": 54
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelleft_swapback_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 107,
+  "hit": {
+   "flat": 48,
+   "scorer": 58,
+   "compact": 54,
+   "sc": 60,
+   "sf": 54,
+   "scf": 55
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelup_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 58,
+   "scorer": 56,
+   "compact": 56,
+   "sc": 56,
+   "sf": 61,
+   "scf": 57
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelup_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 59,
+   "scorer": 57,
+   "compact": 58,
+   "sc": 58,
+   "sf": 59,
+   "scf": 59
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelup_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 75,
+   "scorer": 72,
+   "compact": 70,
+   "sc": 71,
+   "sf": 77,
+   "scf": 74
+  }
+ },
+ {
+  "data": "data_aislecorner_bronze_boxmiddle_labelup_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 70,
+   "scorer": 70,
+   "compact": 68,
+   "sc": 69,
+   "sf": 73,
+   "scf": 71
+  }
+ },
+ {
+  "data": "data_aislemiddle_bronze_boxmiddle_labelback_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 55,
+   "scorer": 57,
+   "compact": 57,
+   "sc": 58,
+   "sf": 58,
+   "scf": 58
+  }
+ },
+ {
+  "data": "data_aislemiddle_bronze_boxmiddle_labelback_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 55,
+   "scorer": 58,
+   "compact": 57,
+   "sc": 59,
+   "sf": 58,
+   "scf": 58
+  }
+ },
+ {
+  "data": "data_aislemiddle_bronze_boxmiddle_labelback_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 57,
+   "scorer": 59,
+   "compact": 57,
+   "sc": 53,
+   "sf": 60,
+   "scf": 55
+  }
+ },
+ {
+  "data": "data_aislemiddle_bronze_boxmiddle_labelback_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 61,
+   "scorer": 60,
+   "compact": 55,
+   "sc": 55,
+   "sf": 63,
+   "scf": 60
+  }
+ },
+ {
+  "data": "data_aislemiddle_bronze_boxmiddle_labelleft_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 50,
+   "scorer": 49,
+   "compact": 47,
+   "sc": 47,
+   "sf": 50,
+   "scf": 49
+  }
+ },
+ {
+  "data": "data_aislemiddle_bronze_boxmiddle_labelleft_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 50,
+   "scorer": 49,
+   "compact": 49,
+   "sc": 49,
+   "sf": 49,
+   "scf": 49
+  }
+ },
+ {
+  "data": "data_aislemiddle_bronze_boxmiddle_labelleft_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 49,
+   "scorer": 49,
+   "compact": 46,
+   "sc": 46,
+   "sf": 46,
+   "scf": 47
+  }
+ },
+ {
+  "data": "data_aislemiddle_bronze_boxmiddle_labelleft_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 54,
+   "scorer": 53,
+   "compact": 44,
+   "sc": 47,
+   "sf": 50,
+   "scf": 50
+  }
+ },
+ {
+  "data": "data_alllib_boxmiddle_gt3",
+  "six": false,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 65,
+   "scorer": 60,
+   "compact": 64,
+   "sc": 65,
+   "sf": 66,
+   "scf": 65
+  }
+ },
+ {
+  "data": "data_alllib_boxmiddle_gt3",
+  "six": false,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 64,
+   "scorer": 59,
+   "compact": 64,
+   "sc": 66,
+   "sf": 66,
+   "scf": 66
+  }
+ },
+ {
+  "data": "data_alllib_boxmiddle_gt3",
+  "six": true,
+  "seed": 0,
+  "n": 108,
+  "hit": {
+   "flat": 80,
+   "scorer": 82,
+   "compact": 83,
+   "sc": 87,
+   "sf": 85,
+   "scf": 85
+  }
+ },
+ {
+  "data": "data_alllib_boxmiddle_gt3",
+  "six": true,
+  "seed": 1,
+  "n": 108,
+  "hit": {
+   "flat": 78,
+   "scorer": 81,
+   "compact": 85,
+   "sc": 87,
+   "sf": 83,
+   "scf": 84
+  }
+ },
+ {
+  "data": "data_alllib_newgt",
+  "six": false,
+  "seed": 0,
+  "n": 96,
+  "hit": {
+   "flat": 82,
+   "scorer": 79,
+   "compact": 83,
+   "sc": 83,
+   "sf": 83,
+   "scf": 84
+  }
+ },
+ {
+  "data": "data_alllib_newgt",
+  "six": false,
+  "seed": 1,
+  "n": 96,
+  "hit": {
+   "flat": 78,
+   "scorer": 79,
+   "compact": 83,
+   "sc": 83,
+   "sf": 81,
+   "scf": 82
+  }
+ },
+ {
+  "data": "data_alllib_newgt",
+  "six": true,
+  "seed": 0,
+  "n": 112,
+  "hit": {
+   "flat": 84,
+   "scorer": 83,
+   "compact": 77,
+   "sc": 82,
+   "sf": 86,
+   "scf": 83
+  }
+ },
+ {
+  "data": "data_alllib_newgt",
+  "six": true,
+  "seed": 1,
+  "n": 112,
+  "hit": {
+   "flat": 78,
+   "scorer": 82,
+   "compact": 80,
+   "sc": 84,
+   "sf": 82,
+   "scf": 83
+  }
+ },
+ {
+  "data": "data_alllib_newgt_swap34",
+  "six": false,
+  "seed": 0,
+  "n": 96,
+  "hit": {
+   "flat": 90,
+   "scorer": 86,
+   "compact": 88,
+   "sc": 90,
+   "sf": 90,
+   "scf": 90
+  }
+ },
+ {
+  "data": "data_alllib_newgt_swap34",
+  "six": false,
+  "seed": 1,
+  "n": 96,
+  "hit": {
+   "flat": 88,
+   "scorer": 87,
+   "compact": 89,
+   "sc": 90,
+   "sf": 90,
+   "scf": 90
+  }
+ },
+ {
+  "data": "data_alllib_newgt_swap34",
+  "six": true,
+  "seed": 0,
+  "n": 112,
+  "hit": {
+   "flat": 87,
+   "scorer": 85,
+   "compact": 88,
+   "sc": 90,
+   "sf": 88,
+   "scf": 91
+  }
+ },
+ {
+  "data": "data_alllib_newgt_swap34",
+  "six": true,
+  "seed": 1,
+  "n": 112,
+  "hit": {
+   "flat": 91,
+   "scorer": 85,
+   "compact": 90,
+   "sc": 90,
+   "sf": 91,
+   "scf": 91
+  }
+ },
+ {
+  "data": "data_dry_car4",
+  "six": false,
+  "seed": 0,
+  "n": 32,
+  "hit": {
+   "flat": 31,
+   "scorer": 30,
+   "compact": 31,
+   "sc": 31,
+   "sf": 31,
+   "scf": 31
+  }
+ },
+ {
+  "data": "data_dry_car4",
+  "six": false,
+  "seed": 1,
+  "n": 32,
+  "hit": {
+   "flat": 30,
+   "scorer": 30,
+   "compact": 31,
+   "sc": 31,
+   "sf": 31,
+   "scf": 31
+  }
+ },
+ {
+  "data": "data_dry_car4",
+  "six": true,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 37,
+   "scorer": 38,
+   "compact": 36,
+   "sc": 38,
+   "sf": 38,
+   "scf": 37
+  }
+ },
+ {
+  "data": "data_dry_car4",
+  "six": true,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 39,
+   "scorer": 36,
+   "compact": 37,
+   "sc": 38,
+   "sf": 38,
+   "scf": 36
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal2piece_antangle3_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 35,
+   "scorer": 35,
+   "compact": 33,
+   "sc": 37,
+   "sf": 35,
+   "scf": 35
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal2piece_antangle3_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 33,
+   "scorer": 33,
+   "compact": 29,
+   "sc": 34,
+   "sf": 34,
+   "scf": 34
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal2piece_antangle3_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 71,
+  "hit": {
+   "flat": 40,
+   "scorer": 46,
+   "compact": 41,
+   "sc": 45,
+   "sf": 44,
+   "scf": 43
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal2piece_antangle3_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 71,
+  "hit": {
+   "flat": 43,
+   "scorer": 42,
+   "compact": 41,
+   "sc": 46,
+   "sf": 44,
+   "scf": 46
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal34_56_antangle3_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 29,
+   "scorer": 35,
+   "compact": 31,
+   "sc": 33,
+   "sf": 33,
+   "scf": 33
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal34_56_antangle3_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 29,
+   "scorer": 36,
+   "compact": 27,
+   "sc": 34,
+   "sf": 35,
+   "scf": 35
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal34_56_antangle3_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 71,
+  "hit": {
+   "flat": 35,
+   "scorer": 45,
+   "compact": 37,
+   "sc": 38,
+   "sf": 39,
+   "scf": 39
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxback_labelfront_metal34_56_antangle3_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 71,
+  "hit": {
+   "flat": 34,
+   "scorer": 44,
+   "compact": 34,
+   "sc": 39,
+   "sf": 39,
+   "scf": 41
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_22dbm_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 47,
+  "hit": {
+   "flat": 26,
+   "scorer": 31,
+   "compact": 29,
+   "sc": 28,
+   "sf": 32,
+   "scf": 31
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_22dbm_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 47,
+  "hit": {
+   "flat": 27,
+   "scorer": 33,
+   "compact": 28,
+   "sc": 33,
+   "sf": 31,
+   "scf": 29
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_22dbm_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 68,
+  "hit": {
+   "flat": 27,
+   "scorer": 31,
+   "compact": 22,
+   "sc": 28,
+   "sf": 29,
+   "scf": 27
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_22dbm_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 68,
+  "hit": {
+   "flat": 23,
+   "scorer": 34,
+   "compact": 26,
+   "sc": 26,
+   "sf": 28,
+   "scf": 28
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 28,
+   "scorer": 32,
+   "compact": 29,
+   "sc": 31,
+   "sf": 32,
+   "scf": 32
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 31,
+   "scorer": 33,
+   "compact": 29,
+   "sc": 32,
+   "sf": 35,
+   "scf": 33
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 69,
+  "hit": {
+   "flat": 24,
+   "scorer": 32,
+   "compact": 29,
+   "sc": 31,
+   "sf": 34,
+   "scf": 32
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxfront_labelfront_metal34_56_antangle3_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 69,
+  "hit": {
+   "flat": 29,
+   "scorer": 36,
+   "compact": 31,
+   "sc": 31,
+   "sf": 33,
+   "scf": 29
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_antadj1_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 35,
+   "scorer": 37,
+   "compact": 32,
+   "sc": 34,
+   "sf": 35,
+   "scf": 35
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_antadj1_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 33,
+   "scorer": 35,
+   "compact": 32,
+   "sc": 32,
+   "sf": 33,
+   "scf": 32
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_antadj1_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 43,
+   "scorer": 43,
+   "compact": 41,
+   "sc": 40,
+   "sf": 42,
+   "scf": 40
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_antadj1_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 41,
+   "scorer": 43,
+   "compact": 38,
+   "sc": 40,
+   "sf": 42,
+   "scf": 41
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 31,
+   "scorer": 35,
+   "compact": 34,
+   "sc": 38,
+   "sf": 35,
+   "scf": 36
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 31,
+   "scorer": 35,
+   "compact": 34,
+   "sc": 36,
+   "sf": 35,
+   "scf": 34
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 71,
+  "hit": {
+   "flat": 33,
+   "scorer": 42,
+   "compact": 41,
+   "sc": 46,
+   "sf": 40,
+   "scf": 42
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 71,
+  "hit": {
+   "flat": 31,
+   "scorer": 38,
+   "compact": 41,
+   "sc": 44,
+   "sf": 38,
+   "scf": 42
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_gt1_early",
+  "six": false,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 32,
+   "scorer": 36,
+   "compact": 31,
+   "sc": 34,
+   "sf": 33,
+   "scf": 32
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_gt1_early",
+  "six": false,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 33,
+   "scorer": 36,
+   "compact": 33,
+   "sc": 33,
+   "sf": 35,
+   "scf": 33
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_gt1_early",
+  "six": true,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 35,
+   "scorer": 46,
+   "compact": 42,
+   "sc": 40,
+   "sf": 41,
+   "scf": 43
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_gt1_early",
+  "six": true,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 40,
+   "scorer": 44,
+   "compact": 38,
+   "sc": 39,
+   "sf": 40,
+   "scf": 41
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal2piece_antangle3_27dbm_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 34,
+   "scorer": 32,
+   "compact": 34,
+   "sc": 36,
+   "sf": 34,
+   "scf": 35
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal2piece_antangle3_27dbm_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 32,
+   "scorer": 32,
+   "compact": 30,
+   "sc": 33,
+   "sf": 34,
+   "scf": 30
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal2piece_antangle3_27dbm_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 38,
+   "scorer": 36,
+   "compact": 39,
+   "sc": 38,
+   "sf": 37,
+   "scf": 40
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal2piece_antangle3_27dbm_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 35,
+   "scorer": 36,
+   "compact": 40,
+   "sc": 41,
+   "sf": 34,
+   "scf": 38
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal2piece_antangle3_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 31,
+   "scorer": 34,
+   "compact": 32,
+   "sc": 31,
+   "sf": 35,
+   "scf": 33
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal2piece_antangle3_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 35,
+   "scorer": 31,
+   "compact": 31,
+   "sc": 30,
+   "sf": 34,
+   "scf": 31
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal2piece_antangle3_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 71,
+  "hit": {
+   "flat": 36,
+   "scorer": 35,
+   "compact": 40,
+   "sc": 42,
+   "sf": 34,
+   "scf": 41
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal2piece_antangle3_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 71,
+  "hit": {
+   "flat": 41,
+   "scorer": 33,
+   "compact": 39,
+   "sc": 39,
+   "sf": 37,
+   "scf": 36
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal34_56_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 42,
+   "scorer": 41,
+   "compact": 40,
+   "sc": 43,
+   "sf": 43,
+   "scf": 43
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal34_56_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 42,
+   "scorer": 41,
+   "compact": 41,
+   "sc": 43,
+   "sf": 42,
+   "scf": 43
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal34_56_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 71,
+  "hit": {
+   "flat": 50,
+   "scorer": 50,
+   "compact": 47,
+   "sc": 49,
+   "sf": 50,
+   "scf": 51
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal34_56_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 71,
+  "hit": {
+   "flat": 50,
+   "scorer": 48,
+   "compact": 49,
+   "sc": 49,
+   "sf": 51,
+   "scf": 51
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal56_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 39,
+   "scorer": 39,
+   "compact": 40,
+   "sc": 41,
+   "sf": 41,
+   "scf": 41
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal56_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 40,
+   "scorer": 40,
+   "compact": 39,
+   "sc": 40,
+   "sf": 42,
+   "scf": 41
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal56_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 72,
+  "hit": {
+   "flat": 52,
+   "scorer": 47,
+   "compact": 51,
+   "sc": 52,
+   "sf": 50,
+   "scf": 52
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal56_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 72,
+  "hit": {
+   "flat": 48,
+   "scorer": 43,
+   "compact": 50,
+   "sc": 49,
+   "sf": 48,
+   "scf": 51
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal2piece_antangle3_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 36,
+   "scorer": 37,
+   "compact": 38,
+   "sc": 38,
+   "sf": 37,
+   "scf": 38
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal2piece_antangle3_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 37,
+   "scorer": 37,
+   "compact": 40,
+   "sc": 40,
+   "sf": 38,
+   "scf": 40
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal2piece_antangle3_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 67,
+  "hit": {
+   "flat": 45,
+   "scorer": 44,
+   "compact": 45,
+   "sc": 46,
+   "sf": 44,
+   "scf": 45
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal2piece_antangle3_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 67,
+  "hit": {
+   "flat": 45,
+   "scorer": 44,
+   "compact": 42,
+   "sc": 45,
+   "sf": 45,
+   "scf": 45
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle1_27dbm_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 47,
+  "hit": {
+   "flat": 30,
+   "scorer": 28,
+   "compact": 31,
+   "sc": 30,
+   "sf": 29,
+   "scf": 32
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle1_27dbm_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 47,
+  "hit": {
+   "flat": 30,
+   "scorer": 27,
+   "compact": 31,
+   "sc": 30,
+   "sf": 30,
+   "scf": 29
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle1_27dbm_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 65,
+  "hit": {
+   "flat": 34,
+   "scorer": 35,
+   "compact": 35,
+   "sc": 35,
+   "sf": 37,
+   "scf": 36
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle1_27dbm_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 65,
+  "hit": {
+   "flat": 33,
+   "scorer": 29,
+   "compact": 31,
+   "sc": 33,
+   "sf": 34,
+   "scf": 32
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle1_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 47,
+  "hit": {
+   "flat": 29,
+   "scorer": 30,
+   "compact": 30,
+   "sc": 31,
+   "sf": 30,
+   "scf": 32
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle1_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 47,
+  "hit": {
+   "flat": 28,
+   "scorer": 28,
+   "compact": 32,
+   "sc": 30,
+   "sf": 27,
+   "scf": 30
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle1_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 65,
+  "hit": {
+   "flat": 35,
+   "scorer": 35,
+   "compact": 34,
+   "sc": 35,
+   "sf": 38,
+   "scf": 39
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle1_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 65,
+  "hit": {
+   "flat": 34,
+   "scorer": 34,
+   "compact": 36,
+   "sc": 36,
+   "sf": 37,
+   "scf": 37
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle2_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 47,
+  "hit": {
+   "flat": 31,
+   "scorer": 31,
+   "compact": 32,
+   "sc": 35,
+   "sf": 34,
+   "scf": 34
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle2_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 47,
+  "hit": {
+   "flat": 31,
+   "scorer": 29,
+   "compact": 34,
+   "sc": 32,
+   "sf": 31,
+   "scf": 34
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle2_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 62,
+  "hit": {
+   "flat": 35,
+   "scorer": 37,
+   "compact": 42,
+   "sc": 44,
+   "sf": 38,
+   "scf": 41
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle2_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 62,
+  "hit": {
+   "flat": 38,
+   "scorer": 37,
+   "compact": 37,
+   "sc": 40,
+   "sf": 38,
+   "scf": 40
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle3_27dbm_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 47,
+  "hit": {
+   "flat": 35,
+   "scorer": 34,
+   "compact": 34,
+   "sc": 37,
+   "sf": 34,
+   "scf": 36
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle3_27dbm_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 47,
+  "hit": {
+   "flat": 34,
+   "scorer": 32,
+   "compact": 35,
+   "sc": 36,
+   "sf": 31,
+   "scf": 34
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle3_27dbm_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 64,
+  "hit": {
+   "flat": 36,
+   "scorer": 41,
+   "compact": 39,
+   "sc": 42,
+   "sf": 43,
+   "scf": 39
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle3_27dbm_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 64,
+  "hit": {
+   "flat": 37,
+   "scorer": 40,
+   "compact": 39,
+   "sc": 42,
+   "sf": 39,
+   "scf": 39
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle3_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 36,
+   "scorer": 34,
+   "compact": 34,
+   "sc": 36,
+   "sf": 36,
+   "scf": 37
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle3_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 36,
+   "scorer": 34,
+   "compact": 36,
+   "sc": 36,
+   "sf": 36,
+   "scf": 37
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle3_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 62,
+  "hit": {
+   "flat": 39,
+   "scorer": 39,
+   "compact": 38,
+   "sc": 43,
+   "sf": 39,
+   "scf": 40
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_antangle3_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 62,
+  "hit": {
+   "flat": 37,
+   "scorer": 41,
+   "compact": 40,
+   "sc": 41,
+   "sf": 40,
+   "scf": 41
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 47,
+  "hit": {
+   "flat": 28,
+   "scorer": 32,
+   "compact": 32,
+   "sc": 33,
+   "sf": 31,
+   "scf": 31
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_gt1",
+  "six": false,
+  "seed": 1,
+  "n": 47,
+  "hit": {
+   "flat": 28,
+   "scorer": 34,
+   "compact": 32,
+   "sc": 34,
+   "sf": 29,
+   "scf": 31
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 63,
+  "hit": {
+   "flat": 24,
+   "scorer": 35,
+   "compact": 37,
+   "sc": 35,
+   "sf": 30,
+   "scf": 31
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelright_metal34_56_gt1",
+  "six": true,
+  "seed": 1,
+  "n": 63,
+  "hit": {
+   "flat": 29,
+   "scorer": 32,
+   "compact": 32,
+   "sc": 34,
+   "sf": 29,
+   "scf": 31
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_newsetup2058_gt1",
+  "six": false,
+  "seed": 0,
+  "err": "[Errno 2] No such file or directory: 'data_truck_aislecorner_current_newsetup2058_gt1\\\\config.json'"
+ },
+ {
+  "data": "data_truck_aislecorner_current_newsetup2058_gt1",
+  "six": false,
+  "seed": 1,
+  "err": "[Errno 2] No such file or directory: 'data_truck_aislecorner_current_newsetup2058_gt1\\\\config.json'"
+ },
+ {
+  "data": "data_truck_aislecorner_current_newsetup2058_gt1",
+  "six": true,
+  "seed": 0,
+  "err": "[Errno 2] No such file or directory: 'data_truck_aislecorner_current_newsetup2058_gt1\\\\config.json'"
+ },
+ {
+  "data": "data_truck_aislecorner_current_newsetup2058_gt1",
+  "six": true,
+  "seed": 1,
+  "err": "[Errno 2] No such file or directory: 'data_truck_aislecorner_current_newsetup2058_gt1\\\\config.json'"
+ },
+ {
+  "data": "data_wall_corner_boxtop",
+  "six": false,
+  "seed": 0,
+  "n": 32,
+  "hit": {
+   "flat": 24,
+   "scorer": 23,
+   "compact": 25,
+   "sc": 26,
+   "sf": 23,
+   "scf": 25
+  }
+ },
+ {
+  "data": "data_wall_corner_boxtop",
+  "six": false,
+  "seed": 1,
+  "n": 32,
+  "hit": {
+   "flat": 25,
+   "scorer": 24,
+   "compact": 26,
+   "sc": 25,
+   "sf": 24,
+   "scf": 24
+  }
+ },
+ {
+  "data": "data_wall_corner_boxtop",
+  "six": true,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 33,
+   "scorer": 33,
+   "compact": 32,
+   "sc": 33,
+   "sf": 32,
+   "scf": 33
+  }
+ },
+ {
+  "data": "data_wall_corner_boxtop",
+  "six": true,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 29,
+   "scorer": 32,
+   "compact": 32,
+   "sc": 32,
+   "sf": 29,
+   "scf": 30
+  }
+ },
+ {
+  "data": "data_wall_corner_lib",
+  "six": false,
+  "seed": 0,
+  "n": 32,
+  "hit": {
+   "flat": 27,
+   "scorer": 28,
+   "compact": 26,
+   "sc": 27,
+   "sf": 28,
+   "scf": 28
+  }
+ },
+ {
+  "data": "data_wall_corner_lib",
+  "six": false,
+  "seed": 1,
+  "n": 32,
+  "hit": {
+   "flat": 26,
+   "scorer": 28,
+   "compact": 26,
+   "sc": 28,
+   "sf": 29,
+   "scf": 28
+  }
+ },
+ {
+  "data": "data_wall_corner_lib",
+  "six": true,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 33,
+   "scorer": 34,
+   "compact": 31,
+   "sc": 33,
+   "sf": 36,
+   "scf": 35
+  }
+ },
+ {
+  "data": "data_wall_corner_lib",
+  "six": true,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 36,
+   "scorer": 31,
+   "compact": 30,
+   "sc": 33,
+   "sf": 37,
+   "scf": 33
+  }
+ },
+ {
+  "data": "data_wall_middle_lib",
+  "six": false,
+  "seed": 0,
+  "n": 32,
+  "hit": {
+   "flat": 31,
+   "scorer": 31,
+   "compact": 30,
+   "sc": 31,
+   "sf": 31,
+   "scf": 31
+  }
+ },
+ {
+  "data": "data_wall_middle_lib",
+  "six": false,
+  "seed": 1,
+  "n": 32,
+  "hit": {
+   "flat": 30,
+   "scorer": 31,
+   "compact": 31,
+   "sc": 31,
+   "sf": 31,
+   "scf": 31
+  }
+ },
+ {
+  "data": "data_wall_middle_lib",
+  "six": true,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 32,
+   "scorer": 39,
+   "compact": 32,
+   "sc": 35,
+   "sf": 36,
+   "scf": 34
+  }
+ },
+ {
+  "data": "data_wall_middle_lib",
+  "six": true,
+  "seed": 1,
+  "n": 48,
+  "hit": {
+   "flat": 31,
+   "scorer": 39,
+   "compact": 32,
+   "sc": 33,
+   "sf": 38,
+   "scf": 35
+  }
+ }
+]

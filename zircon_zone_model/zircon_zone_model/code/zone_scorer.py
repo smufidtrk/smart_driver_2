@@ -145,7 +145,7 @@ def build(d, six):
     cj = json.load(open(os.path.join(d, 'config.json'))); runs = cj['runs']; z4 = [z for z in Z6 if z in cj['with_antennas']]; order = Z6 if six else z4
     lab6 = v.load_layout(os.path.join(d, 'layout.json')); labs = lab6 if six else {e: z for e, z in lab6.items() if z in z4}
     raw = [v.read_scan(os.path.join(d, f't{k}.jsonl')) for k in range(1, runs + 1)]; scans = [v.normalise_scan(r) for r in raw]
-    ants = ",".join(map(str, range(1, 9)))
+    ants = ",".join(map(str, sorted(int(k) for k in cj['antenna_zone'])))
     cfg = v.make_cfg(argparse.Namespace(ants=ants, order=",".join(order), ant_x=None, zone_pos=None, ant_pos=None, robust=True, groups=None, ant_zone=None, nbr=False), scans, set(labs.values()))
     return dict(cj=cj, runs=runs, order=order, labs=labs, raw=raw, items=v.items_of(scans, labs, cfg), cfg=cfg, s=struct(cj, order))
 

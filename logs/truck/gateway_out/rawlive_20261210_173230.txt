@@ -1,0 +1,16 @@
+[17:32:30] Restarting the gateway app (clears old commands). This takes up to 2 minutes...
+[17:33:06] App ready. Starting 3 run(s), about 3 minutes each. Do not close this window.
+[17:33:06] Run 1 of 3: started (about 3 minutes)...
+[17:35:57]     live: E7:85:FC:D8:6C:A6 OK, 4113 raw read(s) (1 attempt(s))
+[17:35:57]     live: FC:F8:B2:B1:19:FC OK, 3461 raw read(s) (1 attempt(s))
+[17:35:57] Run 1 of 3: OK, 2 of 2 Zircons sent data.
+[17:36:07] Run 2 of 3: started (about 3 minutes)...
+[17:38:58]     live: E7:85:FC:D8:6C:A6 OK, 4020 raw read(s) (1 attempt(s))
+[17:38:58]     live: FC:F8:B2:B1:19:FC OK, 3263 raw read(s) (1 attempt(s))
+[17:38:58] Run 2 of 3: OK, 2 of 2 Zircons sent data.
+[17:39:08] Run 3 of 3: started (about 3 minutes)...
+[17:41:59]     live: FC:F8:B2:B1:19:FC OK, 3250 raw read(s) (1 attempt(s))
+[17:41:59]     live: E7:85:FC:D8:6C:A6 OK, 3928 raw read(s) (1 attempt(s))
+[17:41:59] Run 3 of 3: OK, 2 of 2 Zircons sent data.
+[17:41:59] ALL DONE: 3 of 3 runs OK.
+[17:41:59] Send this one file: /mnt/data/trkapp/rawlive_out/rawlive_20261210_173230.tar.gz (6 data files)

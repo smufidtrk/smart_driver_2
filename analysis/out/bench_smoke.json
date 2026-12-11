@@ -1,0 +1,34 @@
+[
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal34_56_gt1",
+  "six": false,
+  "seed": 0,
+  "n": 48,
+  "hit": {
+   "flat": 42,
+   "scorer": 41,
+   "compact": 43,
+   "knn": 37,
+   "et": 40,
+   "pool": 42,
+   "ens": 42,
+   "ens2": 43
+  }
+ },
+ {
+  "data": "data_truck_aislecorner_current_boxmiddle_labelfront_metal34_56_gt1",
+  "six": true,
+  "seed": 0,
+  "n": 71,
+  "hit": {
+   "flat": 48,
+   "scorer": 48,
+   "compact": 50,
+   "knn": 41,
+   "et": 48,
+   "pool": 48,
+   "ens": 49,
+   "ens2": 49
+  }
+ }
+]

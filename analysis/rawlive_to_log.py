@@ -1,8 +1,9 @@
 """Convert gateway raw-live files (raw_live_<ms>_<MAC>.jsonl, one JSON read per line) into the text-log form
 prep_layout.py reads ("[ t s] ANTn EPC <epc> RSSI <dBm>"), one file per board per run.
-  python analysis/rawlive_to_log.py <name> <L MAC> <R MAC> <run dir or tar.gz> [<run dir or tar.gz> ...]
+  python analysis/rawlive_to_log.py <name> <L MAC> <R MAC> [--third <MAC>] <run dir or tar.gz> [<run dir or tar.gz> ...]
 Each run is a pair of files with the same <ms> stamp; runs are numbered in time order across all sources.
-The L board's ports 1-4 become antennas 1-4 and the R board's become 5-8. Writes logs/truck/<name>_{L,R}_R<n>.txt."""
+The L board's ports 1-4 become antennas 1-4 and the R board's become 5-8; an optional third board (--third, zones 1-2 in the truck)
+is written as side M, for prep_layout.py --third (antennas 9-12). Writes logs/truck/<name>_{L,R[,M]}_R<n>.txt."""
 import glob, json, os, re, sys, tarfile, tempfile
 
 REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -18,7 +19,11 @@ def files_in(src, tmp):
 
 
 def main():
-    name, lmac, rmac, srcs = sys.argv[1], sys.argv[2].replace(":", "-").upper(), sys.argv[3].replace(":", "-").upper(), sys.argv[4:]
+    args = sys.argv[1:]; mmac = None
+    if "--third" in args:
+        i = args.index("--third"); mmac = args[i + 1].replace(":", "-").upper(); del args[i:i + 2]
+    name, lmac, rmac, srcs = args[0], args[1].replace(":", "-").upper(), args[2].replace(":", "-").upper(), args[3:]
+    boards = [("L", lmac), ("R", rmac)] + ([("M", mmac)] if mmac else [])
     runs = {}
     with tempfile.TemporaryDirectory() as tmp:
         for k, s in enumerate(srcs):
@@ -29,10 +34,10 @@ def main():
         n = 0
         for stamp in sorted(runs):
             pair = runs[stamp]
-            if lmac not in pair or rmac not in pair:
+            if any(mac not in pair for _, mac in boards):
                 print(f"skip run {stamp}: boards {sorted(pair)}"); continue
             n += 1
-            for side, mac in (("L", lmac), ("R", rmac)):
+            for side, mac in boards:
                 rows = [json.loads(l) for l in pair[mac] if l.strip()]
                 t0 = min(r["ts_ms"] for r in rows); cnt = [0] * 5
                 with open(os.path.join(out, f"{name}_{side}_R{n}.txt"), "w", encoding="utf-8") as fh:
