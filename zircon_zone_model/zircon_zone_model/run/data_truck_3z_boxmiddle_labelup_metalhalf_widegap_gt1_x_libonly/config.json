@@ -1,0 +1,58 @@
+{
+ "title": "Truck, 3 Zircons, boxes middle, labels up, half metal grounded, aisle corner moved further from lib, antennas at shelf centre, 25 dBm",
+ "short": "data_truck_3z_boxmiddle_labelup_metalhalf_widegap_gt1",
+ "runs": 3,
+ "setA": {
+  "name": "aisle corner",
+  "ports": [
+   3,
+   4,
+   7,
+   8,
+   11,
+   12
+  ]
+ },
+ "setB": {
+  "name": "lib",
+  "ports": [
+   1,
+   2,
+   5,
+   6,
+   9,
+   10
+  ]
+ },
+ "antenna_zone": {
+  "1": "R",
+  "2": "L",
+  "3": "R",
+  "4": "L",
+  "5": "FR",
+  "6": "NR",
+  "7": "FR",
+  "8": "NR",
+  "9": "NL",
+  "10": "FL",
+  "11": "NL",
+  "12": "FL"
+ },
+ "zones": [
+  "FL",
+  "NL",
+  "L",
+  "R",
+  "NR",
+  "FR"
+ ],
+ "with_antennas": [
+  "FL",
+  "NL",
+  "L",
+  "R",
+  "NR",
+  "FR"
+ ],
+ "photos": []
+}
