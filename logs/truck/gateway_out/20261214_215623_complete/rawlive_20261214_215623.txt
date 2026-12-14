@@ -1,0 +1,20 @@
+[21:56:23] Box list: 3 Zircon(s), 3 at a time -> about 4 minutes per run.
+[21:56:23] Restarting the gateway app (clears old commands). This takes up to 2 minutes...
+[21:56:56] App ready. Starting 3 run(s), about 4 minutes each. Do not close this window.
+[21:56:56] Run 1 of 3: started (about 4 minutes)...
+[21:59:52]     live: F2:DF:D0:67:93:95 OK, 3512 raw read(s) (1 attempt(s))
+[21:59:52]     live: E7:85:FC:D8:6C:A6 OK, 5021 raw read(s) (1 attempt(s))
+[21:59:52]     live: E2:8C:5E:07:14:A8 OK, 2537 raw read(s) (1 attempt(s))
+[21:59:52] Run 1 of 3: OK, 3 of 3 Zircons sent data.
+[22:00:02] Run 2 of 3: started (about 4 minutes)...
+[22:02:58]     live: E2:8C:5E:07:14:A8 OK, 2633 raw read(s) (1 attempt(s))
+[22:02:58]     live: F2:DF:D0:67:93:95 OK, 3471 raw read(s) (1 attempt(s))
+[22:02:58]     live: E7:85:FC:D8:6C:A6 OK, 4950 raw read(s) (1 attempt(s))
+[22:02:58] Run 2 of 3: OK, 3 of 3 Zircons sent data.
+[22:03:08] Run 3 of 3: started (about 4 minutes)...
+[22:06:09]     live: E7:85:FC:D8:6C:A6 OK, 4903 raw read(s) (1 attempt(s))
+[22:06:09]     live: F2:DF:D0:67:93:95 OK, 3503 raw read(s) (1 attempt(s))
+[22:06:09]     live: E2:8C:5E:07:14:A8 OK, 2632 raw read(s) (2 attempt(s))
+[22:06:09] Run 3 of 3: OK, 3 of 3 Zircons sent data.
+[22:06:09] ALL DONE: 3 of 3 runs OK.
+[22:06:09] Send this one file: /mnt/data/trkapp/rawlive_out/rawlive_20261214_215623.tar.gz (9 data files)

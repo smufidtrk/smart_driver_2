@@ -1,0 +1,58 @@
+{
+ "title": "Package car, 3 Zircons, labels RIGHT, boxes middle, lib on zones 1/2 and 3/4, planar ceiling on zones 5/6, ports 1-2 corner and 3-4 lib, 25 dBm (2 runs; run 3 did not finish)",
+ "short": "data_truck_3z_boxfront_labelright_lib12_34_planar56_ports12corner_ant6fixed_gt1",
+ "runs": 2,
+ "setA": {
+  "name": "corner",
+  "ports": [
+   1,
+   2,
+   5,
+   6,
+   9,
+   10
+  ]
+ },
+ "setB": {
+  "name": "lib",
+  "ports": [
+   3,
+   4,
+   7,
+   8,
+   11,
+   12
+  ]
+ },
+ "antenna_zone": {
+  "1": "R",
+  "2": "L",
+  "3": "R",
+  "4": "L",
+  "5": "FR",
+  "6": "NR",
+  "7": "FR",
+  "8": "NR",
+  "9": "NL",
+  "10": "FL",
+  "11": "NL",
+  "12": "FL"
+ },
+ "zones": [
+  "FL",
+  "NL",
+  "L",
+  "R",
+  "NR",
+  "FR"
+ ],
+ "with_antennas": [
+  "FL",
+  "NL",
+  "L",
+  "R",
+  "NR",
+  "FR"
+ ],
+ "photos": []
+}

@@ -1,0 +1,17 @@
+[22:22:12] Box list: 3 Zircon(s), 3 at a time -> about 4 minutes per run.
+[22:22:12] Restarting the gateway app (clears old commands). This takes up to 2 minutes...
+[22:22:46] App ready. Starting 3 run(s), about 4 minutes each. Do not close this window.
+[22:22:46] Run 1 of 3: started (about 4 minutes)...
+[22:25:42]     live: E7:85:FC:D8:6C:A6 OK, 3089 raw read(s) (1 attempt(s))
+[22:25:42]     live: E2:8C:5E:07:14:A8 OK, 2938 raw read(s) (1 attempt(s))
+[22:25:42]     live: F2:DF:D0:67:93:95 OK, 3138 raw read(s) (1 attempt(s))
+[22:25:42] Run 1 of 3: OK, 3 of 3 Zircons sent data.
+[22:25:52] Run 2 of 3: started (about 4 minutes)...
+[22:28:48]     live: E2:8C:5E:07:14:A8 OK, 2929 raw read(s) (1 attempt(s))
+[22:28:48]     live: E7:85:FC:D8:6C:A6 OK, 3077 raw read(s) (1 attempt(s))
+[22:28:48]     live: F2:DF:D0:67:93:95 OK, 3204 raw read(s) (1 attempt(s))
+[22:28:48] Run 2 of 3: OK, 3 of 3 Zircons sent data.
+[22:28:58] Run 3 of 3: started (about 4 minutes)...
+[22:37:47] STOP: run 3 did not finish within 525 s
+[22:37:48] Send this one file: /mnt/data/trkapp/rawlive_out/rawlive_20261214_222212.tar.gz (9 data files)
+[22:37:48] Do not run again. Tell us what it says above.

@@ -321,29 +321,29 @@ dialog.zoom img{max-width:96vw;max-height:94vh;display:block;border-radius:6px}
 <section>
   <h2>5. Which way the labels face (corner + lib, sheet 3)</h2>
   <div class="prose">
-    <p>With corner + lib, the same 108 boxes were recorded five times, turning every box so its label faced a different way: as placed in all the earlier recordings ("original"), back, up, right and left. Original, back and right were recorded with the boxes pushed back; up and left with the boxes in the middle, so they are compared with the labels as placed at that position (75.8%, section 4). Each recording is trained and tested on itself, so this shows how well the antennas work for each direction, not a model trained on one direction meeting another.</p>
+    <p>With corner + lib, the same 108 boxes were recorded five times, turning every box so its label faced a different way: front, back, up, right and left. All five were recorded with the boxes in the middle. Each recording is trained and tested on itself, so this shows how well the antennas work for each direction, not a model trained on one direction meeting another.</p>
   </div>
   <div class="panel">
-    <div class="scroll"><svg class="chart" id="ch5" viewBox="0 0 640 220" role="img" aria-label="Accuracy on zones 2 to 5 for five label directions (three with the boxes back, two with the boxes in the middle), with all 8 antennas and with the lib antennas only"></svg></div>
+    <div class="scroll"><svg class="chart" id="ch5" viewBox="0 0 640 220" role="img" aria-label="Accuracy on zones 2 to 5 for five label directions, with all 8 antennas and with the lib antennas only"></svg></div>
     <div class="legend"><span><i style="background:var(--accent)"></i>All 8 antennas, zones 2 to 5</span><span><i style="background:var(--accent2)"></i>Lib antennas only (4), zones 2 to 5</span><span>Dashed line: chance (25%).</span></div>
   </div>
   <div class="panel">
     <div class="scroll"><table>
-      <thead><tr><th>labels facing, box position</th><th>zones 2–5<br>per package</th><th>range of<br>5 splits</th><th>per run</th><th>zone 2</th><th>zone 3</th><th>zone 4</th><th>zone 5</th><th>lib antennas<br>only</th><th>6 zones</th></tr></thead>
+      <thead><tr><th>labels facing</th><th>zones 2–5<br>per package</th><th>range of<br>5 splits</th><th>per run</th><th>zone 2</th><th>zone 3</th><th>zone 4</th><th>zone 5</th><th>lib antennas<br>only</th><th>6 zones</th></tr></thead>
       <tbody>
-        <tr><td>Original, boxes back</td><td class="num">85.0%</td><td class="num">83–86%</td><td class="num">81.9%</td><td class="num">94</td><td class="num">81</td><td class="num">81</td><td class="num">83</td><td class="num">80.8%</td><td class="num">57.4%</td></tr>
-        <tr class="hi"><td>Back, boxes back</td><td class="num">86.4%</td><td class="num">83–90%</td><td class="num">85.0%</td><td class="num">99</td><td class="num">81</td><td class="num">80</td><td class="num">86</td><td class="num">87.5%</td><td class="num">59.6%</td></tr>
-        <tr><td>Right, boxes back</td><td class="num">80.8%</td><td class="num">78–83%</td><td class="num">80.0%</td><td class="num">88</td><td class="num bad">69</td><td class="num">79</td><td class="num">88</td><td class="num">73.9%</td><td class="num">65.7%</td></tr>
+        <tr><td>Front</td><td class="num">85.0%</td><td class="num">83–86%</td><td class="num">81.9%</td><td class="num">94</td><td class="num">81</td><td class="num">81</td><td class="num">83</td><td class="num">80.8%</td><td class="num">57.4%</td></tr>
+        <tr class="hi"><td>Back</td><td class="num">86.4%</td><td class="num">83–90%</td><td class="num">85.0%</td><td class="num">99</td><td class="num">81</td><td class="num">80</td><td class="num">86</td><td class="num">87.5%</td><td class="num">59.6%</td></tr>
+        <tr><td>Right</td><td class="num">80.8%</td><td class="num">78–83%</td><td class="num">80.0%</td><td class="num">88</td><td class="num bad">69</td><td class="num">79</td><td class="num">88</td><td class="num">73.9%</td><td class="num">65.7%</td></tr>
         <tr><td>As placed, boxes middle (section 4)</td><td class="num">75.8%</td><td class="num">72–79%</td><td class="num">73.8%</td><td class="num">81</td><td class="num bad">67</td><td class="num bad">64</td><td class="num">91</td><td class="num">—</td><td class="num">59.8%</td></tr>
-        <tr><td>Up, boxes middle</td><td class="num">78.1%</td><td class="num">75–81%</td><td class="num">76.1%</td><td class="num">88</td><td class="num">77</td><td class="num bad">62</td><td class="num">86</td><td class="num">76.7%</td><td class="num">61.5%</td></tr>
-        <tr><td>Left, boxes middle</td><td class="num">77.2%</td><td class="num">74–83%</td><td class="num">73.9%</td><td class="num">84</td><td class="num bad">66</td><td class="num">71</td><td class="num">88</td><td class="num">74.4%</td><td class="num">64.4%</td></tr>
+        <tr><td>Up</td><td class="num">78.1%</td><td class="num">75–81%</td><td class="num">76.1%</td><td class="num">88</td><td class="num">77</td><td class="num bad">62</td><td class="num">86</td><td class="num">76.7%</td><td class="num">61.5%</td></tr>
+        <tr><td>Left</td><td class="num">77.2%</td><td class="num">74–83%</td><td class="num">73.9%</td><td class="num">84</td><td class="num bad">66</td><td class="num">71</td><td class="num">88</td><td class="num">74.4%</td><td class="num">64.4%</td></tr>
       </tbody>
     </table></div>
   </div>
   <div class="panel">
     <h3>Each antenna: own zone minus the loudest neighbouring zone, by label direction</h3>
     <div class="scroll"><table>
-      <thead><tr><th>antenna</th><th>faces</th><th>original<br>(back)</th><th>back<br>(back)</th><th>up<br>(middle)</th><th>right<br>(back)</th><th>left<br>(middle)</th></tr></thead>
+      <thead><tr><th>antenna</th><th>faces</th><th>front</th><th>back</th><th>up</th><th>right</th><th>left</th></tr></thead>
       <tbody>
         <tr><td>1 · left port 1, corner</td><td class="num">zone 2</td><td class="num bad">−4.6</td><td class="num bad">−1.6</td><td class="num bad">−2.9</td><td class="num ok">+7.1</td><td class="num ok">+6.8</td></tr>
         <tr><td>2 · left port 2, lib</td><td class="num">zone 2</td><td class="num ok">+11.5</td><td class="num ok">+12.4</td><td class="num ok">+9.3</td><td class="num">+4.7</td><td class="num bad">−0.1</td></tr>
@@ -358,7 +358,7 @@ dialog.zoom img{max-width:96vw;max-height:94vh;display:block;border-radius:6px}
     <p class="cap">dB, mean peak RSSI per zone over 3 runs; neighbours among zones 2 to 5. Reads are logged reads per run where an antenna nearly stops hearing its zone.</p>
   </div>
   <div class="callout">
-    <p><b>Box position matters as much as label direction.</b> With the boxes back, original and back score the same (85 to 86%), as a tag reads about the same with its label turned the opposite way, and labels facing right score 5 points lower (81%). Up and left were recorded with the boxes in the middle, where they scored 78% and 77%, slightly above the labels as placed at that position (76%): turning the labels up or left did not cost accuracy there.</p>
+    <p><b>Front and back score the same.</b> Labels facing front and back score 85 to 86%, as a tag reads about the same with its label turned the opposite way. Labels facing right score 5 points lower (81%), and up and left score 78% and 77%.</p>
     <p><b>Lib antennas suit labels facing front or back; corner antennas 1 and 5 suit labels facing sideways.</b> With the labels facing back the lib antennas alone score 87.5%, as much as all 8. With sideways labels antenna 1 hears its own zone about 7 dB louder than any neighbour for the first time, and antenna 5 does too (9.6 dB) with labels facing right, while antenna 7 nearly stops reading (58 to 107 reads per run) and the lib antennas weaken. So antennas 1 and 5 were not badly placed: the labels were turned away from them.</p>
     <p><b>No antenna works in every direction.</b> Only antennas 4 and 8 stay above +3 dB in all five. Real shelves will mix directions, and every score here comes from a recording where all boxes face one way, so real-use accuracy is likely lower. Training on some directions and testing on the others, from these five recordings, would measure it.</p>
   </div>
@@ -754,7 +754,47 @@ dialog.zoom img{max-width:96vw;max-height:94vh;display:block;border-radius:6px}
 </section>
 
 <section>
-  <h2>12. The new antenna against the current antenna, one antenna per zone</h2>
+  <h2>12. The same label directions in the package car (section 5 against section 11)</h2>
+  <div class="prose">
+    <p>Section 5 and section 11 recorded the same five label directions (front, back, right, up, left) with the boxes in the middle. They are two different test setups, so they are compared here, side by side, on four zones with 8 antennas.</p>
+    <ul class="l">
+      <li><b>Section 5:</b> done in the truck, with the actual lib. 108 boxes, 8 antennas on two Zircons, scored on zones 2 to 5.</li>
+      <li><b>Section 11:</b> done in a package car, with two metal pieces used to simulate the lib. Three Zircons and 12 antennas on 72 boxes; for this comparison only zones 3 to 6 are scored (48 boxes, the 8 antennas that face them), so the zone count and antenna count match section 5.</li>
+    </ul>
+    <p>Both are scored the same way: each recording is trained and tested on itself, with tags held back in turn. Both sets of numbers are the mean of 5 splits.</p>
+  </div>
+  <div class="panel">
+    <h3>All 8 antennas, four zones</h3>
+    <div class="scroll"><svg class="chart" id="ch13" viewBox="0 0 640 220" role="img" aria-label="Accuracy on four zones with all 8 antennas for five label directions, section 5 against section 11"></svg></div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>Section 5 (truck, actual lib)</span><span><i style="background:var(--accent2)"></i>Section 11 (package car, metal pieces)</span><span>Dashed line: chance (25%).</span></div>
+  </div>
+  <div class="panel">
+    <h3>Lib antennas only (4), four zones</h3>
+    <div class="scroll"><svg class="chart" id="ch14" viewBox="0 0 640 220" role="img" aria-label="Accuracy on four zones with only the 4 lib antennas for five label directions, section 5 against section 11"></svg></div>
+    <div class="legend"><span><i style="background:var(--accent)"></i>Section 5 (truck, actual lib)</span><span><i style="background:var(--accent2)"></i>Section 11 (package car, metal pieces)</span><span>Dashed line: chance (25%).</span></div>
+  </div>
+  <div class="panel">
+    <div class="scroll"><table id="t13">
+      <thead><tr><th>labels facing</th><th>all 8 antennas<br>section 5</th><th>all 8 antennas<br>section 11</th><th>difference</th><th>lib only<br>section 5</th><th>lib only<br>section 11</th><th>difference</th></tr></thead>
+      <tbody>
+        <tr><td>Front</td><td class="num">85.0%</td><td class="num">80.4%</td><td class="num">−4.6</td><td class="num">80.8%</td><td class="num">71.7%</td><td class="num">−9.1</td></tr>
+        <tr><td>Back</td><td class="num">86.4%</td><td class="num">72.5%</td><td class="num">−13.9</td><td class="num">87.5%</td><td class="num bad">63.7%</td><td class="num">−23.8</td></tr>
+        <tr><td>Right</td><td class="num">80.8%</td><td class="num">75.0%</td><td class="num">−5.8</td><td class="num">73.9%</td><td class="num bad">41.7%</td><td class="num">−32.2</td></tr>
+        <tr><td>Up</td><td class="num">78.1%</td><td class="num bad">55.0%</td><td class="num">−23.1</td><td class="num">76.7%</td><td class="num bad">60.4%</td><td class="num">−16.3</td></tr>
+        <tr><td>Left</td><td class="num">77.2%</td><td class="num">75.4%</td><td class="num">−1.8</td><td class="num">74.4%</td><td class="num bad">47.7%</td><td class="num">−26.7</td></tr>
+      </tbody>
+    </table></div>
+    <p class="cap">Share of boxes placed in the right zone, held back from training. Difference is section 11 minus section 5, in percentage points. Under 70% in red. Section 11 lib only: the 4 lib antennas of zones 3 to 6, with the corner antennas' reads removed.</p>
+  </div>
+  <div class="callout">
+    <p><b>Section 5 scored higher than section 11 in every direction, with both antenna sets.</b> With all 8 antennas the gap is 2 to 6 points for front, right and left, 14 points for back and 23 for up. With the lib antennas alone the gap is 9 to 32 points: the lib antennas hold 74 to 88% in section 5 and fall to 42 to 72% in section 11.</p>
+    <p><b>With all 8 antennas, front, right and left are within 2 to 6 points of section 5, and labels up is the weakest direction in the package car (55.0%).</b> Labels back also lost 14 points.</p>
+    <p><b>The setups differ in more than the lib.</b> Section 11 is a different vehicle, with 48 boxes scored instead of 108, a different antenna layout and the metal pieces standing in for the lib, so these results cannot say how much of the gap comes from the simulated lib. The lib antennas being hit hardest fits the lib being the part that was replaced, but a recording with the actual lib in the package car would be needed to confirm it.</p>
+  </div>
+</section>
+
+<section>
+  <h2>13. The new antenna against the current antenna, one antenna per zone</h2>
   <div class="prose">
     <p>Both antennas are compared in the same single-antenna test: one antenna on the left zone (left board) and one on the right zone (right board), one board at a time, about 60 s per run at 25 dBm. The current antenna was recorded this way on 25 November (aisle corner, aisle middle, lid middle, wall corner) and 30 November (wall middle); the new antenna on 1 December (aisle middle in three sets, wall middle once).</p>
     <p>All sets go through the same model on the same packages, with the left antenna as one input and the right antenna as the other, and are scored on two zones (zone 3 against zone 4, 16 packages) and four zones (zones 2 to 5, 32 packages). Only zones 3 and 4 have an antenna in this test, so the four-zone score is much harder than in the 8-antenna layouts and cannot be compared with them. The 8-antenna recordings are not used here.</p>
@@ -809,7 +849,7 @@ dialog.zoom img{max-width:96vw;max-height:94vh;display:block;border-radius:6px}
 </section>
 
 <section>
-  <h2>13. Recommendation</h2>
+  <h2>14. Recommendation</h2>
   <div class="callout">
     <p><b>Keep aisle corner + lib for car 4.</b> It is still the most accurate (96% on the antenna zones, 80% on all six) and has the most packages right in the zones without antennas (12 of 16).</p>
     <p><b>Plastic backing is fine for zones 2 to 5.</b> It scored 95 to 98% against 96% with foam. Keep the previous right Zircon board out of the rig.</p>
@@ -843,7 +883,7 @@ dialog.zoom img{max-width:96vw;max-height:94vh;display:block;border-radius:6px}
 </section>
 
 <section>
-  <h2>14. What this evidence does not show</h2>
+  <h2>15. What this evidence does not show</h2>
   <ul class="l prose">
     <li><b>Small sample.</b> 48 packages, 3 runs, one power level. The four layouts' 95% ranges overlap.</li>
     <li><b>One rack, one day.</b> The car will have different shelving, packages and metal. A second day has not been recorded, except aisle corner + lib with plastic backing, which changed the backing at the same time.</li>
@@ -1014,7 +1054,9 @@ dialog.zoom img{max-width:96vw;max-height:94vh;display:block;border-radius:6px}
       const b=el("rect",{class:r[2],x:x0,y:y,width:sx(r[1])-x0,height:bh,rx:2},svg); el("title",{},b,r[0]+": "+r[1].toFixed(1)+"%");
       el("text",{class:"val",x:sx(r[1])+5,y:y+bh-6},svg,r[1].toFixed(1)+"%");});
   })();
-  pairs("ch5",200,[["Original, boxes back",85.0,80.8],["Back, boxes back",86.4,87.5],["Right, boxes back",80.8,73.9],["Up, boxes middle",78.1,76.7],["Left, boxes middle",77.2,74.4]],false);
+  pairs("ch5",120,[["Front",85.0,80.8],["Back",86.4,87.5],["Right",80.8,73.9],["Up",78.1,76.7],["Left",77.2,74.4]],false);
+  pairs("ch13",120,[["Front",85.0,80.4],["Back",86.4,72.5],["Right",80.8,75.0],["Up",78.1,55.0],["Left",77.2,75.4]],false);
+  pairs("ch14",120,[["Front",80.8,71.7],["Back",87.5,63.7],["Right",73.9,41.7],["Up",76.7,60.4],["Left",74.4,47.7]],false);
 
   /* ---- chart 9, chart 10 and tables: truck, 9 and 10 December ---- */
   (function(){
