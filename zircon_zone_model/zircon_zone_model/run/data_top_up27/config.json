@@ -1,0 +1,52 @@
+{
+ "title": "top shelf labels up top_up27",
+ "short": "data_top_up27",
+ "runs": 3,
+ "setA": {
+  "name": "first port",
+  "ports": [
+   1,
+   5,
+   9
+  ]
+ },
+ "setB": {
+  "name": "second port",
+  "ports": [
+   2,
+   6,
+   10
+  ]
+ },
+ "antenna_zone": {
+  "1": "L",
+  "2": "R",
+  "3": "R",
+  "4": "R",
+  "5": "NL",
+  "6": "NL",
+  "7": "FL",
+  "8": "FL",
+  "9": "NR",
+  "10": "FR",
+  "11": "NR",
+  "12": "FR"
+ },
+ "zones": [
+  "FL",
+  "NL",
+  "L",
+  "R",
+  "NR",
+  "FR"
+ ],
+ "with_antennas": [
+  "FL",
+  "NL",
+  "L",
+  "R",
+  "NR",
+  "FR"
+ ],
+ "photos": []
+}
