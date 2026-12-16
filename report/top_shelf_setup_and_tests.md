@@ -5,7 +5,7 @@ This note describes the rig and the three recordings made on 15 December on the 
 ## 1. Setup
 
 - **Gateway:** `001f7b3fdf34` (wifi 172.16.22.147), driven by `/usr/local/bin/rawlive_runs.sh <runs> <seconds> <dBm>`. Each run restarts the app, then all three Zircons record at once.
-- **Shelf:** top shelf (shelf 0), passenger side, six zones of 1.5 ft each, numbered 1 to 6 left to right from the cab end (from the box list `_comment`).
+- **Shelf:** top shelf (shelf 0) of the package car, passenger side, six zones of 1.5 ft each, numbered 1 to 6 left to right from the cab end (from the box list `_comment`).
 - **Tags:** 72 tags, 12 per zone. The ground truth sheet has three blocks per zone ("TOP SHELF", "BACK 2", "BACK 3", four tags each). The sheet lists zone 6 on the left and zone 1 on the right. In the model code zones 1 to 6 are named FL, NL, L, R, NR, FR.
 - **Labels:** facing front in all three recordings (as told to me).
 - **Zircons and antennas.** One antenna per zone, intended as one facing left and one facing right per board:
@@ -78,11 +78,11 @@ Observations:
 
 Pipeline: gateway run, then `analysis/rawlive_to_log.py` with `D8:F0... EF:5E... --third C5:39...`, then `prep_layout.py` (`--ant-zones L,R,R,R,NL,NL,FL,FL,NR,FR,NR,FR`), then `analysis/score_tags.py --six --seeds 3`. The `prep_layout.py` diagnostic printout crashes on an antenna with no reads, after the dataset has been written. It does not affect the data.
 
-## 6. Open questions about the setup
+## 6. Answers from the user (15 December, after this note was first committed)
 
-1. Which antenna type is on each port (planar, lib, other), and how is each mounted and aimed? I only know one faces left and one right.
-2. What are "labels facing front" and the box layout on the shelf: how many boxes, which tags on which box, and how far from the antennas?
-3. Where did the antenna on EF:5E go from port 1 to port 3, and when? It read nothing on port 3 in the first recording and worked in the next.
-4. Did anything change on D8:F0 port 2 between the first and second 25 dBm recording?
-5. Is the gateway box list entry for EF:5E (ports 2, 3) the intended permanent setup?
-6. What are the next conditions to test on the top shelf (other label directions, 25 vs 27 dBm, the middle shelf)?
+1. **Antennas:** the green antenna, mounted on the wall of the package car, one antenna per zone on the top shelf. So this rig is the package car. Earlier sections of this note say "truck" because the gateway box list calls it that.
+2. **Labels front and boxes:** the number of boxes and which tag is on which box are in the ground truth sheet (three blocks per zone, four tags each; the image the user shared on 15 December).
+3. **EF:5E:** the antenna change on EF:5E was made just before the last two recordings (`top_front2`, 25 dBm, and `top_front27`, 27 dBm), which scored 69.6% and 75.6%. That explains why port 3 had no reads in `top_front`.
+4. **D8:F0 port 2:** nothing was changed on that reader. Its read count went from about 670 to about 1,100 per run anyway, so the increase is unexplained. Run-to-run variation, the box-list scan order or the restart in between are possible but unchecked.
+5. **Box list:** EF:5E on ports 2 and 3 stays as the setup for now.
+6. **Next tests:** other label orientations with the same setup.
