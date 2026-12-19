@@ -1,0 +1,19 @@
+[02:41:21] Box list: 3 Zircon(s), 3 at a time -> about 4 minutes per run.
+[02:41:21] Restarting the gateway app (clears old commands). This takes up to 2 minutes...
+[02:41:36] App ready. Starting 3 run(s), sessions split, about 4 minutes each. Do not close this window.
+[02:41:36] Run 1 of 3: started (about 4 minutes)...
+[02:44:31]     live: C5:39:7E:E5:21:F5 OK, 4471 raw read(s) (1 attempt(s))
+[02:44:31]     live: D8:F0:9C:A0:F7:85 OK, 4156 raw read(s) (1 attempt(s))
+[02:44:31]     live: C6:89:5C:19:A7:FF OK, 2035 raw read(s) (1 attempt(s))
+[02:44:31] Run 1 of 3: OK, 3 of 3 Zircons sent data.
+[02:44:41] Run 2 of 3: started (about 4 minutes)...
+[02:47:33]     live: C6:89:5C:19:A7:FF OK, 2027 raw read(s) (1 attempt(s))
+[02:47:33]     live: C5:39:7E:E5:21:F5 OK, 4399 raw read(s) (1 attempt(s))
+[02:47:33]     live: D8:F0:9C:A0:F7:85 OK, 3831 raw read(s) (1 attempt(s))
+[02:47:33] Run 2 of 3: OK, 3 of 3 Zircons sent data.
+[02:47:43] Run 3 of 3: started (about 4 minutes)...
+[02:50:39]     live: C5:39:7E:E5:21:F5 OK, 4102 raw read(s) (1 attempt(s))
+[02:50:39]     live: D8:F0:9C:A0:F7:85 OK, 4102 raw read(s) (1 attempt(s))
+[02:50:39]     live: C6:89:5C:19:A7:FF OK, 2066 raw read(s) (1 attempt(s))
+[02:50:39] Run 3 of 3: OK, 3 of 3 Zircons sent data.
+[02:50:39] ALL DONE: 3 of 3 runs OK.
