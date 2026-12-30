@@ -1,0 +1,10 @@
+NanoVNA-F V2 S11, bronze_corner_mounted_2, 2026-12-30 11:19:37
+bronze mounted corner
+diamond 45 lib
+average of 4 sweeps
+range 700.0-1100.0 MHz, 201 points
+band worst -10.3 dB, mean mismatch loss 0.32 dB, grade ok
+deepest dip -20.0 dB at 934.0 MHz
+  902 MHz: S11 -13.2 dB, VSWR 1.56, Z 49.2+22.2j ohm
+  915 MHz: S11 -11.6 dB, VSWR 1.71, Z 84.0+9.8j ohm
+  928 MHz: S11 -10.6 dB, VSWR 1.84, Z 73.0-29.5j ohm

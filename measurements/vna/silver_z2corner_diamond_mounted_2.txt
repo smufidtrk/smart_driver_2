@@ -1,0 +1,7 @@
+silver_z2corner_diamond_mounted_2  (2026-12-29 16:03:39)
+zone 2 corner, diamond orientation, mounted, repeat measurement, SOL cal slot 0
+range 700.0-1100.0 MHz, 201 points
+S11 minimum -20.9 dB at 886.0 MHz
+  902 MHz: S11 -16.6 dB, VSWR 1.35
+  915 MHz: S11 -12.7 dB, VSWR 1.60
+  928 MHz: S11 -10.7 dB, VSWR 1.83

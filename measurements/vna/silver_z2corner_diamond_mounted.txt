@@ -1,0 +1,7 @@
+silver_z2corner_diamond_mounted  (2026-12-29 15:54:27)
+zone 2 corner antenna rotated to diamond orientation, mounted, disconnected from Zircon, empty boxes as in tests, SOL cal slot 0
+range 700.0-1100.0 MHz, 201 points
+S11 minimum -25.4 dB at 1044.0 MHz
+  902 MHz: S11 -15.0 dB, VSWR 1.43
+  915 MHz: S11 -9.6 dB, VSWR 2.00
+  928 MHz: S11 -11.0 dB, VSWR 1.79

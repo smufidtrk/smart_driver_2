@@ -1,0 +1,7 @@
+silver_ant2_freespace_reseat  (2026-12-29 16:47:04)
+silver antenna 2 of 4, free space, after re-seating SMA, SOL cal slot 0
+range 700.0-1100.0 MHz, 201 points
+S11 minimum -21.6 dB at 1034.0 MHz
+  902 MHz: S11 -18.7 dB, VSWR 1.26
+  915 MHz: S11 -17.1 dB, VSWR 1.32
+  928 MHz: S11 -14.1 dB, VSWR 1.49

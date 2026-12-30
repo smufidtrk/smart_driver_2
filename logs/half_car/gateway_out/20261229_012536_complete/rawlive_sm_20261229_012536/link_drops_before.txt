@@ -1,0 +1,1870 @@
+[05:14:32.585] FEED down (closed by the app): grant ends in 10 s unless the app is back
+[05:15:00.316] FEED up
+[05:18:05.711] FEED down (closed by the app): grant ends in 10 s unless the app is back
+[05:18:25.085] FEED up
+[05:20:53.488] P4 fw=0.4.7 c6=0.0.0 caps=0xC7 reset=3 slot=0 released=0 qfull=0 big=0 uartovf=0/0
+[05:20:53.587] box ? E2:8C:5E:07:14:A8 linked
+[05:20:53.699] box 13 F6:00:4D:3E:47:E3 linked
+[05:20:53.760] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:20:53.858] box 7 F8:F0:FE:4F:4B:13 linked
+[05:20:53.894] box 13 F6:00:4D:3E:47:E3 DROPPED 0x3E link never got going
+[05:20:53.948] box 12 D6:65:3F:DF:00:18 linked
+[05:20:53.963] box 15 DD:AF:E4:BA:19:F1 linked
+[05:20:54.051] box 4 E7:85:FC:D8:6C:A6 linked
+[05:20:54.099] box 17 D2:FE:ED:FF:6B:24 linked
+[05:20:54.157] BG24 A fw=0.3.1 hold=1 goconn=1 set=v167 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[05:20:54.307] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[05:20:54.308] box ? E2:8C:5E:07:14:A8 back after 0.5 s
+[05:20:54.310] BG24 B fw=0.3.1 hold=1 goconn=1 set=v167 behind=0 silent=0 drops rx=0 bad=2 retry=0 fail=0 up=0 denied=0
+[05:20:54.311] box 9 CD:D7:F3:60:76:20 linked
+[05:20:54.311] box 2 D8:F0:9C:A0:F7:85 linked
+[05:20:54.312] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x3E link never got going
+[05:20:54.313] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:20:54.372] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[05:20:54.786] box 14 D1:46:3C:90:0A:02 linked
+[05:20:55.852] box 16 C8:CC:77:48:7A:92 linked
+[05:20:55.995] box 1 C6:89:5C:19:A7:FF linked
+[05:20:56.055] box 16 C8:CC:77:48:7A:92 DROPPED 0x3E link never got going
+[05:20:56.059] box 3 C5:39:7E:E5:21:F5 linked
+[05:20:56.270] box 13 F6:00:4D:3E:47:E3 back after 2.4 s
+[05:20:56.271] box 1 C6:89:5C:19:A7:FF DROPPED 0x3E link never got going
+[05:20:56.272] box 17 D2:FE:ED:FF:6B:24 back after 2.0 s
+[05:20:56.274] box 15 DD:AF:E4:BA:19:F1 back after 2.0 s
+[05:20:56.276] box 13 F6:00:4D:3E:47:E3 DROPPED 0x3E link never got going
+[05:20:56.355] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x3E link never got going
+[05:20:56.412] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[05:20:56.625] box 13 F6:00:4D:3E:47:E3 back after 0.3 s
+[05:20:56.821] box ? E2:8C:5E:07:14:A8 back after 2.5 s
+[05:20:56.821] box 13 F6:00:4D:3E:47:E3 DROPPED 0x3E link never got going
+[05:20:56.822] box 15 DD:AF:E4:BA:19:F1 back after 0.4 s
+[05:20:56.873] box 1 C6:89:5C:19:A7:FF back after 0.6 s
+[05:20:56.933] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:20:57.024] box 13 F6:00:4D:3E:47:E3 back after 0.2 s
+[05:20:57.024] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[05:20:57.131] box 13 F6:00:4D:3E:47:E3 linked
+[05:20:57.227] box 13 F6:00:4D:3E:47:E3 DROPPED 0x3E link never got going
+[05:20:57.232] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:20:57.239] box 10 DE:E5:9D:A0:86:AF linked
+[05:20:57.327] box 13 F6:00:4D:3E:47:E3 DROPPED 0x3E link never got going
+[05:20:57.380] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:20:57.999] box 15 DD:AF:E4:BA:19:F1 back after 1.0 s
+[05:20:58.249] box 8 FC:F8:B2:B1:19:FC linked
+[05:20:58.302] box 11 E2:97:F1:CE:DA:5C linked
+[05:20:58.605] box 18 C9:A6:2C:45:CD:DF linked
+[05:20:58.815] box 9 CD:D7:F3:60:76:20 back after 4.4 s
+[05:20:58.915] box 13 F6:00:4D:3E:47:E3 back after 1.6 s
+[05:20:59.274] box 16 C8:CC:77:48:7A:92 back after 3.2 s
+[05:20:59.397] box ? E2:8C:5E:07:14:A8 back after 2.0 s
+[05:20:59.992] box 17 D2:FE:ED:FF:6B:24 back after 3.6 s
+[05:21:02.704] box 14 D1:46:3C:90:0A:02 DROPPED 0x08 signal lost (no answer in time)
+[05:21:03.022] box 14 D1:46:3C:90:0A:02 back after 0.3 s
+[05:21:03.233] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[05:21:03.235] box 14 D1:46:3C:90:0A:02 back after 0.0 s
+[05:21:03.784] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[05:21:03.901] box 14 D1:46:3C:90:0A:02 back after 0.1 s
+[05:21:03.902] box ? E2:8C:5E:07:14:A8 linked
+[05:21:04.190] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:21:04.264] BG24 A fw=0.3.1 hold=1 goconn=1 set=v167 behind=0 silent=1 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[05:21:05.212] BG24 A fw=0.3.1 hold=1 goconn=1 set=v167 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[05:21:08.076] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x08 signal lost (no answer in time)
+[05:21:08.077] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:21:08.287] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[05:21:08.387] box 7 F8:F0:FE:4F:4B:13 back after 0.3 s
+[05:21:09.163] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x08 signal lost (no answer in time)
+[05:21:09.618] box 2 D8:F0:9C:A0:F7:85 back after 0.5 s
+[05:21:12.328] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:21:12.700] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[05:21:12.893] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:13.013] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:21:13.199] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:13.815] box ? E2:8C:5E:07:14:A8 back after 0.6 s
+[05:21:13.833] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:14.240] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[05:21:15.917] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:15.920] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:21:15.921] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:15.928] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:21:15.930] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:15.931] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:21:15.934] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:15.936] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:21:15.938] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:15.939] box 3 C5:39:7E:E5:21:F5 DROPPED 0x08 signal lost (no answer in time)
+[05:21:15.941] box 3 C5:39:7E:E5:21:F5 back after 0.0 s
+[05:21:15.943] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:21:15.945] box 3 C5:39:7E:E5:21:F5 DROPPED 0x3E link never got going
+[05:21:15.962] box 3 C5:39:7E:E5:21:F5 back after 0.0 s
+[05:21:15.984] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:16.068] box 3 C5:39:7E:E5:21:F5 linked
+[05:21:16.120] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:21:16.120] box 3 C5:39:7E:E5:21:F5 DROPPED 0x3E link never got going
+[05:21:16.286] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:16.779] box ? E2:8C:5E:07:14:A8 back after 0.5 s
+[05:21:17.880] box 14 D1:46:3C:90:0A:02 DROPPED 0x08 signal lost (no answer in time)
+[05:21:18.319] box 14 D1:46:3C:90:0A:02 back after 0.4 s
+[05:21:18.475] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[05:21:18.478] box 14 D1:46:3C:90:0A:02 back after 0.0 s
+[05:21:20.429] BG24 A fw=0.3.1 hold=1 goconn=1 set=v167 behind=0 silent=1 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[05:21:20.777] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:21:21.039] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:21:21.143] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:21.244] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:21:21.393] BG24 A fw=0.3.1 hold=1 goconn=1 set=v167 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[05:21:21.408] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:21.548] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:21:21.693] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:22.164] box ? E2:8C:5E:07:14:A8 back after 0.5 s
+[05:21:23.698] box 1 C6:89:5C:19:A7:FF DROPPED 0x08 signal lost (no answer in time)
+[05:21:23.948] box 1 C6:89:5C:19:A7:FF back after 0.2 s
+[05:21:24.121] box 1 C6:89:5C:19:A7:FF DROPPED 0x3E link never got going
+[05:21:26.059] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:21:28.152] box 1 C6:89:5C:19:A7:FF back after 4.0 s
+[05:21:28.305] box 1 C6:89:5C:19:A7:FF DROPPED 0x3E link never got going
+[05:21:28.365] box 1 C6:89:5C:19:A7:FF back after 0.1 s
+[05:21:28.562] box 1 C6:89:5C:19:A7:FF linked
+[05:21:28.563] box 1 C6:89:5C:19:A7:FF DROPPED 0x3E link never got going
+[05:21:28.566] box ? E2:8C:5E:07:14:A8 back after 2.5 s
+[05:21:28.716] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:28.817] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:21:28.872] box ? E2:8C:5E:07:14:A8 linked
+[05:21:28.983] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:32.857] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:21:33.732] box ? E2:8C:5E:07:14:A8 back after 0.9 s
+[05:21:33.894] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:34.602] box ? E2:8C:5E:07:14:A8 back after 0.7 s
+[05:21:38.141] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:21:41.009] box ? E2:8C:5E:07:14:A8 back after 2.9 s
+[05:21:41.156] box ? E2:8C:5E:07:14:A8 linked
+[05:21:41.205] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:46.917] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:21:47.266] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:21:47.269] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:47.270] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:21:50.731] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:21:51.352] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x08 signal lost (no answer in time)
+[05:21:51.764] box 2 D8:F0:9C:A0:F7:85 back after 0.4 s
+[05:21:51.970] box 2 D8:F0:9C:A0:F7:85 linked
+[05:21:51.972] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x3E link never got going
+[05:21:53.799] box ? E2:8C:5E:07:14:A8 back after 3.1 s
+[05:21:53.973] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:54.058] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:21:54.209] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:54.322] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:21:54.474] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:54.824] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[05:21:54.944] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:55.037] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:21:55.186] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:55.282] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:21:55.345] box ? E2:8C:5E:07:14:A8 linked
+[05:21:55.447] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:21:55.771] BG24 A fw=0.3.1 hold=1 goconn=1 set=v167 behind=0 silent=1 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[05:21:56.841] BG24 A fw=0.3.1 hold=1 goconn=1 set=v167 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[05:21:59.385] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:22:02.162] box ? E2:8C:5E:07:14:A8 back after 2.8 s
+[05:22:02.352] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:22:02.366] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:22:06.507] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:22:07.575] box ? E2:8C:5E:07:14:A8 back after 1.1 s
+[05:22:07.737] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:22:07.842] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:22:07.984] box ? E2:8C:5E:07:14:A8 linked
+[05:22:07.987] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:22:11.989] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:22:15.252] box ? E2:8C:5E:07:14:A8 back after 3.3 s
+[05:22:15.419] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:22:15.433] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:22:19.517] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:22:20.273] box ? E2:8C:5E:07:14:A8 back after 0.8 s
+[05:22:20.371] box ? E2:8C:5E:07:14:A8 linked
+[05:22:20.425] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:22:21.188] BG24 B fw=0.3.1 hold=1 goconn=1 set=v167 behind=0 silent=0 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[05:22:24.336] BG24 B fw=0.3.1 hold=1 goconn=1 set=v168 behind=0 silent=0 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[05:22:24.425] BG24 A fw=0.3.1 hold=1 goconn=1 set=v168 behind=0 silent=0 drops rx=0 bad=2 retry=0 fail=0 up=0 denied=0
+[05:22:24.429] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:22:24.881] box 12 D6:65:3F:DF:00:18 DROPPED 0x16 the sub-master ended it
+[05:22:24.886] box 10 DE:E5:9D:A0:86:AF DROPPED 0x16 the sub-master ended it
+[05:22:24.887] box 18 C9:A6:2C:45:CD:DF DROPPED 0x16 the sub-master ended it
+[05:22:24.888] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x16 the sub-master ended it
+[05:22:24.890] box 11 E2:97:F1:CE:DA:5C DROPPED 0x16 the sub-master ended it
+[05:22:24.892] box 9 CD:D7:F3:60:76:20 DROPPED 0x16 the sub-master ended it
+[05:22:24.893] box 13 F6:00:4D:3E:47:E3 DROPPED 0x16 the sub-master ended it
+[05:22:24.895] box 1 C6:89:5C:19:A7:FF DROPPED 0x16 the sub-master ended it
+[05:22:24.897] box 3 C5:39:7E:E5:21:F5 DROPPED 0x16 the sub-master ended it
+[05:22:24.898] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x16 the sub-master ended it
+[05:22:24.900] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x16 the sub-master ended it
+[05:22:24.902] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x16 the sub-master ended it
+[05:22:24.904] box 14 D1:46:3C:90:0A:02 DROPPED 0x16 the sub-master ended it
+[05:22:24.906] box 4 E7:85:FC:D8:6C:A6 DROPPED 0x22 the Zircon stopped answering
+[05:22:24.907] box 16 C8:CC:77:48:7A:92 DROPPED 0x08 signal lost (no answer in time)
+[05:22:24.908] box 8 FC:F8:B2:B1:19:FC DROPPED 0x08 signal lost (no answer in time)
+[05:22:25.391] BG24 A fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=2 retry=0 fail=0 up=0 denied=0
+[05:22:25.408] BG24 B fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[05:23:25.007] box 4 E7:85:FC:D8:6C:A6 back after 60.1 s
+[05:23:25.008] box 4 E7:85:FC:D8:6C:A6 linked
+[05:23:25.211] box 4 E7:85:FC:D8:6C:A6 DROPPED 0x3E link never got going
+[05:23:25.213] BG24 B fw=0.3.1 hold=1 goconn=1 set=v168 behind=0 silent=0 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[05:23:25.215] BG24 A fw=0.3.1 hold=1 goconn=1 set=v168 behind=0 silent=0 drops rx=0 bad=2 retry=0 fail=0 up=0 denied=0
+[05:23:25.263] box 4 E7:85:FC:D8:6C:A6 back after 0.1 s
+[05:23:25.421] box 8 FC:F8:B2:B1:19:FC back after 60.5 s
+[05:23:25.510] box 8 FC:F8:B2:B1:19:FC linked
+[05:23:25.610] box 8 FC:F8:B2:B1:19:FC DROPPED 0x3E link never got going
+[05:23:26.338] box 18 C9:A6:2C:45:CD:DF back after 61.5 s
+[05:23:26.379] box 18 C9:A6:2C:45:CD:DF linked
+[05:23:26.526] box 18 C9:A6:2C:45:CD:DF DROPPED 0x3E link never got going
+[05:23:26.573] box 18 C9:A6:2C:45:CD:DF DROPPED 0x3E link never got going
+[05:23:26.707] box 18 C9:A6:2C:45:CD:DF back after 0.1 s
+[05:23:27.754] box 15 DD:AF:E4:BA:19:F1 back after 62.9 s
+[05:23:29.136] box 13 F6:00:4D:3E:47:E3 back after 64.2 s
+[05:23:29.750] box 14 D1:46:3C:90:0A:02 back after 64.8 s
+[05:23:29.852] box 14 D1:46:3C:90:0A:02 linked
+[05:23:29.904] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[05:23:30.581] box 11 E2:97:F1:CE:DA:5C back after 65.7 s
+[05:23:30.775] box 11 E2:97:F1:CE:DA:5C DROPPED 0x3E link never got going
+[05:23:30.827] box 11 E2:97:F1:CE:DA:5C back after 0.1 s
+[05:23:31.599] box 17 D2:FE:ED:FF:6B:24 back after 66.7 s
+[05:23:31.798] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x3E link never got going
+[05:23:31.850] box 17 D2:FE:ED:FF:6B:24 back after 0.1 s
+[05:23:32.791] box 3 C5:39:7E:E5:21:F5 back after 67.9 s
+[05:23:32.978] box 3 C5:39:7E:E5:21:F5 DROPPED 0x3E link never got going
+[05:23:33.038] box 3 C5:39:7E:E5:21:F5 back after 0.1 s
+[05:23:33.850] box 7 F8:F0:FE:4F:4B:13 back after 68.9 s
+[05:23:33.957] box 7 F8:F0:FE:4F:4B:13 linked
+[05:23:34.051] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x3E link never got going
+[05:23:36.014] box 1 C6:89:5C:19:A7:FF back after 71.1 s
+[05:23:36.109] box 4 E7:85:FC:D8:6C:A6 DROPPED 0x08 signal lost (no answer in time)
+[05:23:36.920] box 16 C8:CC:77:48:7A:92 back after 72.0 s
+[05:23:38.154] box 10 DE:E5:9D:A0:86:AF back after 73.3 s
+[05:23:39.122] box 12 D6:65:3F:DF:00:18 back after 74.2 s
+[05:23:41.834] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x08 signal lost (no answer in time)
+[05:23:42.165] box ? E2:8C:5E:07:14:A8 back after 77.7 s
+[05:23:42.447] box ? E2:8C:5E:07:14:A8 linked
+[05:23:43.284] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:23:44.960] box 9 CD:D7:F3:60:76:20 back after 80.1 s
+[05:23:45.016] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[05:23:45.020] box 9 CD:D7:F3:60:76:20 back after 0.0 s
+[05:23:45.144] box 17 D2:FE:ED:FF:6B:24 back after 3.3 s
+[05:23:46.411] box 4 E7:85:FC:D8:6C:A6 back after 10.3 s
+[05:23:48.389] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:23:48.720] BG24 A fw=0.3.1 hold=1 goconn=1 set=v168 behind=0 silent=1 drops rx=0 bad=4 retry=0 fail=0 up=0 denied=0
+[05:23:48.765] BG24 A fw=0.3.1 hold=1 goconn=1 set=v168 behind=0 silent=0 drops rx=0 bad=4 retry=0 fail=0 up=0 denied=0
+[05:23:48.804] box 2 D8:F0:9C:A0:F7:85 back after 83.9 s
+[05:23:49.586] box ? E2:8C:5E:07:14:A8 back after 1.2 s
+[05:23:49.869] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:23:49.871] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:23:50.134] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:23:50.135] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:23:51.099] box 1 C6:89:5C:19:A7:FF DROPPED 0x08 signal lost (no answer in time)
+[05:23:53.269] box 11 E2:97:F1:CE:DA:5C DROPPED 0x08 signal lost (no answer in time)
+[05:23:53.352] box 1 C6:89:5C:19:A7:FF back after 2.3 s
+[05:23:53.524] box 1 C6:89:5C:19:A7:FF DROPPED 0x3E link never got going
+[05:23:54.095] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:23:54.132] box 1 C6:89:5C:19:A7:FF back after 0.6 s
+[05:23:54.991] box ? E2:8C:5E:07:14:A8 back after 0.9 s
+[05:23:55.064] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:23:55.199] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:23:55.420] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:23:55.533] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:23:57.159] box 11 E2:97:F1:CE:DA:5C back after 3.9 s
+[05:23:57.314] box 11 E2:97:F1:CE:DA:5C DROPPED 0x3E link never got going
+[05:23:57.461] box 11 E2:97:F1:CE:DA:5C back after 0.1 s
+[05:23:57.880] box 3 C5:39:7E:E5:21:F5 DROPPED 0x08 signal lost (no answer in time)
+[05:23:59.305] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:24:01.091] box 3 C5:39:7E:E5:21:F5 back after 3.2 s
+[05:24:01.290] box 3 C5:39:7E:E5:21:F5 DROPPED 0x3E link never got going
+[05:24:01.305] box 3 C5:39:7E:E5:21:F5 back after 0.0 s
+[05:24:02.120] box ? E2:8C:5E:07:14:A8 back after 2.8 s
+[05:24:02.261] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:24:02.374] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:24:05.766] BG24 A fw=0.3.1 hold=1 goconn=1 set=v168 behind=0 silent=1 drops rx=0 bad=6 retry=0 fail=0 up=0 denied=0
+[05:24:06.681] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:24:06.682] BG24 A fw=0.3.1 hold=1 goconn=1 set=v168 behind=0 silent=0 drops rx=0 bad=6 retry=0 fail=0 up=0 denied=0
+[05:24:09.588] box ? E2:8C:5E:07:14:A8 back after 2.9 s
+[05:24:09.800] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:24:09.812] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:24:10.066] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:24:10.169] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:24:14.059] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:24:14.772] box ? E2:8C:5E:07:14:A8 back after 0.7 s
+[05:24:14.958] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:24:15.016] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:24:19.009] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:24:22.282] box ? E2:8C:5E:07:14:A8 back after 3.3 s
+[05:24:22.453] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:24:22.955] box ? E2:8C:5E:07:14:A8 back after 0.5 s
+[05:24:26.811] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:24:27.575] box ? E2:8C:5E:07:14:A8 back after 0.8 s
+[05:24:32.077] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:24:35.618] box ? E2:8C:5E:07:14:A8 back after 3.5 s
+[05:24:39.030] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:24:40.311] box ? E2:8C:5E:07:14:A8 back after 1.3 s
+[05:24:44.320] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:24:45.231] box ? E2:8C:5E:07:14:A8 back after 0.9 s
+[05:24:49.437] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:24:51.673] box ? E2:8C:5E:07:14:A8 back after 2.2 s
+[05:24:51.824] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:24:52.050] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[05:24:55.632] BG24 B fw=0.3.1 hold=1 goconn=1 set=v169 behind=0 silent=0 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[05:24:55.633] BG24 A fw=0.3.1 hold=1 goconn=1 set=v169 behind=0 silent=0 drops rx=0 bad=8 retry=0 fail=0 up=0 denied=0
+[05:24:55.768] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:24:56.738] box ? E2:8C:5E:07:14:A8 back after 1.0 s
+[05:24:56.793] box ? E2:8C:5E:07:14:A8 linked
+[05:24:56.944] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:24:58.839] BG24 B fw=0.3.1 hold=1 goconn=1 set=v169 behind=0 silent=1 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[05:24:59.015] BG24 A fw=0.3.1 hold=1 goconn=1 set=v169 behind=0 silent=12 drops rx=0 bad=8 retry=0 fail=0 up=0 denied=0
+[05:24:59.887] BG24 B fw=0.3.1 hold=1 goconn=1 set=v169 behind=0 silent=0 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[05:25:00.357] BG24 A fw=0.3.1 hold=1 goconn=1 set=v169 behind=0 silent=0 drops rx=0 bad=8 retry=0 fail=0 up=0 denied=0
+[05:25:01.767] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:25:04.019] box ? E2:8C:5E:07:14:A8 back after 2.3 s
+[05:25:04.180] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:04.282] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:25:04.438] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:04.527] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:25:08.530] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:25:09.437] box ? E2:8C:5E:07:14:A8 back after 0.9 s
+[05:25:13.396] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:25:13.502] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:25:13.688] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:13.748] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:25:13.941] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:14.003] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:25:18.043] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:25:21.116] box ? E2:8C:5E:07:14:A8 back after 3.1 s
+[05:25:21.117] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:21.218] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:25:21.389] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:21.475] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:25:21.646] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:21.899] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:25:22.082] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:22.144] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:25:22.342] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:22.409] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:25:22.619] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:22.954] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:25:23.060] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:23.163] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:25:23.374] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:23.422] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:25:27.464] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:25:29.917] box ? E2:8C:5E:07:14:A8 back after 2.5 s
+[05:25:30.121] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:30.143] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:25:30.327] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:30.386] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:25:30.556] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:30.943] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[05:25:31.049] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:31.219] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[05:25:31.352] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:31.408] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:25:31.612] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:31.887] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:25:32.067] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:32.335] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:25:36.392] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:25:38.623] box ? E2:8C:5E:07:14:A8 back after 2.2 s
+[05:25:42.634] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:25:42.992] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[05:25:43.185] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:43.245] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:25:43.485] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:43.492] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:25:44.311] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:45.955] box ? E2:8C:5E:07:14:A8 back after 1.6 s
+[05:25:45.956] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:45.957] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:25:45.958] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:45.959] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:25:45.960] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:45.964] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:25:49.598] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:25:50.318] box ? E2:8C:5E:07:14:A8 back after 0.7 s
+[05:25:50.518] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:50.825] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:25:50.914] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:51.176] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:25:51.343] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:51.584] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[05:25:55.669] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:25:58.553] box ? E2:8C:5E:07:14:A8 back after 2.9 s
+[05:25:58.610] box ? E2:8C:5E:07:14:A8 linked
+[05:25:58.707] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:25:59.478] box 8 FC:F8:B2:B1:19:FC DROPPED 0x08 signal lost (no answer in time)
+[05:26:02.027] box 8 FC:F8:B2:B1:19:FC back after 2.5 s
+[05:26:02.192] box 8 FC:F8:B2:B1:19:FC DROPPED 0x3E link never got going
+[05:26:02.193] box 8 FC:F8:B2:B1:19:FC back after 0.0 s
+[05:26:02.381] box 8 FC:F8:B2:B1:19:FC linked
+[05:26:02.383] box 8 FC:F8:B2:B1:19:FC DROPPED 0x3E link never got going
+[05:26:02.589] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:26:03.716] box ? E2:8C:5E:07:14:A8 back after 1.1 s
+[05:26:05.671] BG24 A fw=0.3.1 hold=1 goconn=1 set=v169 behind=0 silent=0 drops rx=0 bad=9 retry=0 fail=0 up=0 denied=0
+[05:26:07.654] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:26:07.978] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:26:08.170] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:08.284] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:26:08.426] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:09.039] box ? E2:8C:5E:07:14:A8 back after 0.6 s
+[05:26:13.050] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:26:15.697] box ? E2:8C:5E:07:14:A8 back after 2.6 s
+[05:26:19.688] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:26:19.999] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:26:20.166] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:20.356] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[05:26:20.476] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:20.966] box ? E2:8C:5E:07:14:A8 back after 0.5 s
+[05:26:21.175] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:21.225] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:26:21.432] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:21.640] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[05:26:21.809] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:22.099] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:26:22.199] box ? E2:8C:5E:07:14:A8 linked
+[05:26:22.243] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:22.878] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x08 signal lost (no answer in time)
+[05:26:23.631] box 2 D8:F0:9C:A0:F7:85 back after 0.8 s
+[05:26:26.397] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:26:28.800] box ? E2:8C:5E:07:14:A8 back after 2.4 s
+[05:26:28.953] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:29.075] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:26:33.425] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:26:36.446] box ? E2:8C:5E:07:14:A8 back after 3.0 s
+[05:26:36.702] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:36.801] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:26:36.853] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:36.894] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:26:37.047] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:37.420] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[05:26:37.610] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:37.832] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[05:26:38.034] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:38.380] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:26:38.535] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:38.650] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:26:38.792] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:39.171] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[05:26:39.250] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:39.523] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:26:39.767] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:39.771] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:26:39.935] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:40.445] box ? E2:8C:5E:07:14:A8 back after 0.5 s
+[05:26:40.629] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:40.677] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:26:40.891] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:40.952] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:26:41.143] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:41.455] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:26:41.651] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:41.812] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[05:26:42.011] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:42.012] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:26:42.274] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:42.472] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[05:26:42.648] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:42.831] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[05:26:42.948] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:43.052] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:26:43.187] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:43.499] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:26:43.927] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:43.928] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:26:44.210] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:44.211] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[05:26:48.173] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:26:49.025] box ? E2:8C:5E:07:14:A8 back after 0.9 s
+[05:26:50.386] box ? E2:8C:5E:07:14:A8 linked
+[05:26:50.388] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:53.456] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:26:54.607] box ? E2:8C:5E:07:14:A8 back after 1.2 s
+[05:26:54.608] box ? E2:8C:5E:07:14:A8 linked
+[05:26:55.016] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:55.807] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:58.933] box ? E2:8C:5E:07:14:A8 back after 3.1 s
+[05:26:58.971] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:59.059] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:26:59.233] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:26:59.442] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[05:27:03.229] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:27:06.143] box ? E2:8C:5E:07:14:A8 back after 2.9 s
+[05:27:06.198] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:27:06.300] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:27:10.950] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:27:11.049] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[05:27:11.157] box ? E2:8C:5E:07:14:A8 linked
+[05:27:11.250] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:27:15.307] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:27:18.565] box ? E2:8C:5E:07:14:A8 back after 3.3 s
+[05:27:18.725] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[05:27:18.997] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[05:27:23.553] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:27:24.352] box ? E2:8C:5E:07:14:A8 back after 0.8 s
+[05:27:28.361] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:27:31.442] box ? E2:8C:5E:07:14:A8 back after 3.1 s
+[05:27:35.639] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:27:37.057] box ? E2:8C:5E:07:14:A8 back after 1.4 s
+[05:27:40.178] box 3 C5:39:7E:E5:21:F5 DROPPED 0x08 signal lost (no answer in time)
+[05:27:41.124] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[05:27:41.168] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x16 the sub-master ended it
+[05:27:41.265] box 16 C8:CC:77:48:7A:92 DROPPED 0x16 the sub-master ended it
+[05:27:41.272] box 13 F6:00:4D:3E:47:E3 DROPPED 0x16 the sub-master ended it
+[05:27:41.273] box 18 C9:A6:2C:45:CD:DF DROPPED 0x16 the sub-master ended it
+[05:27:41.273] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x16 the sub-master ended it
+[05:27:41.274] box 8 FC:F8:B2:B1:19:FC DROPPED 0x16 the sub-master ended it
+[05:27:41.275] box 14 D1:46:3C:90:0A:02 DROPPED 0x16 the sub-master ended it
+[05:27:41.275] box 10 DE:E5:9D:A0:86:AF DROPPED 0x16 the sub-master ended it
+[05:27:41.276] box 12 D6:65:3F:DF:00:18 DROPPED 0x16 the sub-master ended it
+[05:27:41.276] box 1 C6:89:5C:19:A7:FF DROPPED 0x16 the sub-master ended it
+[05:27:41.276] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x16 the sub-master ended it
+[05:27:41.277] box 4 E7:85:FC:D8:6C:A6 DROPPED 0x16 the sub-master ended it
+[05:27:41.277] box 11 E2:97:F1:CE:DA:5C DROPPED 0x16 the sub-master ended it
+[05:27:41.403] BG24 A fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=10 retry=0 fail=0 up=0 denied=0
+[05:27:41.404] BG24 B fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[05:27:41.521] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x08 signal lost (no answer in time)
+[05:27:41.523] box 9 CD:D7:F3:60:76:20 DROPPED 0x08 signal lost (no answer in time)
+[08:02:28.554] P4 fw=0.4.7 c6=0.0.0 caps=0xC5 reset=3 slot=0 released=0 qfull=0 big=0 uartovf=0/0
+[08:02:28.556] BG24 B fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[08:02:28.557] BG24 A fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=10 retry=0 fail=0 up=0 denied=0
+[08:03:00.007] P4 fw=0.4.7 c6=0.0.0 caps=0xC7 reset=3 slot=0 released=0 qfull=0 big=0 uartovf=0/0
+[10:25:12.177] P4 fw=0.4.7 c6=0.0.0 caps=0xC5 reset=3 slot=0 released=0 qfull=0 big=0 uartovf=0/0
+[10:25:12.178] BG24 A fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=10 retry=0 fail=0 up=0 denied=0
+[10:25:12.179] BG24 B fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[10:26:02.702] P4 fw=0.4.7 c6=0.0.0 caps=0xC7 reset=3 slot=0 released=0 qfull=0 big=0 uartovf=0/0
+[12:14:46.947] P4 fw=0.4.7 c6=0.0.0 caps=0xC5 reset=3 slot=0 released=0 qfull=0 big=0 uartovf=0/0
+[12:14:46.953] BG24 B fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[12:14:46.954] BG24 A fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=10 retry=0 fail=0 up=0 denied=0
+[12:15:06.546] P4 fw=0.4.7 c6=0.0.0 caps=0xC7 reset=3 slot=0 released=0 qfull=0 big=0 uartovf=0/0
+[13:25:18.229] P4 fw=0.4.7 c6=0.0.0 caps=0xC5 reset=3 slot=0 released=0 qfull=0 big=0 uartovf=0/0
+[13:25:18.234] BG24 B fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[13:25:18.236] BG24 A fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=10 retry=0 fail=0 up=0 denied=0
+[13:26:08.441] P4 fw=0.4.7 c6=0.0.0 caps=0xC7 reset=3 slot=0 released=0 qfull=0 big=0 uartovf=0/0
+[15:11:04.337] FEED down (closed by the app): grant ends in 10 s unless the app is back
+[15:11:23.486] FEED up
+[15:13:44.109] box 10 DE:E5:9D:A0:86:AF back after 35162.8 s
+[15:13:44.261] box 9 CD:D7:F3:60:76:20 back after 35162.7 s
+[15:13:44.262] box 1 C6:89:5C:19:A7:FF back after 35163.0 s
+[15:13:44.263] box 17 D2:FE:ED:FF:6B:24 back after 35163.0 s
+[15:13:44.335] box 8 FC:F8:B2:B1:19:FC back after 35163.1 s
+[15:13:44.364] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[15:13:44.364] box ? E2:8C:5E:07:14:A8 back after 35163.2 s
+[15:13:44.421] BG24 A fw=0.3.1 hold=1 goconn=1 set=v192 behind=0 silent=0 drops rx=0 bad=10 retry=0 fail=0 up=0 denied=0
+[15:13:44.476] box 7 F8:F0:FE:4F:4B:13 back after 35163.0 s
+[15:13:44.478] BG24 B fw=0.3.1 hold=1 goconn=1 set=v192 behind=0 silent=0 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[15:13:44.479] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x3E link never got going
+[15:13:44.479] box 2 D8:F0:9C:A0:F7:85 back after 35163.3 s
+[15:13:44.480] box 8 FC:F8:B2:B1:19:FC DROPPED 0x3E link never got going
+[15:13:44.579] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:13:44.621] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x3E link never got going
+[15:13:44.621] box 11 E2:97:F1:CE:DA:5C back after 35163.3 s
+[15:13:44.631] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x3E link never got going
+[15:13:45.081] box 13 F6:00:4D:3E:47:E3 back after 35163.8 s
+[15:13:45.148] box 9 CD:D7:F3:60:76:20 back after 0.8 s
+[15:13:45.338] box 13 F6:00:4D:3E:47:E3 DROPPED 0x3E link never got going
+[15:13:45.339] box 2 D8:F0:9C:A0:F7:85 back after 0.7 s
+[15:13:45.339] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[15:13:45.441] box 18 C9:A6:2C:45:CD:DF back after 35164.2 s
+[15:13:45.443] box 3 C5:39:7E:E5:21:F5 back after 35165.3 s
+[15:13:45.490] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x3E link never got going
+[15:13:45.539] box ? E2:8C:5E:07:14:A8 back after 1.0 s
+[15:13:45.608] box 18 C9:A6:2C:45:CD:DF DROPPED 0x3E link never got going
+[15:13:45.648] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:13:45.694] box 17 D2:FE:ED:FF:6B:24 back after 1.2 s
+[15:13:45.872] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x3E link never got going
+[15:13:46.117] box 15 DD:AF:E4:BA:19:F1 back after 35164.8 s
+[15:13:46.120] box ? E2:8C:5E:07:14:A8 back after 0.5 s
+[15:13:46.120] box 12 D6:65:3F:DF:00:18 back after 35164.8 s
+[15:13:46.176] box 8 FC:F8:B2:B1:19:FC back after 1.7 s
+[15:13:46.219] box 12 D6:65:3F:DF:00:18 linked
+[15:13:46.308] box 2 D8:F0:9C:A0:F7:85 back after 0.8 s
+[15:13:46.308] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:13:46.309] box 12 D6:65:3F:DF:00:18 DROPPED 0x3E link never got going
+[15:13:46.630] box 7 F8:F0:FE:4F:4B:13 back after 2.0 s
+[15:13:47.194] box 14 D1:46:3C:90:0A:02 back after 35165.9 s
+[15:13:47.393] box 16 C8:CC:77:48:7A:92 back after 35166.1 s
+[15:13:47.402] box 17 D2:FE:ED:FF:6B:24 back after 1.5 s
+[15:13:47.484] box 13 F6:00:4D:3E:47:E3 back after 2.1 s
+[15:13:47.592] box 9 CD:D7:F3:60:76:20 back after 2.3 s
+[15:13:47.594] box 18 C9:A6:2C:45:CD:DF back after 2.0 s
+[15:13:48.433] box ? E2:8C:5E:07:14:A8 back after 2.1 s
+[15:13:48.517] box 4 E7:85:FC:D8:6C:A6 back after 35167.2 s
+[15:13:49.806] box 10 DE:E5:9D:A0:86:AF DROPPED 0x08 signal lost (no answer in time)
+[15:13:52.358] BG24 A fw=0.3.1 hold=1 goconn=1 set=v192 behind=0 silent=1 drops rx=0 bad=10 retry=0 fail=0 up=0 denied=0
+[15:13:53.021] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x08 signal lost (no answer in time)
+[15:13:53.500] box ? E2:8C:5E:07:14:A8 linked
+[15:13:54.923] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:13:54.927] box 3 C5:39:7E:E5:21:F5 linked
+[15:13:54.929] box 8 FC:F8:B2:B1:19:FC linked
+[15:13:54.930] box 12 D6:65:3F:DF:00:18 back after 8.6 s
+[15:13:54.931] box 2 D8:F0:9C:A0:F7:85 linked
+[15:13:54.932] box 7 F8:F0:FE:4F:4B:13 linked
+[15:13:54.935] box 14 D1:46:3C:90:0A:02 linked
+[15:13:54.937] box 16 C8:CC:77:48:7A:92 linked
+[15:13:54.947] box 17 D2:FE:ED:FF:6B:24 linked
+[15:13:54.949] box 13 F6:00:4D:3E:47:E3 linked
+[15:13:54.952] box 9 CD:D7:F3:60:76:20 linked
+[15:13:54.954] box 18 C9:A6:2C:45:CD:DF linked
+[15:13:54.956] box 4 E7:85:FC:D8:6C:A6 linked
+[15:13:54.957] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:13:54.959] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:13:54.969] box 15 DD:AF:E4:BA:19:F1 back after 1.9 s
+[15:13:54.970] box 10 DE:E5:9D:A0:86:AF back after 5.2 s
+[15:13:54.971] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[15:13:54.973] box 15 DD:AF:E4:BA:19:F1 back after 0.0 s
+[15:13:55.029] BG24 A fw=0.3.1 hold=1 goconn=1 set=v192 behind=0 silent=0 drops rx=0 bad=10 retry=0 fail=0 up=0 denied=0
+[15:13:57.524] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:13:57.530] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:13:57.746] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:13:57.829] box 1 C6:89:5C:19:A7:FF DROPPED 0x08 signal lost (no answer in time)
+[15:13:57.835] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:13:57.981] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:13:58.804] box ? E2:8C:5E:07:14:A8 back after 0.8 s
+[15:13:58.808] box 1 C6:89:5C:19:A7:FF back after 1.0 s
+[15:13:59.988] box 10 DE:E5:9D:A0:86:AF DROPPED 0x08 signal lost (no answer in time)
+[15:14:01.013] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x08 signal lost (no answer in time)
+[15:14:01.222] box 15 DD:AF:E4:BA:19:F1 back after 0.2 s
+[15:14:01.327] box 10 DE:E5:9D:A0:86:AF back after 1.3 s
+[15:14:01.379] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[15:14:01.382] box 15 DD:AF:E4:BA:19:F1 back after 0.0 s
+[15:14:02.244] box ? E2:8C:5E:07:14:A8 linked
+[15:14:02.435] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:02.640] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[15:14:03.070] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:03.071] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:14:03.588] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:14:03.590] BG24 A fw=0.3.1 hold=1 goconn=1 set=v192 behind=0 silent=1 drops rx=0 bad=10 retry=0 fail=0 up=0 denied=0
+[15:14:03.594] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:03.597] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:14:03.598] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:03.600] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:14:03.678] BG24 A fw=0.3.1 hold=1 goconn=1 set=v192 behind=0 silent=0 drops rx=0 bad=10 retry=0 fail=0 up=0 denied=0
+[15:14:03.992] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:04.246] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[15:14:04.541] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:04.921] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[15:14:05.714] BG24 B fw=0.3.1 hold=1 goconn=1 set=v192 behind=0 silent=1 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[15:14:10.554] BG24 B fw=0.3.1 hold=1 goconn=1 set=v192 behind=0 silent=0 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[15:14:10.588] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x08 signal lost (no answer in time)
+[15:14:10.597] box 15 DD:AF:E4:BA:19:F1 back after 0.0 s
+[15:14:10.606] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[15:14:10.613] box 15 DD:AF:E4:BA:19:F1 back after 0.0 s
+[15:14:10.621] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[15:14:10.623] box 15 DD:AF:E4:BA:19:F1 back after 0.0 s
+[15:14:10.626] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[15:14:10.635] box 15 DD:AF:E4:BA:19:F1 back after 0.0 s
+[15:14:10.637] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:14:10.639] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:14:10.652] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[15:14:10.653] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:10.655] box 15 DD:AF:E4:BA:19:F1 back after 0.0 s
+[15:14:10.656] box 11 E2:97:F1:CE:DA:5C DROPPED 0x08 signal lost (no answer in time)
+[15:14:10.657] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:14:10.659] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[15:14:10.660] box 15 DD:AF:E4:BA:19:F1 back after 0.0 s
+[15:14:10.669] box 11 E2:97:F1:CE:DA:5C back after 0.0 s
+[15:14:13.136] box ? E2:8C:5E:07:14:A8 linked
+[15:14:13.313] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:13.453] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:14:13.608] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:13.610] BG24 B fw=0.3.1 hold=1 goconn=1 set=v192 behind=0 silent=1 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[15:14:13.815] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:14:13.823] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:14:14.582] BG24 B fw=0.3.1 hold=1 goconn=1 set=v192 behind=0 silent=0 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[15:14:14.849] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x08 signal lost (no answer in time)
+[15:14:17.541] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:14:18.019] box ? E2:8C:5E:07:14:A8 back after 0.5 s
+[15:14:18.021] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:18.124] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:14:21.192] box 15 DD:AF:E4:BA:19:F1 back after 6.3 s
+[15:14:21.454] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[15:14:21.493] box 15 DD:AF:E4:BA:19:F1 back after 0.0 s
+[15:14:21.591] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[15:14:21.752] box 15 DD:AF:E4:BA:19:F1 back after 0.2 s
+[15:14:22.310] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:14:25.387] box ? E2:8C:5E:07:14:A8 back after 3.1 s
+[15:14:25.801] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:25.803] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:14:27.731] box 10 DE:E5:9D:A0:86:AF DROPPED 0x08 signal lost (no answer in time)
+[15:14:29.577] box 10 DE:E5:9D:A0:86:AF back after 1.8 s
+[15:14:29.687] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:14:29.788] box 10 DE:E5:9D:A0:86:AF DROPPED 0x3E link never got going
+[15:14:29.890] box 10 DE:E5:9D:A0:86:AF back after 0.1 s
+[15:14:30.603] box ? E2:8C:5E:07:14:A8 back after 0.9 s
+[15:14:30.751] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:30.856] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:14:31.008] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:31.124] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:14:31.314] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:31.642] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[15:14:35.638] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:14:38.140] box ? E2:8C:5E:07:14:A8 back after 2.5 s
+[15:14:38.344] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:38.386] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:14:38.596] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:38.688] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:14:38.844] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:39.158] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[15:14:43.344] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:14:46.176] box ? E2:8C:5E:07:14:A8 back after 2.8 s
+[15:14:46.369] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:46.525] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[15:14:50.273] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:14:50.426] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[15:14:50.615] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:50.620] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:14:50.872] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:14:51.081] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[15:14:55.399] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:14:55.597] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[15:14:59.678] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:15:02.961] box ? E2:8C:5E:07:14:A8 back after 3.3 s
+[15:15:03.109] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:15:03.216] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:15:03.370] box ? E2:8C:5E:07:14:A8 linked
+[15:15:03.384] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:15:04.650] BG24 A fw=0.3.1 hold=1 goconn=1 set=v192 behind=0 silent=0 drops rx=0 bad=12 retry=0 fail=0 up=0 denied=0
+[15:15:07.778] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:15:08.294] box ? E2:8C:5E:07:14:A8 back after 0.5 s
+[15:15:12.491] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:15:14.836] BG24 B fw=0.3.1 hold=1 goconn=1 set=v193 behind=0 silent=0 drops rx=0 bad=3 retry=0 fail=0 up=0 denied=0
+[15:15:14.838] BG24 A fw=0.3.1 hold=1 goconn=1 set=v193 behind=0 silent=0 drops rx=0 bad=12 retry=0 fail=0 up=0 denied=0
+[15:15:15.814] box ? E2:8C:5E:07:14:A8 back after 3.3 s
+[15:15:15.869] box ? E2:8C:5E:07:14:A8 linked
+[15:15:15.969] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:15:17.827] BG24 A fw=0.3.1 hold=1 goconn=1 set=v193 behind=0 silent=9 drops rx=0 bad=12 retry=0 fail=0 up=0 denied=0
+[15:15:19.655] BG24 A fw=0.3.1 hold=1 goconn=1 set=v193 behind=0 silent=0 drops rx=0 bad=12 retry=0 fail=0 up=0 denied=0
+[15:15:20.334] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:15:20.993] box ? E2:8C:5E:07:14:A8 back after 0.7 s
+[15:15:21.195] box ? E2:8C:5E:07:14:A8 linked
+[15:15:21.199] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:15:24.994] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:15:28.261] box ? E2:8C:5E:07:14:A8 back after 3.3 s
+[15:15:28.414] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:15:28.566] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[15:15:33.333] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:15:33.586] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[15:15:37.642] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:15:38.212] box ? E2:8C:5E:07:14:A8 back after 0.6 s
+[15:15:42.512] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:15:45.379] box ? E2:8C:5E:07:14:A8 back after 2.9 s
+[15:15:49.472] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:15:51.304] box ? E2:8C:5E:07:14:A8 back after 1.8 s
+[15:15:51.304] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:15:51.305] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:15:51.973] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:15:53.556] box ? E2:8C:5E:07:14:A8 back after 1.6 s
+[15:15:53.563] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:15:53.563] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:15:55.556] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:15:58.062] box ? E2:8C:5E:07:14:A8 back after 2.5 s
+[15:15:58.174] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:15:58.307] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:15:58.473] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:15:58.516] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:15:58.673] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:15:58.971] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[15:15:59.243] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:15:59.243] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:15:59.385] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:15:59.491] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:15:59.638] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:00.012] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[15:16:04.013] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:16:06.551] box ? E2:8C:5E:07:14:A8 back after 2.5 s
+[15:16:06.662] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:06.717] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:16:06.967] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:06.977] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:16:07.230] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:07.621] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[15:16:07.736] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:07.831] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:16:07.993] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:08.105] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:16:12.128] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:16:14.592] box ? E2:8C:5E:07:14:A8 back after 2.5 s
+[15:16:14.763] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:14.848] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:16:15.051] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:15.204] BG24 B fw=0.3.1 hold=1 goconn=1 set=v193 behind=0 silent=0 drops rx=0 bad=4 retry=0 fail=0 up=0 denied=0
+[15:16:15.267] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[15:16:19.153] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:16:19.521] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[15:16:19.666] BG24 A fw=0.3.1 hold=1 goconn=1 set=v193 behind=0 silent=0 drops rx=0 bad=13 retry=0 fail=0 up=0 denied=0
+[15:16:19.667] box ? E2:8C:5E:07:14:A8 linked
+[15:16:19.668] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:24.530] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:16:26.884] box ? E2:8C:5E:07:14:A8 back after 2.4 s
+[15:16:27.090] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:27.133] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:16:27.295] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:28.010] box ? E2:8C:5E:07:14:A8 back after 0.7 s
+[15:16:31.448] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:16:32.172] box ? E2:8C:5E:07:14:A8 back after 0.7 s
+[15:16:32.367] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:32.520] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[15:16:32.663] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:33.089] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[15:16:37.392] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:16:39.673] box ? E2:8C:5E:07:14:A8 back after 2.3 s
+[15:16:39.833] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:39.954] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:16:40.141] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:40.217] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:16:44.547] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:16:44.749] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[15:16:48.893] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:16:52.121] box ? E2:8C:5E:07:14:A8 back after 3.2 s
+[15:16:52.275] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:52.326] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:16:52.530] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:52.737] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[15:16:57.090] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:16:57.360] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[15:16:57.548] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:16:58.064] box ? E2:8C:5E:07:14:A8 back after 0.5 s
+[15:17:01.539] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:17:04.726] box ? E2:8C:5E:07:14:A8 back after 3.2 s
+[15:17:04.921] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:17:05.437] box ? E2:8C:5E:07:14:A8 back after 0.5 s
+[15:17:09.234] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:17:10.087] box ? E2:8C:5E:07:14:A8 back after 0.9 s
+[15:17:10.201] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:17:10.361] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[15:17:10.498] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:17:10.516] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:17:15.484] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:17:17.888] box ? E2:8C:5E:07:14:A8 back after 2.4 s
+[15:17:17.888] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:17:17.893] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:17:22.389] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:17:22.698] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[15:17:22.848] box ? E2:8C:5E:07:14:A8 linked
+[15:17:22.895] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:17:27.309] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:17:30.111] box ? E2:8C:5E:07:14:A8 back after 2.8 s
+[15:17:30.333] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:17:30.365] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:17:30.523] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:17:30.733] box ? E2:8C:5E:07:14:A8 back after 0.2 s
+[15:17:34.618] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:17:35.230] box ? E2:8C:5E:07:14:A8 back after 0.6 s
+[15:17:35.437] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:17:35.457] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:17:35.655] box ? E2:8C:5E:07:14:A8 linked
+[15:17:35.701] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:17:40.052] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:17:42.500] box ? E2:8C:5E:07:14:A8 back after 2.4 s
+[15:17:42.706] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:17:42.759] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:17:42.910] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:17:43.227] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[15:17:47.024] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:17:48.189] box ? E2:8C:5E:07:14:A8 back after 1.2 s
+[15:17:48.196] box ? E2:8C:5E:07:14:A8 linked
+[15:17:48.197] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:17:53.418] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:17:55.519] box ? E2:8C:5E:07:14:A8 back after 2.1 s
+[15:17:55.521] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:17:55.524] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:17:59.200] BG24 B fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=4 retry=0 fail=0 up=0 denied=0
+[15:17:59.365] BG24 A fw=0.3.1 hold=1 goconn=0 set=v193 behind=0 silent=0 drops rx=0 bad=14 retry=0 fail=0 up=0 denied=0
+[15:17:59.415] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:17:59.703] box 3 C5:39:7E:E5:21:F5 DROPPED 0x16 the sub-master ended it
+[15:17:59.705] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x16 the sub-master ended it
+[15:17:59.705] box 14 D1:46:3C:90:0A:02 DROPPED 0x16 the sub-master ended it
+[15:17:59.706] box 9 CD:D7:F3:60:76:20 DROPPED 0x16 the sub-master ended it
+[15:17:59.706] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x16 the sub-master ended it
+[15:17:59.708] box 13 F6:00:4D:3E:47:E3 DROPPED 0x16 the sub-master ended it
+[15:17:59.708] box 16 C8:CC:77:48:7A:92 DROPPED 0x16 the sub-master ended it
+[15:17:59.709] box 12 D6:65:3F:DF:00:18 DROPPED 0x16 the sub-master ended it
+[15:17:59.710] box 18 C9:A6:2C:45:CD:DF DROPPED 0x16 the sub-master ended it
+[15:17:59.711] box 8 FC:F8:B2:B1:19:FC DROPPED 0x16 the sub-master ended it
+[15:17:59.712] box 10 DE:E5:9D:A0:86:AF DROPPED 0x16 the sub-master ended it
+[15:17:59.713] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x16 the sub-master ended it
+[15:17:59.713] box 1 C6:89:5C:19:A7:FF DROPPED 0x16 the sub-master ended it
+[15:17:59.714] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x16 the sub-master ended it
+[15:17:59.715] box 4 E7:85:FC:D8:6C:A6 DROPPED 0x16 the sub-master ended it
+[15:17:59.716] box 11 E2:97:F1:CE:DA:5C DROPPED 0x16 the sub-master ended it
+[15:18:00.393] BG24 A fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=14 retry=0 fail=0 up=0 denied=0
+[15:45:33.686] FEED down (closed by the app): grant ends in 10 s unless the app is back
+[15:45:52.818] FEED up
+[15:48:13.513] box 11 E2:97:F1:CE:DA:5C back after 1813.8 s
+[15:48:13.517] box 4 E7:85:FC:D8:6C:A6 back after 1813.8 s
+[15:48:13.619] box 4 E7:85:FC:D8:6C:A6 linked
+[15:48:13.620] box 14 D1:46:3C:90:0A:02 back after 1813.9 s
+[15:48:13.620] box 17 D2:FE:ED:FF:6B:24 back after 1813.9 s
+[15:48:13.720] box 4 E7:85:FC:D8:6C:A6 DROPPED 0x3E link never got going
+[15:48:13.722] box 15 DD:AF:E4:BA:19:F1 back after 1814.0 s
+[15:48:13.763] box 3 C5:39:7E:E5:21:F5 back after 1814.1 s
+[15:48:13.764] box 16 C8:CC:77:48:7A:92 back after 1814.1 s
+[15:48:13.823] BG24 A fw=0.3.1 hold=1 goconn=1 set=v11 behind=0 silent=0 drops rx=0 bad=14 retry=0 fail=0 up=0 denied=0
+[15:48:13.863] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x3E link never got going
+[15:48:13.864] BG24 B fw=0.3.1 hold=1 goconn=1 set=v11 behind=0 silent=0 drops rx=0 bad=4 retry=0 fail=0 up=0 denied=0
+[15:48:13.865] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[15:48:13.865] box 7 F8:F0:FE:4F:4B:13 back after 1814.2 s
+[15:48:13.981] box 16 C8:CC:77:48:7A:92 DROPPED 0x3E link never got going
+[15:48:14.021] box 12 D6:65:3F:DF:00:18 back after 1814.3 s
+[15:48:14.027] box 16 C8:CC:77:48:7A:92 back after 0.0 s
+[15:48:14.081] box 16 C8:CC:77:48:7A:92 linked
+[15:48:14.276] box 16 C8:CC:77:48:7A:92 DROPPED 0x3E link never got going
+[15:48:14.480] box 17 D2:FE:ED:FF:6B:24 back after 0.6 s
+[15:48:14.481] box ? E2:8C:5E:07:14:A8 back after 1815.1 s
+[15:48:14.582] box 10 DE:E5:9D:A0:86:AF back after 1814.9 s
+[15:48:14.647] box 2 D8:F0:9C:A0:F7:85 back after 1814.9 s
+[15:48:14.835] box 10 DE:E5:9D:A0:86:AF DROPPED 0x3E link never got going
+[15:48:14.836] box 13 F6:00:4D:3E:47:E3 back after 1815.1 s
+[15:48:14.900] box 10 DE:E5:9D:A0:86:AF back after 0.1 s
+[15:48:15.006] box 13 F6:00:4D:3E:47:E3 DROPPED 0x3E link never got going
+[15:48:15.054] box 9 CD:D7:F3:60:76:20 back after 1815.3 s
+[15:48:15.296] box 8 FC:F8:B2:B1:19:FC back after 1815.6 s
+[15:48:15.620] box 18 C9:A6:2C:45:CD:DF back after 1815.9 s
+[15:48:15.871] box 13 F6:00:4D:3E:47:E3 back after 0.9 s
+[15:48:16.113] box 15 DD:AF:E4:BA:19:F1 back after 2.2 s
+[15:48:16.985] box 1 C6:89:5C:19:A7:FF back after 1817.3 s
+[15:48:18.075] BG24 A fw=0.3.1 hold=1 goconn=1 set=v11 behind=0 silent=1 drops rx=0 bad=14 retry=0 fail=0 up=0 denied=0
+[15:48:19.153] box ? E2:8C:5E:07:14:A8 linked
+[15:48:19.363] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:48:19.368] BG24 A fw=0.3.1 hold=1 goconn=1 set=v11 behind=0 silent=0 drops rx=0 bad=14 retry=0 fail=0 up=0 denied=0
+[15:48:19.371] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:48:19.665] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:48:21.869] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x08 signal lost (no answer in time)
+[15:48:22.055] BG24 A fw=0.3.1 hold=1 goconn=1 set=v11 behind=0 silent=1 drops rx=0 bad=14 retry=0 fail=0 up=0 denied=0
+[15:48:22.057] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x08 signal lost (no answer in time)
+[15:48:22.063] box 9 CD:D7:F3:60:76:20 DROPPED 0x08 signal lost (no answer in time)
+[15:48:22.259] box 7 F8:F0:FE:4F:4B:13 back after 0.4 s
+[15:48:22.264] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x3E link never got going
+[15:48:22.265] box 3 C5:39:7E:E5:21:F5 DROPPED 0x08 signal lost (no answer in time)
+[15:48:22.267] box 7 F8:F0:FE:4F:4B:13 back after 0.0 s
+[15:48:22.636] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x3E link never got going
+[15:48:22.637] box 15 DD:AF:E4:BA:19:F1 linked
+[15:48:22.637] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[15:48:22.638] box 15 DD:AF:E4:BA:19:F1 back after 0.0 s
+[15:48:22.847] BG24 A fw=0.3.1 hold=1 goconn=1 set=v11 behind=0 silent=0 drops rx=0 bad=14 retry=0 fail=0 up=0 denied=0
+[15:48:22.848] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x08 signal lost (no answer in time)
+[15:48:22.884] box 7 F8:F0:FE:4F:4B:13 back after 0.2 s
+[15:48:22.886] box 15 DD:AF:E4:BA:19:F1 back after 0.0 s
+[15:48:22.943] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[15:48:22.944] box 3 C5:39:7E:E5:21:F5 back after 0.7 s
+[15:48:23.185] box 3 C5:39:7E:E5:21:F5 DROPPED 0x3E link never got going
+[15:48:23.867] box 4 E7:85:FC:D8:6C:A6 back after 10.1 s
+[15:48:23.868] box 14 D1:46:3C:90:0A:02 linked
+[15:48:23.868] box 16 C8:CC:77:48:7A:92 back after 9.6 s
+[15:48:23.868] box 12 D6:65:3F:DF:00:18 linked
+[15:48:23.869] box 7 F8:F0:FE:4F:4B:13 linked
+[15:48:23.869] box ? E2:8C:5E:07:14:A8 back after 4.2 s
+[15:48:23.870] box 10 DE:E5:9D:A0:86:AF linked
+[15:48:23.870] box 15 DD:AF:E4:BA:19:F1 back after 0.9 s
+[15:48:23.871] box 8 FC:F8:B2:B1:19:FC linked
+[15:48:23.871] box 18 C9:A6:2C:45:CD:DF linked
+[15:48:23.871] box 13 F6:00:4D:3E:47:E3 linked
+[15:48:23.872] box 1 C6:89:5C:19:A7:FF linked
+[15:48:23.874] box 3 C5:39:7E:E5:21:F5 back after 0.7 s
+[15:48:23.875] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:48:23.877] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:48:26.884] box 17 D2:FE:ED:FF:6B:24 back after 4.8 s
+[15:48:27.046] box 9 CD:D7:F3:60:76:20 back after 5.0 s
+[15:48:27.210] BG24 A fw=0.3.1 hold=1 goconn=1 set=v11 behind=0 silent=1 drops rx=0 bad=14 retry=0 fail=0 up=0 denied=0
+[15:48:27.965] box ? E2:8C:5E:07:14:A8 linked
+[15:48:27.965] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:48:28.100] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:48:28.522] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[15:48:30.427] BG24 A fw=0.3.1 hold=1 goconn=1 set=v11 behind=0 silent=0 drops rx=0 bad=14 retry=0 fail=0 up=0 denied=0
+[15:48:32.216] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:48:33.092] box ? E2:8C:5E:07:14:A8 back after 0.9 s
+[15:48:35.588] box 11 E2:97:F1:CE:DA:5C DROPPED 0x08 signal lost (no answer in time)
+[15:48:36.193] box 11 E2:97:F1:CE:DA:5C back after 0.6 s
+[15:48:37.068] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:48:37.326] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[15:48:41.884] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:48:41.886] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:48:46.337] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:48:49.264] box ? E2:8C:5E:07:14:A8 back after 2.9 s
+[15:48:53.854] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:48:54.938] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x08 signal lost (no answer in time)
+[15:48:56.329] box ? E2:8C:5E:07:14:A8 back after 2.5 s
+[15:48:57.446] box 2 D8:F0:9C:A0:F7:85 back after 2.5 s
+[15:49:00.682] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:49:01.761] box ? E2:8C:5E:07:14:A8 back after 1.1 s
+[15:49:06.050] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:49:14.344] box 14 D1:46:3C:90:0A:02 DROPPED 0x16 the sub-master ended it
+[15:49:14.345] box 4 E7:85:FC:D8:6C:A6 DROPPED 0x16 the sub-master ended it
+[15:49:14.346] box 12 D6:65:3F:DF:00:18 DROPPED 0x16 the sub-master ended it
+[15:49:14.346] box 16 C8:CC:77:48:7A:92 DROPPED 0x16 the sub-master ended it
+[15:49:14.347] box 8 FC:F8:B2:B1:19:FC DROPPED 0x16 the sub-master ended it
+[15:49:14.347] box 10 DE:E5:9D:A0:86:AF DROPPED 0x16 the sub-master ended it
+[15:49:14.348] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x16 the sub-master ended it
+[15:49:14.348] box 13 F6:00:4D:3E:47:E3 DROPPED 0x16 the sub-master ended it
+[15:49:14.348] box 9 CD:D7:F3:60:76:20 DROPPED 0x16 the sub-master ended it
+[15:49:14.349] box 18 C9:A6:2C:45:CD:DF DROPPED 0x16 the sub-master ended it
+[15:49:14.349] box 1 C6:89:5C:19:A7:FF DROPPED 0x16 the sub-master ended it
+[15:49:14.350] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x16 the sub-master ended it
+[15:49:14.350] box 3 C5:39:7E:E5:21:F5 DROPPED 0x16 the sub-master ended it
+[15:49:14.505] box 14 D1:46:3C:90:0A:02 back after 0.2 s
+[15:49:14.548] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x16 the sub-master ended it
+[15:49:14.647] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:49:14.652] box 14 D1:46:3C:90:0A:02 back after 0.0 s
+[15:49:14.796] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:49:14.964] box 14 D1:46:3C:90:0A:02 back after 0.2 s
+[15:49:21.305] box 14 D1:46:3C:90:0A:02 DROPPED 0x08 signal lost (no answer in time)
+[15:49:22.077] box 14 D1:46:3C:90:0A:02 back after 0.8 s
+[15:49:22.173] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:49:22.229] box 14 D1:46:3C:90:0A:02 back after 0.1 s
+[15:49:22.422] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:49:22.479] box 14 D1:46:3C:90:0A:02 back after 0.1 s
+[15:49:22.629] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:49:23.049] box 14 D1:46:3C:90:0A:02 back after 0.4 s
+[15:49:23.253] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:49:23.294] box 14 D1:46:3C:90:0A:02 back after 0.0 s
+[15:49:24.058] box 14 D1:46:3C:90:0A:02 DROPPED 0x16 the sub-master ended it
+[15:49:24.067] box 11 E2:97:F1:CE:DA:5C DROPPED 0x16 the sub-master ended it
+[15:49:24.122] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x16 the sub-master ended it
+[15:49:28.668] BG24 A fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=15 retry=0 fail=0 up=0 denied=0
+[15:49:29.034] box ? E2:8C:5E:07:14:A8 back after 23.0 s
+[15:49:29.998] box 4 E7:85:FC:D8:6C:A6 back after 15.7 s
+[15:49:30.712] BG24 A fw=0.3.1 hold=1 goconn=1 set=v11 behind=0 silent=0 drops rx=0 bad=16 retry=0 fail=0 up=0 denied=0
+[15:49:30.987] box 7 F8:F0:FE:4F:4B:13 back after 16.6 s
+[15:49:31.959] box 9 CD:D7:F3:60:76:20 back after 17.6 s
+[15:49:32.834] BG24 A fw=0.3.1 hold=1 goconn=1 set=v11 behind=0 silent=1 drops rx=0 bad=16 retry=0 fail=0 up=0 denied=0
+[15:49:34.094] box 13 F6:00:4D:3E:47:E3 back after 19.7 s
+[15:49:34.962] BG24 B fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=5 retry=0 fail=0 up=0 denied=0
+[15:49:35.088] box 15 DD:AF:E4:BA:19:F1 back after 20.7 s
+[15:49:35.174] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:49:35.186] BG24 A fw=0.3.1 hold=1 goconn=1 set=v11 behind=0 silent=0 drops rx=0 bad=16 retry=0 fail=0 up=0 denied=0
+[15:49:36.039] BG24 B fw=0.3.1 hold=1 goconn=1 set=v11 behind=0 silent=0 drops rx=0 bad=5 retry=0 fail=0 up=0 denied=0
+[15:49:36.452] box ? E2:8C:5E:07:14:A8 back after 1.3 s
+[15:49:36.459] box ? E2:8C:5E:07:14:A8 linked
+[15:49:36.605] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:49:37.386] box 11 E2:97:F1:CE:DA:5C back after 13.3 s
+[15:49:38.193] box 18 C9:A6:2C:45:CD:DF back after 23.8 s
+[15:49:38.358] box 18 C9:A6:2C:45:CD:DF DROPPED 0x3E link never got going
+[15:49:38.600] box 18 C9:A6:2C:45:CD:DF back after 0.2 s
+[15:49:38.760] box 18 C9:A6:2C:45:CD:DF linked
+[15:49:38.761] box 18 C9:A6:2C:45:CD:DF DROPPED 0x3E link never got going
+[15:49:39.228] box 16 C8:CC:77:48:7A:92 back after 24.9 s
+[15:49:39.429] box 16 C8:CC:77:48:7A:92 DROPPED 0x3E link never got going
+[15:49:39.491] box 16 C8:CC:77:48:7A:92 back after 0.1 s
+[15:49:40.294] BG24 A fw=0.3.1 hold=1 goconn=1 set=v11 behind=0 silent=1 drops rx=0 bad=16 retry=0 fail=0 up=0 denied=0
+[15:49:40.309] box 8 FC:F8:B2:B1:19:FC back after 26.0 s
+[15:49:40.496] box 8 FC:F8:B2:B1:19:FC DROPPED 0x3E link never got going
+[15:49:40.746] box 8 FC:F8:B2:B1:19:FC back after 0.2 s
+[15:49:40.852] box 8 FC:F8:B2:B1:19:FC DROPPED 0x3E link never got going
+[15:49:40.926] box 8 FC:F8:B2:B1:19:FC back after 0.1 s
+[15:49:40.954] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x08 signal lost (no answer in time)
+[15:49:41.782] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:49:42.405] BG24 A fw=0.3.1 hold=1 goconn=1 set=v11 behind=0 silent=0 drops rx=0 bad=16 retry=0 fail=0 up=0 denied=0
+[15:49:42.563] box 12 D6:65:3F:DF:00:18 back after 28.2 s
+[15:49:43.321] box 3 C5:39:7E:E5:21:F5 back after 29.0 s
+[15:49:43.485] box 3 C5:39:7E:E5:21:F5 DROPPED 0x3E link never got going
+[15:49:43.525] box 3 C5:39:7E:E5:21:F5 back after 0.0 s
+[15:49:44.344] BG24 B fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=0 drops rx=0 bad=5 retry=0 fail=0 up=0 denied=0
+[15:49:44.345] BG24 A fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=0 drops rx=0 bad=16 retry=0 fail=0 up=0 denied=0
+[15:49:44.436] box 10 DE:E5:9D:A0:86:AF back after 30.1 s
+[15:49:45.635] box 2 D8:F0:9C:A0:F7:85 back after 21.5 s
+[15:49:46.538] BG24 A fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=8 drops rx=0 bad=16 retry=0 fail=0 up=0 denied=0
+[15:49:46.640] box 17 D2:FE:ED:FF:6B:24 back after 32.1 s
+[15:49:46.657] box 17 D2:FE:ED:FF:6B:24 linked
+[15:49:46.804] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x3E link never got going
+[15:49:47.768] box 14 D1:46:3C:90:0A:02 back after 23.7 s
+[15:49:48.229] BG24 A fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=1 drops rx=0 bad=16 retry=0 fail=0 up=0 denied=0
+[15:49:48.587] BG24 A fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=0 drops rx=0 bad=16 retry=0 fail=0 up=0 denied=0
+[15:49:50.905] box 1 C6:89:5C:19:A7:FF back after 36.6 s
+[15:49:52.084] box ? E2:8C:5E:07:14:A8 back after 10.3 s
+[15:49:52.341] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:49:52.343] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:49:52.593] box ? E2:8C:5E:07:14:A8 linked
+[15:49:52.629] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:49:53.858] box 14 D1:46:3C:90:0A:02 DROPPED 0x08 signal lost (no answer in time)
+[15:49:55.665] box 14 D1:46:3C:90:0A:02 back after 1.8 s
+[15:49:55.806] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:49:55.906] box 14 D1:46:3C:90:0A:02 back after 0.1 s
+[15:49:56.073] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:49:56.176] box 14 D1:46:3C:90:0A:02 back after 0.1 s
+[15:49:56.277] box 15 DD:AF:E4:BA:19:F1 back after 15.3 s
+[15:49:56.377] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:49:56.482] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[15:49:57.462] box 15 DD:AF:E4:BA:19:F1 back after 1.0 s
+[15:49:59.911] box 14 D1:46:3C:90:0A:02 back after 3.5 s
+[15:50:07.595] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:50:07.601] box 12 D6:65:3F:DF:00:18 DROPPED 0x08 signal lost (no answer in time)
+[15:50:07.871] box 12 D6:65:3F:DF:00:18 back after 0.3 s
+[15:50:10.351] box ? E2:8C:5E:07:14:A8 back after 2.8 s
+[15:50:10.371] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:50:10.375] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:50:12.140] box 12 D6:65:3F:DF:00:18 DROPPED 0x08 signal lost (no answer in time)
+[15:50:13.325] box 14 D1:46:3C:90:0A:02 DROPPED 0x08 signal lost (no answer in time)
+[15:50:13.326] box 12 D6:65:3F:DF:00:18 back after 1.2 s
+[15:50:14.209] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:50:15.168] box 14 D1:46:3C:90:0A:02 back after 1.8 s
+[15:50:17.014] BG24 B fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=1 drops rx=0 bad=5 retry=0 fail=0 up=0 denied=0
+[15:50:17.069] box ? E2:8C:5E:07:14:A8 back after 2.9 s
+[15:50:18.097] BG24 B fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=0 drops rx=0 bad=5 retry=0 fail=0 up=0 denied=0
+[15:50:21.254] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:50:22.809] box 12 D6:65:3F:DF:00:18 DROPPED 0x08 signal lost (no answer in time)
+[15:50:22.900] box 14 D1:46:3C:90:0A:02 DROPPED 0x08 signal lost (no answer in time)
+[15:50:24.793] box 14 D1:46:3C:90:0A:02 back after 1.9 s
+[15:50:26.433] box 12 D6:65:3F:DF:00:18 back after 3.6 s
+[15:50:28.333] box ? E2:8C:5E:07:14:A8 back after 7.1 s
+[15:50:28.521] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:50:28.593] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:50:28.787] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:50:28.895] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:50:30.675] box 14 D1:46:3C:90:0A:02 DROPPED 0x08 signal lost (no answer in time)
+[15:50:32.794] box 14 D1:46:3C:90:0A:02 back after 2.1 s
+[15:50:34.977] box 12 D6:65:3F:DF:00:18 DROPPED 0x08 signal lost (no answer in time)
+[15:50:36.985] box 12 D6:65:3F:DF:00:18 back after 2.0 s
+[15:50:41.492] box 14 D1:46:3C:90:0A:02 DROPPED 0x08 signal lost (no answer in time)
+[15:50:42.087] box 14 D1:46:3C:90:0A:02 back after 0.6 s
+[15:50:42.256] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:50:42.459] box 14 D1:46:3C:90:0A:02 back after 0.2 s
+[15:50:42.653] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:50:42.759] box 14 D1:46:3C:90:0A:02 back after 0.1 s
+[15:50:42.958] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:50:43.070] box 14 D1:46:3C:90:0A:02 back after 0.1 s
+[15:50:43.076] box 14 D1:46:3C:90:0A:02 linked
+[15:50:43.836] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:50:43.844] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:50:44.460] box 3 C5:39:7E:E5:21:F5 linked
+[15:50:44.461] box 4 E7:85:FC:D8:6C:A6 linked
+[15:50:44.461] box 7 F8:F0:FE:4F:4B:13 linked
+[15:50:44.461] box 9 CD:D7:F3:60:76:20 linked
+[15:50:44.462] box 13 F6:00:4D:3E:47:E3 linked
+[15:50:44.462] box 11 E2:97:F1:CE:DA:5C linked
+[15:50:44.463] box 18 C9:A6:2C:45:CD:DF back after 65.7 s
+[15:50:44.463] box 16 C8:CC:77:48:7A:92 linked
+[15:50:44.463] box 8 FC:F8:B2:B1:19:FC linked
+[15:50:44.464] box 10 DE:E5:9D:A0:86:AF linked
+[15:50:44.464] box 2 D8:F0:9C:A0:F7:85 linked
+[15:50:44.464] box 17 D2:FE:ED:FF:6B:24 back after 57.7 s
+[15:50:44.466] box 1 C6:89:5C:19:A7:FF linked
+[15:50:44.466] box 15 DD:AF:E4:BA:19:F1 linked
+[15:50:46.034] box ? E2:8C:5E:07:14:A8 back after 2.2 s
+[15:50:46.155] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:50:46.560] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[15:50:48.770] BG24 A fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=0 drops rx=0 bad=19 retry=0 fail=0 up=0 denied=0
+[15:50:51.217] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:50:51.667] box 14 D1:46:3C:90:0A:02 DROPPED 0x08 signal lost (no answer in time)
+[15:50:53.421] box 14 D1:46:3C:90:0A:02 back after 1.8 s
+[15:50:53.613] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:50:53.661] box 14 D1:46:3C:90:0A:02 back after 0.0 s
+[15:50:54.995] box 12 D6:65:3F:DF:00:18 DROPPED 0x08 signal lost (no answer in time)
+[15:50:57.261] box ? E2:8C:5E:07:14:A8 back after 6.0 s
+[15:50:57.919] box 12 D6:65:3F:DF:00:18 back after 2.9 s
+[15:50:58.233] box 12 D6:65:3F:DF:00:18 DROPPED 0x3E link never got going
+[15:50:58.630] box 12 D6:65:3F:DF:00:18 back after 0.4 s
+[15:51:01.810] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:51:02.535] box ? E2:8C:5E:07:14:A8 back after 0.7 s
+[15:51:02.926] box 14 D1:46:3C:90:0A:02 DROPPED 0x08 signal lost (no answer in time)
+[15:51:03.198] box 14 D1:46:3C:90:0A:02 back after 0.3 s
+[15:51:03.338] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:51:03.457] box 14 D1:46:3C:90:0A:02 back after 0.1 s
+[15:51:03.656] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:51:03.709] box 14 D1:46:3C:90:0A:02 back after 0.1 s
+[15:51:06.796] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:51:07.281] box ? E2:8C:5E:07:14:A8 back after 0.5 s
+[15:51:07.436] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:51:07.812] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[15:51:11.908] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:51:11.911] box 14 D1:46:3C:90:0A:02 DROPPED 0x08 signal lost (no answer in time)
+[15:51:12.783] box ? E2:8C:5E:07:14:A8 back after 0.9 s
+[15:51:13.116] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:51:13.429] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[15:51:14.854] box 14 D1:46:3C:90:0A:02 back after 2.9 s
+[15:51:18.157] BG24 A fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=1 drops rx=0 bad=20 retry=0 fail=0 up=0 denied=0
+[15:51:18.825] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:51:18.864] BG24 A fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=0 drops rx=0 bad=20 retry=0 fail=0 up=0 denied=0
+[15:51:20.510] box ? E2:8C:5E:07:14:A8 back after 1.7 s
+[15:51:24.753] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:51:26.178] box 14 D1:46:3C:90:0A:02 DROPPED 0x08 signal lost (no answer in time)
+[15:51:29.407] box 14 D1:46:3C:90:0A:02 back after 3.2 s
+[15:51:29.571] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:51:29.658] box 14 D1:46:3C:90:0A:02 back after 0.1 s
+[15:51:32.337] box ? E2:8C:5E:07:14:A8 back after 7.6 s
+[15:51:36.697] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:51:38.479] box ? E2:8C:5E:07:14:A8 back after 1.8 s
+[15:51:42.719] box 14 D1:46:3C:90:0A:02 DROPPED 0x08 signal lost (no answer in time)
+[15:51:42.970] BG24 A fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=1 drops rx=0 bad=20 retry=0 fail=0 up=0 denied=0
+[15:51:43.709] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:51:44.104] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[15:51:44.404] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:51:44.404] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:51:44.514] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:51:44.609] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:51:44.774] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:51:45.242] BG24 A fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=0 drops rx=0 bad=21 retry=0 fail=0 up=0 denied=0
+[15:51:45.244] box ? E2:8C:5E:07:14:A8 back after 0.5 s
+[15:51:45.325] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:51:46.060] box ? E2:8C:5E:07:14:A8 back after 0.7 s
+[15:51:48.412] box 14 D1:46:3C:90:0A:02 back after 5.7 s
+[15:51:48.558] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:51:48.613] box 14 D1:46:3C:90:0A:02 back after 0.1 s
+[15:51:48.829] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:51:48.868] box 14 D1:46:3C:90:0A:02 back after 0.0 s
+[15:51:49.069] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:51:49.796] box 14 D1:46:3C:90:0A:02 back after 0.7 s
+[15:51:50.504] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:51:52.605] box ? E2:8C:5E:07:14:A8 back after 2.1 s
+[15:51:52.761] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:51:52.905] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:51:53.008] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:51:53.118] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:51:53.259] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:51:53.584] box ? E2:8C:5E:07:14:A8 back after 0.3 s
+[15:51:53.677] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:51:53.788] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:51:53.806] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:51:53.936] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:51:54.030] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:51:54.096] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:51:54.293] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:51:54.811] box ? E2:8C:5E:07:14:A8 back after 0.5 s
+[15:51:58.803] BG24 A fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=1 drops rx=0 bad=21 retry=0 fail=0 up=0 denied=0
+[15:52:01.204] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:52:01.212] BG24 A fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=0 drops rx=0 bad=21 retry=0 fail=0 up=0 denied=0
+[15:52:02.940] box ? E2:8C:5E:07:14:A8 back after 1.7 s
+[15:52:03.096] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:52:03.103] box ? E2:8C:5E:07:14:A8 back after 0.0 s
+[15:52:08.170] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:52:10.168] box ? E2:8C:5E:07:14:A8 back after 2.0 s
+[15:52:10.206] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:52:10.267] box ? E2:8C:5E:07:14:A8 back after 0.1 s
+[15:52:10.462] box ? E2:8C:5E:07:14:A8 DROPPED 0x3E link never got going
+[15:52:10.871] box ? E2:8C:5E:07:14:A8 back after 0.4 s
+[15:52:15.633] box ? E2:8C:5E:07:14:A8 DROPPED 0x08 signal lost (no answer in time)
+[15:52:23.625] box 3 C5:39:7E:E5:21:F5 DROPPED 0x16 the sub-master ended it
+[15:52:23.626] box 9 CD:D7:F3:60:76:20 DROPPED 0x16 the sub-master ended it
+[15:52:23.634] box 11 E2:97:F1:CE:DA:5C DROPPED 0x16 the sub-master ended it
+[15:52:23.635] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x16 the sub-master ended it
+[15:52:23.635] box 18 C9:A6:2C:45:CD:DF DROPPED 0x16 the sub-master ended it
+[15:52:23.636] box 13 F6:00:4D:3E:47:E3 DROPPED 0x16 the sub-master ended it
+[15:52:23.636] box 16 C8:CC:77:48:7A:92 DROPPED 0x16 the sub-master ended it
+[15:52:23.637] box 8 FC:F8:B2:B1:19:FC DROPPED 0x16 the sub-master ended it
+[15:52:23.637] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x16 the sub-master ended it
+[15:52:23.638] box 10 DE:E5:9D:A0:86:AF DROPPED 0x16 the sub-master ended it
+[15:52:23.639] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x16 the sub-master ended it
+[15:52:23.639] box 1 C6:89:5C:19:A7:FF DROPPED 0x16 the sub-master ended it
+[15:52:23.640] box 14 D1:46:3C:90:0A:02 DROPPED 0x16 the sub-master ended it
+[15:52:23.641] box 12 D6:65:3F:DF:00:18 DROPPED 0x16 the sub-master ended it
+[15:52:23.641] box 4 E7:85:FC:D8:6C:A6 DROPPED 0x16 the sub-master ended it
+[15:52:23.642] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x16 the sub-master ended it
+[15:52:23.825] box 9 CD:D7:F3:60:76:20 back after 0.2 s
+[15:52:23.946] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[15:52:24.033] box 9 CD:D7:F3:60:76:20 back after 0.1 s
+[15:52:24.193] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[15:52:24.285] box 9 CD:D7:F3:60:76:20 back after 0.1 s
+[15:52:24.441] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[15:52:24.852] box 9 CD:D7:F3:60:76:20 back after 0.4 s
+[15:52:25.026] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[15:52:25.281] box 9 CD:D7:F3:60:76:20 back after 0.3 s
+[15:52:25.430] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[15:52:25.520] box 9 CD:D7:F3:60:76:20 back after 0.1 s
+[15:52:25.566] box 14 D1:46:3C:90:0A:02 back after 1.9 s
+[15:52:25.823] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[15:52:25.973] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:52:25.979] box 14 D1:46:3C:90:0A:02 back after 0.0 s
+[15:52:25.980] box 9 CD:D7:F3:60:76:20 back after 0.2 s
+[15:52:25.991] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[15:52:26.049] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[15:52:26.049] box 14 D1:46:3C:90:0A:02 back after 0.1 s
+[15:52:26.050] box 9 CD:D7:F3:60:76:20 back after 0.0 s
+[15:52:26.194] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[15:52:26.332] box 9 CD:D7:F3:60:76:20 back after 0.1 s
+[15:52:27.714] box 16 C8:CC:77:48:7A:92 back after 4.1 s
+[15:52:28.650] box 7 F8:F0:FE:4F:4B:13 back after 5.0 s
+[15:52:28.809] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x3E link never got going
+[15:52:28.947] box 7 F8:F0:FE:4F:4B:13 back after 0.1 s
+[15:52:29.102] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x3E link never got going
+[15:52:29.169] box 7 F8:F0:FE:4F:4B:13 back after 0.1 s
+[15:52:29.356] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x3E link never got going
+[15:52:29.527] box 7 F8:F0:FE:4F:4B:13 back after 0.2 s
+[15:52:29.710] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x3E link never got going
+[15:52:29.767] box 7 F8:F0:FE:4F:4B:13 back after 0.1 s
+[15:52:30.449] BG24 B fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=1 drops rx=0 bad=5 retry=0 fail=0 up=0 denied=0
+[15:52:30.582] box 13 F6:00:4D:3E:47:E3 back after 6.9 s
+[15:52:31.518] BG24 B fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=0 drops rx=0 bad=5 retry=0 fail=0 up=0 denied=0
+[15:52:32.030] box 1 C6:89:5C:19:A7:FF back after 8.4 s
+[15:52:32.169] box 14 D1:46:3C:90:0A:02 DROPPED 0x08 signal lost (no answer in time)
+[15:52:32.171] box 9 CD:D7:F3:60:76:20 DROPPED 0x08 signal lost (no answer in time)
+[15:52:33.572] BG24 B fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=1 drops rx=0 bad=5 retry=0 fail=0 up=0 denied=0
+[15:52:33.770] box 8 FC:F8:B2:B1:19:FC back after 10.1 s
+[15:52:34.343] box 16 C8:CC:77:48:7A:92 DROPPED 0x08 signal lost (no answer in time)
+[15:52:34.684] BG24 A fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=22 retry=0 fail=0 up=0 denied=0
+[15:52:34.788] BG24 B fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=0 drops rx=0 bad=5 retry=0 fail=0 up=0 denied=0
+[15:52:34.897] box 3 C5:39:7E:E5:21:F5 back after 11.3 s
+[15:52:35.104] box 3 C5:39:7E:E5:21:F5 linked
+[15:52:35.106] box 3 C5:39:7E:E5:21:F5 DROPPED 0x3E link never got going
+[15:52:35.715] BG24 A fw=0.3.1 hold=1 goconn=1 set=v12 behind=0 silent=0 drops rx=0 bad=22 retry=0 fail=0 up=0 denied=0
+[15:52:35.827] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x08 signal lost (no answer in time)
+[15:52:35.857] box 14 D1:46:3C:90:0A:02 back after 3.7 s
+[15:52:36.980] box 12 D6:65:3F:DF:00:18 back after 13.3 s
+[15:52:36.983] box 12 D6:65:3F:DF:00:18 linked
+[15:52:37.148] box 12 D6:65:3F:DF:00:18 DROPPED 0x3E link never got going
+[15:52:37.765] box 13 F6:00:4D:3E:47:E3 DROPPED 0x08 signal lost (no answer in time)
+[15:52:37.859] box 1 C6:89:5C:19:A7:FF DROPPED 0x08 signal lost (no answer in time)
+[15:52:38.066] box 18 C9:A6:2C:45:CD:DF back after 14.4 s
+[15:52:38.160] box 18 C9:A6:2C:45:CD:DF linked
+[15:52:38.209] box 18 C9:A6:2C:45:CD:DF DROPPED 0x3E link never got going
+[15:52:38.999] box 3 C5:39:7E:E5:21:F5 back after 3.9 s
+[15:52:39.030] box 12 D6:65:3F:DF:00:18 back after 1.9 s
+[15:52:39.031] box 18 C9:A6:2C:45:CD:DF back after 0.8 s
+[15:52:39.204] box 15 DD:AF:E4:BA:19:F1 back after 15.6 s
+[15:52:39.253] box 9 CD:D7:F3:60:76:20 back after 7.1 s
+[15:52:39.351] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[15:52:39.399] box 9 CD:D7:F3:60:76:20 linked
+[15:52:39.401] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[15:52:39.461] box 15 DD:AF:E4:BA:19:F1 back after 0.1 s
+[15:52:40.074] box 16 C8:CC:77:48:7A:92 back after 5.7 s
+[15:52:40.316] box 16 C8:CC:77:48:7A:92 linked
+[15:52:40.328] box 16 C8:CC:77:48:7A:92 DROPPED 0x3E link never got going
+[15:52:43.192] box 7 F8:F0:FE:4F:4B:13 back after 7.4 s
+[15:52:43.193] box 7 F8:F0:FE:4F:4B:13 linked
+[15:52:43.194] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x3E link never got going
+[15:52:43.196] box 14 D1:46:3C:90:0A:02 DROPPED 0x08 signal lost (no answer in time)
+[15:52:43.197] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x16 the sub-master ended it
+[15:52:43.198] box 12 D6:65:3F:DF:00:18 DROPPED 0x16 the sub-master ended it
+[15:52:43.200] box 16 C8:CC:77:48:7A:92 DROPPED 0x16 the sub-master ended it
+[15:52:43.200] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x16 the sub-master ended it
+[15:52:43.201] box 9 CD:D7:F3:60:76:20 DROPPED 0x16 the sub-master ended it
+[15:52:44.160] box 3 C5:39:7E:E5:21:F5 DROPPED 0x16 the sub-master ended it
+[15:52:44.161] box 8 FC:F8:B2:B1:19:FC DROPPED 0x16 the sub-master ended it
+[15:52:44.162] BG24 A fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=23 retry=0 fail=0 up=0 denied=0
+[15:52:44.163] BG24 B fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=5 retry=0 fail=0 up=0 denied=0
+[15:52:45.583] box 18 C9:A6:2C:45:CD:DF DROPPED 0x08 signal lost (no answer in time)
+[18:38:04.713] P4 fw=0.4.7 c6=0.0.0 caps=0xC5 reset=5 slot=0 released=1 qfull=0 big=0 uartovf=0/0
+[18:38:05.946] BG24 B fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[18:38:05.947] BG24 A fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[18:38:06.048] P4 fw=0.4.7 c6=0.0.0 caps=0xC5 reset=5 slot=0 released=0 qfull=0 big=0 uartovf=0/0
+[18:38:06.049] P4 fw=0.4.7 c6=0.0.0 caps=0xC5 reset=5 slot=0 released=1 qfull=0 big=0 uartovf=0/0
+[18:38:09.199] P4 fw=0.4.7 c6=0.0.0 caps=0xC7 reset=5 slot=0 released=1 qfull=0 big=0 uartovf=0/0
+[19:23:00.073] FEED down (closed by the app): grant ends in 10 s unless the app is back
+[19:23:21.212] P4 fw=0.4.7 c6=0.0.0 caps=0xC5 reset=5 slot=0 released=1 qfull=0 big=0 uartovf=0/0
+[19:23:21.230] BG24 A fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[19:23:21.231] BG24 B fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[19:23:21.232] P4 fw=0.4.7 c6=0.0.0 caps=0xC7 reset=5 slot=0 released=1 qfull=0 big=0 uartovf=0/0
+[19:23:27.569] FEED up
+[19:29:30.789] P4 fw=0.4.10 c6=0.0.0 caps=0xD5 reset=3 slot=1 released=0 qfull=0 big=0 uartovf=0/0
+[19:29:30.844] BG24 A fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[19:29:30.845] BG24 B fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[19:30:08.526] P4 fw=0.4.7 c6=0.0.0 caps=0xC5 reset=5 slot=0 released=0 qfull=0 big=0 uartovf=0/0
+[19:30:08.538] BG24 A fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[19:30:08.538] BG24 B fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[19:31:03.873] P4 fw=0.4.7 c6=0.0.0 caps=0xC7 reset=5 slot=0 released=0 qfull=0 big=0 uartovf=0/0
+[19:33:03.491] P4 fw=0.4.10 c6=0.0.0 caps=0xD5 reset=3 slot=1 released=0 qfull=0 big=0 uartovf=0/0
+[19:33:03.524] BG24 A fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[19:33:03.525] BG24 B fw=0.3.1 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[19:33:57.459] P4 fw=0.4.10 c6=0.0.0 caps=0xD7 reset=3 slot=1 released=0 qfull=0 big=0 uartovf=0/0
+[19:34:36.300] BG24 A fw=0.3.4 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[19:36:12.915] BG24 B fw=0.3.4 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[20:01:36.574] FEED down (closed by the app): grant ends in 10 s unless the app is back
+[20:01:55.742] FEED up
+[20:42:38.093] FEED down (closed by the app): grant ends in 10 s unless the app is back
+[20:42:57.018] FEED up
+[20:44:57.510] box 14 D1:46:3C:90:0A:02 back after 17534.3 s
+[20:44:57.561] box 9 CD:D7:F3:60:76:20 back after 17534.4 s
+[20:44:57.576] box 8 FC:F8:B2:B1:19:FC back after 17533.4 s
+[20:44:57.614] box 3 C5:39:7E:E5:21:F5 back after 17533.5 s
+[20:44:57.615] box 10 DE:E5:9D:A0:86:AF back after 17554.0 s
+[20:44:57.819] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[20:44:57.820] box 15 DD:AF:E4:BA:19:F1 back after 17534.6 s
+[20:44:57.821] box 8 FC:F8:B2:B1:19:FC DROPPED 0x3E link never got going
+[20:44:57.821] box 10 DE:E5:9D:A0:86:AF DROPPED 0x3E link never got going
+[20:44:57.822] box 7 F8:F0:FE:4F:4B:13 back after 17534.6 s
+[20:44:57.870] box 11 E2:97:F1:CE:DA:5C back after 17554.2 s
+[20:44:57.872] BG24 A fw=0.3.4 hold=1 goconn=1 set=v38 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[20:44:57.921] BG24 B fw=0.3.4 hold=1 goconn=1 set=v38 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[20:44:57.925] box 17 D2:FE:ED:FF:6B:24 back after 17554.3 s
+[20:44:57.971] box 13 F6:00:4D:3E:47:E3 back after 17540.2 s
+[20:44:58.020] box 18 C9:A6:2C:45:CD:DF back after 17532.4 s
+[20:44:58.136] box 4 E7:85:FC:D8:6C:A6 back after 17554.5 s
+[20:44:58.137] box 2 D8:F0:9C:A0:F7:85 back after 17554.5 s
+[20:44:58.186] box 13 F6:00:4D:3E:47:E3 DROPPED 0x3E link never got going
+[20:44:58.187] box 1 C6:89:5C:19:A7:FF back after 17540.3 s
+[20:44:58.240] box 10 DE:E5:9D:A0:86:AF back after 0.4 s
+[20:44:58.276] box 16 C8:CC:77:48:7A:92 back after 17535.1 s
+[20:44:58.377] box 1 C6:89:5C:19:A7:FF linked
+[20:44:58.378] box 1 C6:89:5C:19:A7:FF DROPPED 0x3E link never got going
+[20:44:58.548] box 12 D6:65:3F:DF:00:18 back after 17535.3 s
+[20:44:58.606] box 8 FC:F8:B2:B1:19:FC back after 0.8 s
+[20:44:58.742] box 12 D6:65:3F:DF:00:18 DROPPED 0x3E link never got going
+[20:44:59.560] box 14 D1:46:3C:90:0A:02 back after 1.7 s
+[20:45:00.016] box 13 F6:00:4D:3E:47:E3 back after 1.8 s
+[20:45:00.592] box 12 D6:65:3F:DF:00:18 back after 1.9 s
+[20:45:02.580] box 16 C8:CC:77:48:7A:92 DROPPED 0x08 signal lost (no answer in time)
+[20:45:03.303] box 16 C8:CC:77:48:7A:92 back after 0.7 s
+[20:45:58.162] BG24 A fw=0.3.4 hold=1 goconn=1 set=v38 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[20:46:28.035] BG24 B fw=0.3.4 hold=1 goconn=1 set=v39 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[20:46:28.056] BG24 A fw=0.3.4 hold=1 goconn=1 set=v39 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[20:46:31.260] BG24 B fw=0.3.4 hold=1 goconn=1 set=v39 behind=0 silent=1 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[20:46:32.033] BG24 A fw=0.3.4 hold=1 goconn=1 set=v39 behind=0 silent=5 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[20:46:32.384] BG24 B fw=0.3.4 hold=1 goconn=1 set=v39 behind=0 silent=0 drops rx=0 bad=0 retry=0 fail=0 up=0 denied=0
+[20:46:32.806] BG24 A fw=0.3.4 hold=1 goconn=1 set=v39 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[20:47:33.109] BG24 B fw=0.3.4 hold=1 goconn=1 set=v39 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[20:47:33.290] BG24 A fw=0.3.4 hold=1 goconn=1 set=v39 behind=0 silent=0 drops rx=2 bad=2 retry=0 fail=0 up=0 denied=0
+[20:48:33.853] BG24 A fw=0.3.4 hold=1 goconn=1 set=v39 behind=0 silent=0 drops rx=7 bad=7 retry=0 fail=0 up=0 denied=0
+[20:49:12.869] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x16 the sub-master ended it
+[20:49:12.906] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x16 the sub-master ended it
+[20:49:12.906] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x16 the sub-master ended it
+[20:49:12.908] BG24 B fw=0.3.4 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[20:49:12.908] box 9 CD:D7:F3:60:76:20 DROPPED 0x16 the sub-master ended it
+[20:49:12.909] box 11 E2:97:F1:CE:DA:5C DROPPED 0x16 the sub-master ended it
+[20:49:12.910] box 3 C5:39:7E:E5:21:F5 DROPPED 0x16 the sub-master ended it
+[20:49:12.910] box 4 E7:85:FC:D8:6C:A6 DROPPED 0x16 the sub-master ended it
+[20:49:12.911] box 10 DE:E5:9D:A0:86:AF DROPPED 0x16 the sub-master ended it
+[20:49:12.912] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x16 the sub-master ended it
+[20:49:12.912] box 14 D1:46:3C:90:0A:02 DROPPED 0x16 the sub-master ended it
+[20:49:12.913] box 1 C6:89:5C:19:A7:FF DROPPED 0x16 the sub-master ended it
+[20:49:12.913] box 8 FC:F8:B2:B1:19:FC DROPPED 0x16 the sub-master ended it
+[20:49:12.914] box 13 F6:00:4D:3E:47:E3 DROPPED 0x16 the sub-master ended it
+[20:49:12.914] box 18 C9:A6:2C:45:CD:DF DROPPED 0x16 the sub-master ended it
+[20:49:12.915] box 16 C8:CC:77:48:7A:92 DROPPED 0x16 the sub-master ended it
+[20:49:12.916] BG24 A fw=0.3.4 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=10 bad=10 retry=0 fail=0 up=0 denied=0
+[20:49:16.692] box 12 D6:65:3F:DF:00:18 DROPPED 0x08 signal lost (no answer in time)
+[21:01:12.024] FEED down (closed by the app): grant ends in 10 s unless the app is back
+[21:01:31.384] FEED up
+[21:03:29.597] box 8 FC:F8:B2:B1:19:FC back after 856.7 s
+[21:03:29.597] box 13 F6:00:4D:3E:47:E3 back after 856.7 s
+[21:03:29.664] box 17 D2:FE:ED:FF:6B:24 back after 856.8 s
+[21:03:29.721] box 15 DD:AF:E4:BA:19:F1 back after 856.8 s
+[21:03:29.850] box 11 E2:97:F1:CE:DA:5C back after 856.9 s
+[21:03:29.850] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x3E link never got going
+[21:03:29.919] BG24 A fw=0.3.4 hold=1 goconn=0 set=v48 behind=0 silent=0 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[21:03:29.958] BG24 B fw=0.3.4 hold=1 goconn=1 set=v48 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[21:03:29.960] box 16 C8:CC:77:48:7A:92 back after 857.0 s
+[21:03:30.070] box 11 E2:97:F1:CE:DA:5C DROPPED 0x3E link never got going
+[21:03:30.070] box 5 CF:16:AA:4E:66:CD linked
+[21:03:30.117] BG24 A fw=0.3.4 hold=1 goconn=1 set=v48 behind=0 silent=0 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[21:03:30.126] box 16 C8:CC:77:48:7A:92 DROPPED 0x3E link never got going
+[21:03:30.259] box 5 CF:16:AA:4E:66:CD DROPPED 0x3E link never got going
+[21:03:30.771] box 7 F8:F0:FE:4F:4B:13 back after 857.9 s
+[21:03:30.839] box 1 C6:89:5C:19:A7:FF back after 857.9 s
+[21:03:31.603] box 11 E2:97:F1:CE:DA:5C back after 1.5 s
+[21:03:32.063] box 17 D2:FE:ED:FF:6B:24 back after 2.2 s
+[21:03:32.064] box 14 D1:46:3C:90:0A:02 back after 859.2 s
+[21:03:32.206] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[21:03:32.367] box 5 CF:16:AA:4E:66:CD back after 2.1 s
+[21:03:32.537] box 5 CF:16:AA:4E:66:CD DROPPED 0x3E link never got going
+[21:03:32.616] box 5 CF:16:AA:4E:66:CD back after 0.1 s
+[21:03:32.844] box 12 D6:65:3F:DF:00:18 back after 856.2 s
+[21:03:32.980] box 2 D8:F0:9C:A0:F7:85 back after 860.1 s
+[21:03:33.087] box 12 D6:65:3F:DF:00:18 DROPPED 0x3E link never got going
+[21:03:33.088] box 16 C8:CC:77:48:7A:92 back after 3.0 s
+[21:03:33.187] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x3E link never got going
+[21:03:33.712] box 9 CD:D7:F3:60:76:20 back after 860.8 s
+[21:03:33.713] box 2 D8:F0:9C:A0:F7:85 back after 0.5 s
+[21:03:33.714] box 4 E7:85:FC:D8:6C:A6 back after 860.8 s
+[21:03:33.714] box 18 C9:A6:2C:45:CD:DF back after 860.8 s
+[21:03:33.715] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x3E link never got going
+[21:03:33.716] box 6 FC:DE:CF:29:53:36 linked
+[21:03:33.717] box 3 C5:39:7E:E5:21:F5 back after 860.8 s
+[21:03:33.719] BG24 B fw=0.3.4 hold=1 goconn=1 set=v48 behind=0 silent=1 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[21:03:33.719] box 3 C5:39:7E:E5:21:F5 DROPPED 0x3E link never got going
+[21:03:33.754] BG24 B fw=0.3.4 hold=1 goconn=1 set=v48 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[21:03:33.947] box 3 C5:39:7E:E5:21:F5 back after 0.2 s
+[21:03:34.005] box 10 DE:E5:9D:A0:86:AF back after 861.1 s
+[21:03:34.118] box 2 D8:F0:9C:A0:F7:85 back after 0.4 s
+[21:03:34.321] box 12 D6:65:3F:DF:00:18 back after 1.2 s
+[21:03:34.322] box 14 D1:46:3C:90:0A:02 back after 2.1 s
+[21:03:34.324] box 12 D6:65:3F:DF:00:18 linked
+[21:03:34.325] box 14 D1:46:3C:90:0A:02 DROPPED 0x3E link never got going
+[21:03:34.356] box 5 CF:16:AA:4E:66:CD linked
+[21:03:34.357] box 3 C5:39:7E:E5:21:F5 linked
+[21:03:34.358] box 4 E7:85:FC:D8:6C:A6 linked
+[21:03:34.359] box 18 C9:A6:2C:45:CD:DF linked
+[21:03:34.359] box 6 FC:DE:CF:29:53:36 linked
+[21:03:34.360] box 2 D8:F0:9C:A0:F7:85 linked
+[21:03:34.360] box 12 D6:65:3F:DF:00:18 linked
+[21:03:34.416] box 12 D6:65:3F:DF:00:18 DROPPED 0x3E link never got going
+[21:03:34.460] box 8 FC:F8:B2:B1:19:FC linked
+[21:03:34.460] box 13 F6:00:4D:3E:47:E3 linked
+[21:03:34.461] box 1 C6:89:5C:19:A7:FF linked
+[21:03:34.461] box 15 DD:AF:E4:BA:19:F1 linked
+[21:03:34.462] box 7 F8:F0:FE:4F:4B:13 linked
+[21:03:34.462] box 11 E2:97:F1:CE:DA:5C linked
+[21:03:34.462] box 17 D2:FE:ED:FF:6B:24 linked
+[21:03:34.463] box 9 CD:D7:F3:60:76:20 linked
+[21:03:34.463] box 10 DE:E5:9D:A0:86:AF linked
+[21:03:34.464] box 16 C8:CC:77:48:7A:92 linked
+[21:03:35.030] box 14 D1:46:3C:90:0A:02 back after 0.7 s
+[21:03:35.199] BG24 A fw=0.3.4 hold=1 goconn=0 set=v48 behind=0 silent=0 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[21:03:35.249] BG24 B fw=0.3.4 hold=1 goconn=0 set=v48 behind=0 silent=1 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[21:03:36.215] BG24 A fw=0.3.4 hold=1 goconn=0 set=v48 behind=0 silent=1 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[21:03:37.334] BG24 A fw=0.3.4 hold=1 goconn=0 set=v48 behind=0 silent=0 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[21:03:38.268] BG24 A fw=0.3.4 hold=1 goconn=0 set=v48 behind=0 silent=1 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[21:03:38.472] BG24 B fw=0.3.4 hold=1 goconn=0 set=v48 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[21:03:39.394] BG24 A fw=0.3.4 hold=1 goconn=0 set=v48 behind=0 silent=0 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[21:03:39.688] BG24 B fw=0.3.4 hold=1 goconn=0 set=v48 behind=0 silent=1 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[21:03:40.458] BG24 B fw=0.3.4 hold=1 goconn=0 set=v49 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[21:03:40.575] BG24 A fw=0.3.4 hold=1 goconn=0 set=v49 behind=0 silent=8 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[21:03:41.339] BG24 A fw=0.3.4 hold=1 goconn=0 set=v49 behind=0 silent=0 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[21:03:43.425] BG24 A fw=0.3.4 hold=1 goconn=0 set=v49 behind=0 silent=8 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[21:03:43.426] BG24 B fw=0.3.4 hold=1 goconn=0 set=v49 behind=0 silent=10 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[21:03:44.515] BG24 B fw=0.3.4 hold=1 goconn=0 set=v49 behind=0 silent=1 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[21:03:44.775] BG24 A fw=0.3.4 hold=1 goconn=0 set=v49 behind=0 silent=0 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[21:03:45.526] BG24 B fw=0.3.4 hold=1 goconn=0 set=v49 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[21:05:58.460] P4 fw=0.4.10 c6=0.0.0 caps=0xD5 reset=3 slot=1 released=0 qfull=0 big=0 uartovf=0/0
+[21:05:58.607] BG24 B fw=0.3.4 hold=1 goconn=0 set=v49 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[21:05:58.611] BG24 A fw=0.3.4 hold=1 goconn=0 set=v49 behind=0 silent=0 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[21:05:58.624] box 5 CF:16:AA:4E:66:CD linked
+[21:05:58.625] box 3 C5:39:7E:E5:21:F5 linked
+[21:05:58.625] box 4 E7:85:FC:D8:6C:A6 linked
+[21:05:58.626] box 18 C9:A6:2C:45:CD:DF linked
+[21:05:58.627] box 6 FC:DE:CF:29:53:36 linked
+[21:05:58.627] box 2 D8:F0:9C:A0:F7:85 linked
+[21:05:58.628] box 12 D6:65:3F:DF:00:18 back after 144.2 s
+[21:05:58.628] box 14 D1:46:3C:90:0A:02 linked
+[21:05:58.663] box 8 FC:F8:B2:B1:19:FC linked
+[21:05:58.664] box 13 F6:00:4D:3E:47:E3 linked
+[21:05:58.664] box 1 C6:89:5C:19:A7:FF linked
+[21:05:58.665] box 15 DD:AF:E4:BA:19:F1 linked
+[21:05:58.665] box 7 F8:F0:FE:4F:4B:13 linked
+[21:05:58.666] box 11 E2:97:F1:CE:DA:5C linked
+[21:05:58.666] box 17 D2:FE:ED:FF:6B:24 linked
+[21:05:58.667] box 9 CD:D7:F3:60:76:20 linked
+[21:05:58.667] box 10 DE:E5:9D:A0:86:AF linked
+[21:05:58.668] box 16 C8:CC:77:48:7A:92 linked
+[21:06:00.505] P4 fw=0.4.10 c6=0.0.0 caps=0xD7 reset=3 slot=1 released=0 qfull=0 big=0 uartovf=0/0
+[21:06:25.681] box 5 CF:16:AA:4E:66:CD DROPPED 0x16 the sub-master ended it
+[21:06:25.681] box 3 C5:39:7E:E5:21:F5 DROPPED 0x16 the sub-master ended it
+[21:06:25.683] box 18 C9:A6:2C:45:CD:DF DROPPED 0x16 the sub-master ended it
+[21:06:25.683] box 6 FC:DE:CF:29:53:36 DROPPED 0x16 the sub-master ended it
+[21:06:25.684] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x16 the sub-master ended it
+[21:06:25.684] box 12 D6:65:3F:DF:00:18 DROPPED 0x16 the sub-master ended it
+[21:06:25.685] box 4 E7:85:FC:D8:6C:A6 DROPPED 0x16 the sub-master ended it
+[21:06:25.685] box 14 D1:46:3C:90:0A:02 DROPPED 0x16 the sub-master ended it
+[21:06:25.732] BG24 A fw=0.3.4 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[21:06:25.733] box 13 F6:00:4D:3E:47:E3 DROPPED 0x16 the sub-master ended it
+[21:06:25.734] box 1 C6:89:5C:19:A7:FF DROPPED 0x16 the sub-master ended it
+[21:06:25.734] box 8 FC:F8:B2:B1:19:FC DROPPED 0x16 the sub-master ended it
+[21:06:25.735] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x16 the sub-master ended it
+[21:06:25.736] box 16 C8:CC:77:48:7A:92 DROPPED 0x16 the sub-master ended it
+[21:06:25.736] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x16 the sub-master ended it
+[21:06:25.737] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x16 the sub-master ended it
+[21:06:25.738] BG24 B fw=0.3.4 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[21:06:25.956] box 9 CD:D7:F3:60:76:20 DROPPED 0x16 the sub-master ended it
+[21:06:25.958] box 11 E2:97:F1:CE:DA:5C DROPPED 0x16 the sub-master ended it
+[21:06:25.959] box 10 DE:E5:9D:A0:86:AF DROPPED 0x16 the sub-master ended it
+[23:54:22.793] P4 fw=0.4.10 c6=0.0.0 caps=0xD5 reset=3 slot=1 released=0 qfull=0 big=0 uartovf=0/0
+[23:54:22.821] BG24 A fw=0.3.4 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[23:54:22.822] BG24 B fw=0.3.4 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[23:55:13.979] P4 fw=0.4.10 c6=0.0.0 caps=0xD7 reset=3 slot=1 released=0 qfull=0 big=0 uartovf=0/0
+[23:56:38.479] P4 fw=0.4.10 c6=0.0.0 caps=0xD5 reset=5 slot=1 released=0 qfull=0 big=0 uartovf=0/0
+[23:56:38.525] BG24 A fw=0.3.4 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[23:56:38.526] BG24 B fw=0.3.4 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[23:57:26.948] P4 fw=0.4.10 c6=0.0.0 caps=0xD7 reset=5 slot=1 released=0 qfull=0 big=0 uartovf=0/0
+[00:01:33.852] FEED down (closed by the app): grant ends in 10 s unless the app is back
+[00:01:52.760] FEED up
+[00:03:48.255] box 8 FC:F8:B2:B1:19:FC back after 10642.5 s
+[00:03:48.410] box 15 DD:AF:E4:BA:19:F1 back after 10642.7 s
+[00:03:48.558] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[00:03:48.559] box 17 D2:FE:ED:FF:6B:24 back after 10642.8 s
+[00:03:48.611] BG24 B fw=0.3.4 hold=1 goconn=1 set=v5 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:03:48.653] box 2 D8:F0:9C:A0:F7:85 back after 10643.0 s
+[00:03:48.654] BG24 A fw=0.3.4 hold=1 goconn=1 set=v5 behind=0 silent=0 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[00:03:48.745] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x3E link never got going
+[00:03:48.950] box 17 D2:FE:ED:FF:6B:24 back after 0.2 s
+[00:03:48.964] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x3E link never got going
+[00:03:49.280] box 15 DD:AF:E4:BA:19:F1 back after 0.7 s
+[00:03:49.474] box 12 D6:65:3F:DF:00:18 back after 10643.8 s
+[00:03:50.246] box 1 C6:89:5C:19:A7:FF back after 10644.5 s
+[00:03:50.394] box 1 C6:89:5C:19:A7:FF DROPPED 0x3E link never got going
+[00:03:50.543] box 16 C8:CC:77:48:7A:92 back after 10644.8 s
+[00:03:50.691] box 14 D1:46:3C:90:0A:02 back after 10645.0 s
+[00:03:50.692] box 17 D2:FE:ED:FF:6B:24 back after 1.7 s
+[00:03:51.221] box 11 E2:97:F1:CE:DA:5C back after 10645.3 s
+[00:03:51.635] box 10 DE:E5:9D:A0:86:AF back after 10645.7 s
+[00:03:51.818] box 7 F8:F0:FE:4F:4B:13 back after 10646.1 s
+[00:03:51.820] box 5 CF:16:AA:4E:66:CD back after 10646.1 s
+[00:03:51.823] box 13 F6:00:4D:3E:47:E3 back after 10646.1 s
+[00:03:51.932] BG24 A fw=0.3.4 hold=1 goconn=1 set=v5 behind=0 silent=1 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[00:03:51.978] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x3E link never got going
+[00:03:51.987] box 5 CF:16:AA:4E:66:CD DROPPED 0x3E link never got going
+[00:03:51.987] box 13 F6:00:4D:3E:47:E3 DROPPED 0x3E link never got going
+[00:03:52.031] BG24 A fw=0.3.4 hold=1 goconn=1 set=v5 behind=0 silent=0 drops rx=11 bad=11 retry=0 fail=0 up=0 denied=0
+[00:03:52.245] box 1 C6:89:5C:19:A7:FF back after 1.9 s
+[00:03:52.353] box 1 C6:89:5C:19:A7:FF linked
+[00:03:52.390] box 1 C6:89:5C:19:A7:FF DROPPED 0x3E link never got going
+[00:03:52.439] box 3 C5:39:7E:E5:21:F5 back after 10646.8 s
+[00:03:52.502] box 7 F8:F0:FE:4F:4B:13 back after 0.5 s
+[00:03:52.537] box 5 CF:16:AA:4E:66:CD back after 0.6 s
+[00:03:52.593] box 9 CD:D7:F3:60:76:20 back after 10646.6 s
+[00:03:52.594] box 3 C5:39:7E:E5:21:F5 DROPPED 0x3E link never got going
+[00:03:52.595] box 6 FC:DE:CF:29:53:36 back after 10646.9 s
+[00:03:52.646] box 7 F8:F0:FE:4F:4B:13 linked
+[00:03:52.701] box 18 C9:A6:2C:45:CD:DF back after 10647.0 s
+[00:03:52.701] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x3E link never got going
+[00:03:52.744] box 10 DE:E5:9D:A0:86:AF linked
+[00:03:52.746] box 18 C9:A6:2C:45:CD:DF linked
+[00:03:52.746] box 9 CD:D7:F3:60:76:20 linked
+[00:03:52.747] box 6 FC:DE:CF:29:53:36 linked
+[00:03:52.805] box 5 CF:16:AA:4E:66:CD DROPPED 0x3E link never got going
+[00:03:52.849] box 6 FC:DE:CF:29:53:36 DROPPED 0x3E link never got going
+[00:03:52.849] box 4 E7:85:FC:D8:6C:A6 back after 10647.2 s
+[00:03:52.850] box 18 C9:A6:2C:45:CD:DF DROPPED 0x3E link never got going
+[00:03:52.951] box 4 E7:85:FC:D8:6C:A6 DROPPED 0x3E link never got going
+[00:03:53.314] box 18 C9:A6:2C:45:CD:DF back after 0.5 s
+[00:03:53.411] box 13 F6:00:4D:3E:47:E3 back after 1.4 s
+[00:03:53.620] box 4 E7:85:FC:D8:6C:A6 back after 0.7 s
+[00:03:53.771] box 6 FC:DE:CF:29:53:36 back after 0.9 s
+[00:03:54.404] box 5 CF:16:AA:4E:66:CD back after 1.6 s
+[00:03:54.592] box 3 C5:39:7E:E5:21:F5 back after 2.0 s
+[00:03:55.115] BG24 B fw=0.3.4 hold=1 goconn=0 set=v5 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:03:55.564] BG24 A fw=0.3.4 hold=1 goconn=0 set=v5 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:03:58.295] BG24 A fw=0.3.4 hold=1 goconn=0 set=v6 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:03:58.296] BG24 B fw=0.3.4 hold=1 goconn=0 set=v6 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:04:01.447] BG24 A fw=0.3.4 hold=1 goconn=0 set=v6 behind=0 silent=16 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:04:01.447] BG24 B fw=0.3.4 hold=1 goconn=0 set=v6 behind=0 silent=2 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:04:02.529] BG24 B fw=0.3.4 hold=1 goconn=0 set=v6 behind=0 silent=1 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:04:02.791] BG24 A fw=0.3.4 hold=1 goconn=0 set=v6 behind=0 silent=1 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:04:03.965] BG24 A fw=0.3.4 hold=1 goconn=0 set=v6 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:04:04.727] BG24 B fw=0.3.4 hold=1 goconn=0 set=v6 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:04:45.291] P4 fw=0.4.10 c6=0.0.0 caps=0xD5 reset=5 slot=1 released=0 qfull=0 big=0 uartovf=0/0
+[00:04:45.610] BG24 A fw=0.3.4 hold=1 goconn=0 set=v6 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:04:45.706] BG24 B fw=0.3.4 hold=1 goconn=0 set=v6 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:04:45.723] box 10 DE:E5:9D:A0:86:AF linked
+[00:04:45.724] box 9 CD:D7:F3:60:76:20 linked
+[00:04:45.794] box 8 FC:F8:B2:B1:19:FC linked
+[00:04:45.795] box 2 D8:F0:9C:A0:F7:85 linked
+[00:04:45.795] box 12 D6:65:3F:DF:00:18 linked
+[00:04:45.796] box 15 DD:AF:E4:BA:19:F1 linked
+[00:04:45.797] box 14 D1:46:3C:90:0A:02 linked
+[00:04:45.797] box 16 C8:CC:77:48:7A:92 linked
+[00:04:45.798] box 17 D2:FE:ED:FF:6B:24 linked
+[00:04:45.798] box 11 E2:97:F1:CE:DA:5C linked
+[00:04:45.799] box 1 C6:89:5C:19:A7:FF back after 53.4 s
+[00:04:45.800] box 18 C9:A6:2C:45:CD:DF linked
+[00:04:45.800] box 7 F8:F0:FE:4F:4B:13 back after 53.1 s
+[00:04:45.801] box 13 F6:00:4D:3E:47:E3 linked
+[00:04:45.802] box 4 E7:85:FC:D8:6C:A6 linked
+[00:04:45.802] box 6 FC:DE:CF:29:53:36 linked
+[00:04:45.803] box 5 CF:16:AA:4E:66:CD linked
+[00:04:45.804] box 3 C5:39:7E:E5:21:F5 linked
+[00:04:48.313] box 9 CD:D7:F3:60:76:20 DROPPED 0x13 the Zircon ended it
+[00:04:48.558] BG24 B fw=0.3.4 hold=1 goconn=1 set=v6 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:04:48.872] BG24 A fw=0.3.4 hold=1 goconn=1 set=v6 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:04:52.450] box 9 CD:D7:F3:60:76:20 back after 4.1 s
+[00:04:52.764] box 9 CD:D7:F3:60:76:20 linked
+[00:04:52.809] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[00:04:52.816] BG24 B fw=0.3.4 hold=1 goconn=0 set=v6 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:04:53.226] BG24 A fw=0.3.4 hold=1 goconn=0 set=v6 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:05:27.463] P4 fw=0.4.10 c6=0.0.0 caps=0xD7 reset=5 slot=1 released=0 qfull=0 big=0 uartovf=0/0
+[00:06:44.368] box 10 DE:E5:9D:A0:86:AF DROPPED 0x16 the sub-master ended it
+[00:06:44.424] BG24 B fw=0.3.4 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:06:44.575] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x16 the sub-master ended it
+[00:06:44.576] box 8 FC:F8:B2:B1:19:FC DROPPED 0x16 the sub-master ended it
+[00:06:44.577] box 14 D1:46:3C:90:0A:02 DROPPED 0x16 the sub-master ended it
+[00:06:44.578] box 16 C8:CC:77:48:7A:92 DROPPED 0x16 the sub-master ended it
+[00:06:44.579] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x16 the sub-master ended it
+[00:06:44.579] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x16 the sub-master ended it
+[00:06:44.580] box 18 C9:A6:2C:45:CD:DF DROPPED 0x16 the sub-master ended it
+[00:06:44.581] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x16 the sub-master ended it
+[00:06:44.581] box 11 E2:97:F1:CE:DA:5C DROPPED 0x16 the sub-master ended it
+[00:06:44.582] box 1 C6:89:5C:19:A7:FF DROPPED 0x16 the sub-master ended it
+[00:06:44.583] box 6 FC:DE:CF:29:53:36 DROPPED 0x16 the sub-master ended it
+[00:06:44.584] box 12 D6:65:3F:DF:00:18 DROPPED 0x16 the sub-master ended it
+[00:06:44.584] box 4 E7:85:FC:D8:6C:A6 DROPPED 0x16 the sub-master ended it
+[00:06:44.585] box 5 CF:16:AA:4E:66:CD DROPPED 0x16 the sub-master ended it
+[00:06:44.585] box 9 CD:D7:F3:60:76:20 DROPPED 0x16 the sub-master ended it
+[00:06:44.586] box 3 C5:39:7E:E5:21:F5 DROPPED 0x16 the sub-master ended it
+[00:06:44.587] BG24 A fw=0.3.4 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:06:48.360] box 13 F6:00:4D:3E:47:E3 DROPPED 0x22 the Zircon stopped answering
+[00:17:56.467] FEED down ([Errno 104] Connection reset by peer): grant ends in 10 s unless the app is back
+[00:18:15.443] FEED up
+[00:20:11.052] box 3 C5:39:7E:E5:21:F5 back after 806.5 s
+[00:20:11.199] box 13 F6:00:4D:3E:47:E3 back after 802.8 s
+[00:20:11.270] box 3 C5:39:7E:E5:21:F5 DROPPED 0x3E link never got going
+[00:20:11.295] box 12 D6:65:3F:DF:00:18 back after 806.7 s
+[00:20:11.296] box 17 D2:FE:ED:FF:6B:24 back after 806.7 s
+[00:20:11.355] BG24 B fw=0.3.4 hold=1 goconn=1 set=v171 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:20:11.357] box 5 CF:16:AA:4E:66:CD back after 806.8 s
+[00:20:11.407] box 12 D6:65:3F:DF:00:18 DROPPED 0x3E link never got going
+[00:20:11.460] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x3E link never got going
+[00:20:11.501] box 6 FC:DE:CF:29:53:36 back after 806.9 s
+[00:20:11.504] BG24 A fw=0.3.4 hold=1 goconn=1 set=v171 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:20:11.504] box 10 DE:E5:9D:A0:86:AF back after 807.1 s
+[00:20:11.505] box 2 D8:F0:9C:A0:F7:85 back after 806.9 s
+[00:20:11.507] box 1 C6:89:5C:19:A7:FF back after 806.9 s
+[00:20:11.508] box 5 CF:16:AA:4E:66:CD DROPPED 0x3E link never got going
+[00:20:11.669] box 1 C6:89:5C:19:A7:FF DROPPED 0x3E link never got going
+[00:20:11.671] box 7 F8:F0:FE:4F:4B:13 back after 807.1 s
+[00:20:11.866] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x3E link never got going
+[00:20:12.218] box 15 DD:AF:E4:BA:19:F1 back after 807.6 s
+[00:20:12.322] box 5 CF:16:AA:4E:66:CD back after 0.8 s
+[00:20:12.487] box 17 D2:FE:ED:FF:6B:24 back after 1.0 s
+[00:20:12.734] box 16 C8:CC:77:48:7A:92 back after 808.2 s
+[00:20:12.949] box 18 C9:A6:2C:45:CD:DF back after 808.4 s
+[00:20:13.248] box 14 D1:46:3C:90:0A:02 back after 808.7 s
+[00:20:14.324] box 12 D6:65:3F:DF:00:18 back after 2.9 s
+[00:20:14.393] box 11 E2:97:F1:CE:DA:5C back after 809.8 s
+[00:20:14.425] box 7 F8:F0:FE:4F:4B:13 back after 2.6 s
+[00:20:14.475] box 8 FC:F8:B2:B1:19:FC back after 809.9 s
+[00:20:14.528] box 9 CD:D7:F3:60:76:20 back after 809.9 s
+[00:20:14.680] box 12 D6:65:3F:DF:00:18 DROPPED 0x16 the sub-master ended it
+[00:20:14.740] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x3E link never got going
+[00:20:14.741] box 3 C5:39:7E:E5:21:F5 back after 3.5 s
+[00:20:14.743] box 4 E7:85:FC:D8:6C:A6 back after 810.2 s
+[00:20:14.744] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[00:20:14.885] box 4 E7:85:FC:D8:6C:A6 DROPPED 0x3E link never got going
+[00:20:14.887] box 12 D6:65:3F:DF:00:18 back after 0.2 s
+[00:20:14.942] BG24 A fw=0.3.4 hold=1 goconn=1 set=v171 behind=0 silent=1 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:20:15.089] box 12 D6:65:3F:DF:00:18 DROPPED 0x3E link never got going
+[00:20:15.148] BG24 A fw=0.3.4 hold=1 goconn=1 set=v171 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:20:15.161] box 1 C6:89:5C:19:A7:FF back after 3.5 s
+[00:20:15.350] box 1 C6:89:5C:19:A7:FF DROPPED 0x3E link never got going
+[00:20:16.068] box 9 CD:D7:F3:60:76:20 back after 1.3 s
+[00:20:16.168] box 4 E7:85:FC:D8:6C:A6 back after 1.3 s
+[00:20:16.231] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[00:20:16.520] BG24 A fw=0.3.4 hold=1 goconn=1 set=v171 behind=0 silent=1 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:20:16.532] BG24 A fw=0.3.4 hold=1 goconn=1 set=v171 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:20:17.109] box 7 F8:F0:FE:4F:4B:13 back after 2.4 s
+[00:20:17.146] BG24 A fw=0.3.4 hold=1 goconn=1 set=v171 behind=0 silent=1 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:20:17.156] box 12 D6:65:3F:DF:00:18 back after 2.1 s
+[00:20:17.299] box 12 D6:65:3F:DF:00:18 DROPPED 0x3E link never got going
+[00:20:17.410] box 1 C6:89:5C:19:A7:FF back after 2.1 s
+[00:20:17.598] box 1 C6:89:5C:19:A7:FF DROPPED 0x3E link never got going
+[00:20:17.858] box 9 CD:D7:F3:60:76:20 back after 1.6 s
+[00:20:17.859] BG24 A fw=0.3.4 hold=1 goconn=1 set=v171 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:20:17.862] box 1 C6:89:5C:19:A7:FF back after 0.3 s
+[00:20:19.089] box 12 D6:65:3F:DF:00:18 back after 1.8 s
+[00:20:19.866] BG24 B fw=0.3.4 hold=1 goconn=0 set=v171 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:20:20.221] BG24 A fw=0.3.4 hold=1 goconn=0 set=v171 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:20:20.881] BG24 B fw=0.3.4 hold=1 goconn=0 set=v171 behind=0 silent=1 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:20:22.063] BG24 B fw=0.3.4 hold=1 goconn=0 set=v171 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:20:23.141] BG24 A fw=0.3.4 hold=1 goconn=0 set=v171 behind=0 silent=1 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:20:23.994] BG24 B fw=0.3.4 hold=1 goconn=0 set=v172 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:20:24.412] BG24 A fw=0.3.4 hold=1 goconn=0 set=v172 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:20:27.175] BG24 A fw=0.3.4 hold=1 goconn=0 set=v172 behind=0 silent=14 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:20:27.176] BG24 B fw=0.3.4 hold=1 goconn=0 set=v172 behind=0 silent=4 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:20:28.209] BG24 A fw=0.3.4 hold=1 goconn=0 set=v172 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:20:28.260] BG24 B fw=0.3.4 hold=1 goconn=0 set=v172 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:23:14.101] P4 fw=0.4.10 c6=0.0.0 caps=0xD5 reset=5 slot=1 released=0 qfull=0 big=0 uartovf=0/0
+[00:23:14.219] BG24 B fw=0.3.4 hold=1 goconn=0 set=v172 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:23:14.226] BG24 A fw=0.3.4 hold=1 goconn=0 set=v172 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:23:14.253] box 7 F8:F0:FE:4F:4B:13 linked
+[00:23:14.254] box 8 FC:F8:B2:B1:19:FC linked
+[00:23:14.254] box 4 E7:85:FC:D8:6C:A6 linked
+[00:23:14.255] box 3 C5:39:7E:E5:21:F5 linked
+[00:23:14.440] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x16 the sub-master ended it
+[00:23:14.441] box 6 FC:DE:CF:29:53:36 DROPPED 0x16 the sub-master ended it
+[00:23:14.443] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x16 the sub-master ended it
+[00:23:14.443] box 16 C8:CC:77:48:7A:92 DROPPED 0x16 the sub-master ended it
+[00:23:14.444] box 5 CF:16:AA:4E:66:CD DROPPED 0x16 the sub-master ended it
+[00:23:14.445] box 18 C9:A6:2C:45:CD:DF DROPPED 0x16 the sub-master ended it
+[00:23:14.445] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x16 the sub-master ended it
+[00:23:14.446] box 9 CD:D7:F3:60:76:20 DROPPED 0x16 the sub-master ended it
+[00:23:14.447] box 1 C6:89:5C:19:A7:FF DROPPED 0x16 the sub-master ended it
+[00:23:14.447] box 13 F6:00:4D:3E:47:E3 linked
+[00:23:14.448] box 10 DE:E5:9D:A0:86:AF linked
+[00:23:14.449] box 14 D1:46:3C:90:0A:02 linked
+[00:23:14.449] box 11 E2:97:F1:CE:DA:5C linked
+[00:23:14.450] box 12 D6:65:3F:DF:00:18 linked
+[00:23:14.450] box 11 E2:97:F1:CE:DA:5C DROPPED 0x16 the sub-master ended it
+[00:23:14.451] box 14 D1:46:3C:90:0A:02 DROPPED 0x16 the sub-master ended it
+[00:23:14.451] box 12 D6:65:3F:DF:00:18 DROPPED 0x16 the sub-master ended it
+[00:23:14.452] box 10 DE:E5:9D:A0:86:AF DROPPED 0x16 the sub-master ended it
+[00:23:14.498] BG24 A fw=0.3.4 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:23:14.546] box 3 C5:39:7E:E5:21:F5 DROPPED 0x16 the sub-master ended it
+[00:23:14.548] BG24 B fw=0.3.4 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:23:14.549] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x16 the sub-master ended it
+[00:23:14.697] box 4 E7:85:FC:D8:6C:A6 DROPPED 0x16 the sub-master ended it
+[00:23:18.146] box 13 F6:00:4D:3E:47:E3 DROPPED 0x08 signal lost (no answer in time)
+[00:23:18.196] box 8 FC:F8:B2:B1:19:FC DROPPED 0x22 the Zircon stopped answering
+[00:23:28.134] P4 fw=0.4.10 c6=0.0.0 caps=0xD7 reset=5 slot=1 released=0 qfull=0 big=0 uartovf=0/0
+[00:52:53.625] FEED down (closed by the app): grant ends in 10 s unless the app is back
+[00:53:12.686] FEED up
+[00:55:08.091] box 10 DE:E5:9D:A0:86:AF back after 1913.6 s
+[00:55:08.137] BG24 A fw=0.3.4 hold=1 goconn=1 set=v11 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:55:08.138] box 9 CD:D7:F3:60:76:20 back after 1913.7 s
+[00:55:08.139] BG24 B fw=0.3.4 hold=1 goconn=1 set=v11 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:55:08.294] box 9 CD:D7:F3:60:76:20 DROPPED 0x3E link never got going
+[00:55:08.394] box 15 DD:AF:E4:BA:19:F1 back after 1914.0 s
+[00:55:08.450] box 14 D1:46:3C:90:0A:02 back after 1914.0 s
+[00:55:08.497] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x3E link never got going
+[00:55:08.603] box 17 D2:FE:ED:FF:6B:24 back after 1914.2 s
+[00:55:08.613] box 1 C6:89:5C:19:A7:FF back after 1914.2 s
+[00:55:08.804] box 1 C6:89:5C:19:A7:FF DROPPED 0x3E link never got going
+[00:55:08.988] box 16 C8:CC:77:48:7A:92 back after 1914.5 s
+[00:55:09.012] box 5 CF:16:AA:4E:66:CD back after 1914.6 s
+[00:55:09.212] box 5 CF:16:AA:4E:66:CD DROPPED 0x3E link never got going
+[00:55:09.319] box 13 F6:00:4D:3E:47:E3 back after 1911.2 s
+[00:55:09.475] box 13 F6:00:4D:3E:47:E3 DROPPED 0x3E link never got going
+[00:55:09.633] box 2 D8:F0:9C:A0:F7:85 back after 1915.2 s
+[00:55:09.831] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x3E link never got going
+[00:55:09.995] box 15 DD:AF:E4:BA:19:F1 back after 1.5 s
+[00:55:10.210] box 18 C9:A6:2C:45:CD:DF back after 1915.8 s
+[00:55:10.610] box 8 FC:F8:B2:B1:19:FC back after 1912.4 s
+[00:55:10.610] box 8 FC:F8:B2:B1:19:FC DROPPED 0x3E link never got going
+[00:55:11.019] box 12 D6:65:3F:DF:00:18 back after 1916.6 s
+[00:55:11.060] box 8 FC:F8:B2:B1:19:FC back after 0.4 s
+[00:55:11.061] box 5 CF:16:AA:4E:66:CD back after 1.8 s
+[00:55:11.166] box 12 D6:65:3F:DF:00:18 DROPPED 0x3E link never got going
+[00:55:11.222] box 1 C6:89:5C:19:A7:FF back after 2.4 s
+[00:55:11.318] box 4 E7:85:FC:D8:6C:A6 back after 1916.6 s
+[00:55:11.482] box 2 D8:F0:9C:A0:F7:85 back after 1.7 s
+[00:55:11.482] box 7 F8:F0:FE:4F:4B:13 back after 1916.9 s
+[00:55:12.078] box 13 F6:00:4D:3E:47:E3 back after 2.6 s
+[00:55:12.652] box 9 CD:D7:F3:60:76:20 back after 4.4 s
+[00:55:12.803] box 14 D1:46:3C:90:0A:02 DROPPED 0x08 signal lost (no answer in time)
+[00:55:13.108] box 6 FC:DE:CF:29:53:36 back after 1918.7 s
+[00:55:13.364] box 11 E2:97:F1:CE:DA:5C back after 1918.9 s
+[00:55:13.981] box 14 D1:46:3C:90:0A:02 back after 1.2 s
+[00:55:14.089] box 3 C5:39:7E:E5:21:F5 back after 1919.5 s
+[00:55:14.248] box 3 C5:39:7E:E5:21:F5 DROPPED 0x3E link never got going
+[00:55:14.553] box 12 D6:65:3F:DF:00:18 back after 3.4 s
+[00:55:15.065] BG24 B fw=0.3.4 hold=1 goconn=1 set=v11 behind=0 silent=1 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:55:15.068] BG24 B fw=0.3.4 hold=1 goconn=1 set=v11 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:55:15.733] box 3 C5:39:7E:E5:21:F5 back after 1.5 s
+[00:55:17.066] BG24 A fw=0.3.4 hold=1 goconn=0 set=v11 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:55:17.161] BG24 B fw=0.3.4 hold=1 goconn=0 set=v11 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:55:17.696] BG24 A fw=0.3.4 hold=1 goconn=0 set=v11 behind=0 silent=1 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:55:18.752] BG24 A fw=0.3.4 hold=1 goconn=0 set=v11 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:55:23.000] BG24 A fw=0.3.4 hold=1 goconn=0 set=v12 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:55:23.001] BG24 B fw=0.3.4 hold=1 goconn=0 set=v12 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:55:24.022] BG24 A fw=0.3.4 hold=1 goconn=0 set=v12 behind=0 silent=13 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:55:24.023] BG24 B fw=0.3.4 hold=1 goconn=0 set=v12 behind=0 silent=5 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:55:26.026] BG24 B fw=0.3.4 hold=1 goconn=0 set=v12 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:55:26.031] BG24 A fw=0.3.4 hold=1 goconn=0 set=v12 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:58:07.187] box 18 C9:A6:2C:45:CD:DF DROPPED 0x16 the sub-master ended it
+[00:58:07.189] box 10 DE:E5:9D:A0:86:AF DROPPED 0x16 the sub-master ended it
+[00:58:07.189] box 17 D2:FE:ED:FF:6B:24 DROPPED 0x16 the sub-master ended it
+[00:58:07.190] box 15 DD:AF:E4:BA:19:F1 DROPPED 0x16 the sub-master ended it
+[00:58:07.194] box 16 C8:CC:77:48:7A:92 DROPPED 0x16 the sub-master ended it
+[00:58:07.240] BG24 B fw=0.3.4 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=1 bad=1 retry=0 fail=0 up=0 denied=0
+[00:58:07.291] box 8 FC:F8:B2:B1:19:FC DROPPED 0x16 the sub-master ended it
+[00:58:07.294] box 7 F8:F0:FE:4F:4B:13 DROPPED 0x16 the sub-master ended it
+[00:58:07.294] box 1 C6:89:5C:19:A7:FF DROPPED 0x16 the sub-master ended it
+[00:58:07.295] box 4 E7:85:FC:D8:6C:A6 DROPPED 0x16 the sub-master ended it
+[00:58:07.296] box 2 D8:F0:9C:A0:F7:85 DROPPED 0x16 the sub-master ended it
+[00:58:07.300] box 13 F6:00:4D:3E:47:E3 DROPPED 0x16 the sub-master ended it
+[00:58:07.302] box 11 E2:97:F1:CE:DA:5C DROPPED 0x16 the sub-master ended it
+[00:58:07.304] box 14 D1:46:3C:90:0A:02 DROPPED 0x16 the sub-master ended it
+[00:58:07.306] box 6 FC:DE:CF:29:53:36 DROPPED 0x16 the sub-master ended it
+[00:58:07.308] box 9 CD:D7:F3:60:76:20 DROPPED 0x16 the sub-master ended it
+[00:58:07.312] box 3 C5:39:7E:E5:21:F5 DROPPED 0x16 the sub-master ended it
+[00:58:07.314] box 12 D6:65:3F:DF:00:18 DROPPED 0x16 the sub-master ended it
+[00:58:07.317] BG24 A fw=0.3.4 hold=0 goconn=0 set=v0 behind=0 silent=0 drops rx=12 bad=12 retry=0 fail=0 up=0 denied=0
+[00:58:11.043] box 5 CF:16:AA:4E:66:CD DROPPED 0x08 signal lost (no answer in time)
+--- drops per box (the last one is often the normal end of the run)
+box ? E2:8C:5E:07:14:A8: 326 drop(s), 37325.4 s down, reasons 0x3E 0x3E 0x3E 0x3E 0x08 0x08 0x08 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x3E 0x3E 0x08 0x3E 0x3E 0x08 0x3E 0x08 0x3E 0x08 0x3E 0x08 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x08 0x3E 0x3E 0x08 0x3E 0x08 0x3E 0x08 0x3E 0x08 0x3E 0x3E 0x08 0x3E 0x3E 0x08 0x3E 0x08 0x3E 0x3E 0x08 0x3E 0x08 0x3E 0x08 0x08 0x08 0x08 0x08 0x3E 0x08 0x3E 0x08 0x3E 0x3E 0x08 0x08 0x3E 0x3E 0x08 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x08 0x08 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x3E 0x3E 0x08 0x3E 0x08 0x08 0x3E 0x3E 0x08 0x08 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x08 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x08 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x08 0x3E 0x08 0x3E 0x08 0x08 0x08 0x08 0x3E 0x3E 0x3E 0x08 0x3E 0x08 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x3E 0x3E 0x08 0x08 0x3E 0x08 0x3E 0x08 0x3E 0x3E 0x3E 0x08 0x3E 0x3E 0x3E 0x08 0x3E 0x08 0x3E 0x3E 0x08 0x08 0x3E 0x3E 0x08 0x08 0x3E 0x08 0x3E 0x08 0x3E 0x08 0x08 0x08 0x08 0x3E 0x3E 0x3E 0x08 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x3E 0x08 0x3E 0x08 0x3E 0x3E 0x08 0x3E 0x3E 0x08 0x3E 0x3E 0x08 0x08 0x3E 0x3E 0x08 0x3E 0x08 0x3E 0x08 0x3E 0x3E 0x08 0x3E 0x08 0x3E 0x08 0x3E 0x3E 0x08 0x3E 0x3E 0x08 0x3E 0x3E 0x08 0x3E 0x08 0x3E 0x08 0x08 0x3E 0x08 0x3E 0x08 0x08 0x08 0x08 0x08 0x08 0x08 0x08 0x08 0x3E 0x08 0x3E 0x3E 0x08 0x3E 0x08 0x08 0x3E 0x3E 0x08 0x3E 0x08 0x08 0x08 0x3E 0x08 0x3E 0x08 0x08 0x08 0x08 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x08 0x3E 0x3E 0x08
+box 1 C6:89:5C:19:A7:FF: 26 drop(s), 68932.5 s down, reasons 0x3E 0x08 0x3E 0x3E 0x3E 0x16 0x08 0x3E 0x16 0x08 0x16 0x16 0x16 0x08 0x3E 0x16 0x16 0x3E 0x3E 0x16 0x3E 0x3E 0x3E 0x16 0x3E 0x16
+box 2 D8:F0:9C:A0:F7:85: 20 drop(s), 68871.6 s down, reasons 0x08 0x08 0x3E 0x16 0x08 0x16 0x3E 0x3E 0x16 0x08 0x16 0x16 0x16 0x3E 0x3E 0x16 0x16 0x16 0x3E 0x16
+box 3 C5:39:7E:E5:21:F5: 25 drop(s), 68870.3 s down, reasons 0x08 0x3E 0x3E 0x16 0x3E 0x08 0x3E 0x08 0x16 0x08 0x3E 0x16 0x3E 0x16 0x3E 0x16 0x16 0x3E 0x16 0x3E 0x16 0x3E 0x16 0x3E 0x16
+box 4 E7:85:FC:D8:6C:A6: 15 drop(s), 68868.5 s down, reasons 0x22 0x3E 0x08 0x16 0x16 0x3E 0x16 0x16 0x16 0x16 0x3E 0x16 0x3E 0x16 0x16
+box 5 CF:16:AA:4E:66:CD: 10 drop(s), 13374.5 s down, reasons 0x3E 0x3E 0x16 0x3E 0x3E 0x16 0x3E 0x16 0x3E 0x08
+box 6 FC:DE:CF:29:53:36: 5 drop(s), 13373.4 s down, reasons 0x16 0x3E 0x16 0x16 0x16
+box 7 F8:F0:FE:4F:4B:13: 27 drop(s), 68899.6 s down, reasons 0x08 0x16 0x3E 0x08 0x3E 0x16 0x08 0x3E 0x3E 0x16 0x16 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x16 0x16 0x16 0x3E 0x3E 0x16 0x3E 0x3E 0x16 0x16
+box 8 FC:F8:B2:B1:19:FC: 20 drop(s), 68836.0 s down, reasons 0x08 0x3E 0x08 0x3E 0x3E 0x16 0x3E 0x16 0x16 0x3E 0x3E 0x16 0x16 0x3E 0x16 0x16 0x16 0x22 0x3E 0x16
+box 9 CD:D7:F3:60:76:20: 31 drop(s), 68873.6 s down, reasons 0x3E 0x16 0x3E 0x08 0x3E 0x3E 0x16 0x08 0x16 0x16 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x16 0x16 0x16 0x13 0x3E 0x16 0x3E 0x3E 0x16 0x3E 0x16
+box 10 DE:E5:9D:A0:86:AF: 16 drop(s), 68871.5 s down, reasons 0x16 0x16 0x08 0x08 0x08 0x3E 0x16 0x3E 0x16 0x16 0x3E 0x16 0x16 0x16 0x16 0x16
+box 11 E2:97:F1:CE:DA:5C: 16 drop(s), 68847.6 s down, reasons 0x16 0x3E 0x08 0x3E 0x16 0x08 0x16 0x08 0x16 0x16 0x16 0x3E 0x16 0x16 0x16 0x16
+box 12 D6:65:3F:DF:00:18: 27 drop(s), 69032.1 s down, reasons 0x16 0x16 0x3E 0x16 0x16 0x08 0x08 0x08 0x08 0x08 0x3E 0x16 0x3E 0x16 0x3E 0x08 0x3E 0x3E 0x16 0x16 0x3E 0x16 0x3E 0x3E 0x16 0x3E 0x16
+box 13 F6:00:4D:3E:47:E3: 21 drop(s), 68840.2 s down, reasons 0x3E 0x3E 0x3E 0x3E 0x3E 0x16 0x16 0x3E 0x16 0x3E 0x16 0x16 0x08 0x3E 0x16 0x16 0x3E 0x22 0x08 0x3E 0x16
+box 14 D1:46:3C:90:0A:02: 56 drop(s), 68870.9 s down, reasons 0x08 0x3E 0x3E 0x08 0x3E 0x16 0x3E 0x16 0x16 0x16 0x3E 0x3E 0x08 0x3E 0x3E 0x3E 0x3E 0x16 0x08 0x3E 0x3E 0x3E 0x08 0x08 0x08 0x08 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x08 0x3E 0x3E 0x08 0x08 0x3E 0x08 0x3E 0x3E 0x3E 0x16 0x3E 0x3E 0x08 0x08 0x3E 0x16 0x3E 0x3E 0x16 0x16 0x16 0x08 0x16
+box 15 DD:AF:E4:BA:19:F1: 36 drop(s), 68867.7 s down, reasons 0x3E 0x3E 0x3E 0x16 0x16 0x08 0x3E 0x08 0x3E 0x08 0x3E 0x3E 0x3E 0x3E 0x3E 0x08 0x3E 0x3E 0x16 0x3E 0x3E 0x08 0x3E 0x16 0x08 0x3E 0x16 0x3E 0x16 0x16 0x16 0x3E 0x16 0x16 0x3E 0x16
+box 16 C8:CC:77:48:7A:92: 19 drop(s), 68863.1 s down, reasons 0x3E 0x08 0x16 0x16 0x3E 0x3E 0x16 0x3E 0x16 0x08 0x3E 0x16 0x08 0x16 0x3E 0x16 0x16 0x16 0x16
+box 17 D2:FE:ED:FF:6B:24: 23 drop(s), 68930.4 s down, reasons 0x3E 0x3E 0x16 0x3E 0x08 0x16 0x3E 0x3E 0x16 0x3E 0x08 0x16 0x3E 0x16 0x16 0x3E 0x16 0x3E 0x3E 0x16 0x3E 0x16 0x16
+box 18 C9:A6:2C:45:CD:DF: 18 drop(s), 68913.5 s down, reasons 0x16 0x3E 0x3E 0x16 0x3E 0x16 0x16 0x3E 0x3E 0x16 0x3E 0x08 0x16 0x16 0x3E 0x16 0x16 0x16
+--- drops per reason
+0x08 signal lost (no answer in time): 184
+0x3E link never got going: 383
+0x13 the Zircon ended it: 1
+0x22 the Zircon stopped answering: 3
+0x16 the sub-master ended it: 166

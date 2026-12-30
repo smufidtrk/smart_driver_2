@@ -1,0 +1,7 @@
+silver_z3corner_mounted  (2026-12-29 15:14:56)
+same silver antenna as silver_freespace, mounted at zone 3 corner on the truck, disconnected from Zircon, boxes as on shelf at the time, SOL cal slot 0
+range 700.0-1100.0 MHz, 201 points
+S11 minimum -40.2 dB at 948.0 MHz
+  902 MHz: S11 -4.4 dB, VSWR 4.04
+  915 MHz: S11 -4.0 dB, VSWR 4.40
+  928 MHz: S11 -4.3 dB, VSWR 4.15

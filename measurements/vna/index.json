@@ -1,0 +1,125 @@
+{
+ "measurements": {
+  "bronze_lib_mounted": {
+   "type": "bronze",
+   "id": "",
+   "condition": "mounted",
+   "location": "lib",
+   "note": "diamond 45 lib",
+   "created": "2026-12-30 11:14:09",
+   "avg": 4,
+   "source": "app"
+  },
+  "bronze_lib_mounted_2": {
+   "type": "bronze",
+   "id": "",
+   "condition": "mounted",
+   "location": "lib",
+   "note": "diamond 45 lib",
+   "created": "2026-12-30 11:15:51",
+   "avg": 4,
+   "source": "app"
+  },
+  "bronze_lib_mounted_3": {
+   "type": "bronze",
+   "id": "",
+   "condition": "mounted",
+   "location": "lib",
+   "note": "diamond 45 lib",
+   "created": "2026-12-30 11:16:06",
+   "avg": 4,
+   "source": "app"
+  },
+  "bronze_lib_mounted_4": {
+   "type": "bronze",
+   "id": "",
+   "condition": "mounted",
+   "location": "lib",
+   "note": "diamond 45 lib",
+   "created": "2026-12-30 11:16:37",
+   "avg": 4,
+   "source": "app"
+  },
+  "bronze_corner_mounted": {
+   "type": "bronze",
+   "id": "",
+   "condition": "mounted",
+   "location": "corner",
+   "note": "diamond 45 lib",
+   "created": "2026-12-30 11:19:06",
+   "avg": 4,
+   "source": "app"
+  },
+  "bronze_corner_mounted_2": {
+   "type": "bronze",
+   "id": "",
+   "condition": "mounted",
+   "location": "corner",
+   "note": "diamond 45 lib",
+   "created": "2026-12-30 11:19:37",
+   "avg": 4,
+   "source": "app"
+  },
+  "green_freespace": {
+   "type": "green",
+   "id": "",
+   "condition": "free space",
+   "location": "",
+   "note": "straight",
+   "created": "2026-12-30 11:45:08",
+   "avg": 4,
+   "source": "app"
+  },
+  "green_lib_mounted": {
+   "type": "green",
+   "id": "",
+   "condition": "mounted",
+   "location": "lib",
+   "note": "straight",
+   "created": "2026-12-30 11:46:18",
+   "avg": 4,
+   "source": "app"
+  },
+  "green_lib_mounted_2": {
+   "type": "green",
+   "id": "",
+   "condition": "mounted",
+   "location": "lib",
+   "note": "straight",
+   "created": "2026-12-30 11:46:37",
+   "avg": 4,
+   "source": "app"
+  },
+  "green_lib_mounted_3": {
+   "type": "green",
+   "id": "",
+   "condition": "mounted",
+   "location": "lib",
+   "note": "straight 60",
+   "created": "2026-12-30 11:47:42",
+   "avg": 4,
+   "source": "app"
+  },
+  "green_lib_mounted_4": {
+   "type": "green",
+   "id": "",
+   "condition": "mounted",
+   "location": "lib",
+   "note": "straight 60",
+   "created": "2026-12-30 11:48:00",
+   "avg": 4,
+   "source": "app"
+  }
+ },
+ "placements": {
+  "zone 2 corner": "silver 4",
+  "zone 3 corner": "silver 1",
+  "zone 4 corner": "silver 3",
+  "zone 5 corner": "silver 2"
+ },
+ "settings": {
+  "good_db": -15.0,
+  "ok_db": -10.0,
+  "z0": 50.0
+ }
+}

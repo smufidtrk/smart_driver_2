@@ -1,0 +1,7 @@
+silver_ant2_freespace  (2026-12-29 16:41:36)
+silver antenna 2 of 4 (for the 4 corners), free space, SOL cal slot 0
+range 700.0-1100.0 MHz, 201 points
+S11 minimum -32.1 dB at 1036.0 MHz
+  902 MHz: S11 -17.1 dB, VSWR 1.32
+  915 MHz: S11 -15.0 dB, VSWR 1.44
+  928 MHz: S11 -12.6 dB, VSWR 1.62

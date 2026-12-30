@@ -1,0 +1,74 @@
+[
+ {
+  "train": "right",
+  "test": "front",
+  "rule": 44.3,
+  "flat": 49.3,
+  "flat+orient-aug": 48.6,
+  "n": 70.0
+ },
+ {
+  "train": "up",
+  "test": "front",
+  "rule": 44.3,
+  "flat": 71.4,
+  "flat+orient-aug": 78.6,
+  "n": 70.0
+ },
+ {
+  "train": "right+up",
+  "test": "front",
+  "rule": 44.3,
+  "flat": 72.1,
+  "flat+orient-aug": 72.9,
+  "n": 70.0
+ },
+ {
+  "train": "front",
+  "test": "right",
+  "rule": 56.9,
+  "flat": 48.6,
+  "flat+orient-aug": 50.0,
+  "n": 72.0
+ },
+ {
+  "train": "up",
+  "test": "right",
+  "rule": 56.9,
+  "flat": 40.3,
+  "flat+orient-aug": 43.1,
+  "n": 72.0
+ },
+ {
+  "train": "front+up",
+  "test": "right",
+  "rule": 56.9,
+  "flat": 47.2,
+  "flat+orient-aug": 45.8,
+  "n": 72.0
+ },
+ {
+  "train": "front",
+  "test": "up",
+  "rule": 32.9,
+  "flat": 74.3,
+  "flat+orient-aug": 72.9,
+  "n": 70.0
+ },
+ {
+  "train": "right",
+  "test": "up",
+  "rule": 32.9,
+  "flat": 40.7,
+  "flat+orient-aug": 44.3,
+  "n": 70.0
+ },
+ {
+  "train": "front+right",
+  "test": "up",
+  "rule": 32.9,
+  "flat": 67.1,
+  "flat+orient-aug": 65.0,
+  "n": 70.0
+ }
+]

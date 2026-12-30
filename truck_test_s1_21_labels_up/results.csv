@@ -1,0 +1,6 @@
+name,session,power_dBm,started,result,linked,reads,weak_zircons
+S1_21dBm_run1,s1,21,2026-12-29 22:05:53,GOOD,18,22074,0
+S1_21dBm_run2,s1,21,2026-12-29 22:13:56,GOOD,18,18615,0
+S1_21dBm_run3,s1,21,2026-12-29 22:21:48,GOOD,18,22074,18
+S1_21dBm_run4,s1,21,2026-12-29 22:27:53,GOOD,18,23284,0
+S1_21dBm_run5,s1,21,2026-12-29 22:36:02,GOOD,18,19498,0

@@ -1,0 +1,10 @@
+NanoVNA-F V2 S11, green_freespace, 2026-12-30 11:45:08
+green free space
+straight
+average of 4 sweeps
+range 700.0-1100.0 MHz, 201 points
+band worst -16.5 dB, mean mismatch loss 0.07 dB, grade good
+deepest dip -43.9 dB at 934.0 MHz
+  902 MHz: S11 -16.9 dB, VSWR 1.34, Z 39.0+6.6j ohm
+  915 MHz: S11 -18.4 dB, VSWR 1.27, Z 45.4+10.5j ohm
+  928 MHz: S11 -26.5 dB, VSWR 1.10, Z 54.5+2.1j ohm

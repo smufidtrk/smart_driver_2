@@ -1,0 +1,7 @@
+silver_z3lib_mounted  (2026-12-29 15:19:19)
+zone 3 lib antenna as mounted on the truck, disconnected from Zircon, empty boxes left exactly as in the tests, SOL cal slot 0
+range 700.0-1100.0 MHz, 201 points
+S11 minimum -30.9 dB at 988.0 MHz
+  902 MHz: S11 -5.8 dB, VSWR 3.13
+  915 MHz: S11 -5.5 dB, VSWR 3.25
+  928 MHz: S11 -5.2 dB, VSWR 3.44

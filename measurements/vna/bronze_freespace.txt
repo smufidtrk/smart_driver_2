@@ -1,0 +1,7 @@
+bronze_freespace  (2026-12-29 15:07:01)
+bronze antenna, free space away from truck, port 1, SOL cal slot 0 at cable end, 700-1100 MHz
+range 700.0-1100.0 MHz, 201 points
+S11 minimum -24.2 dB at 1000.0 MHz
+  902 MHz: S11 -16.6 dB, VSWR 1.35
+  915 MHz: S11 -12.3 dB, VSWR 1.64
+  928 MHz: S11 -13.2 dB, VSWR 1.56

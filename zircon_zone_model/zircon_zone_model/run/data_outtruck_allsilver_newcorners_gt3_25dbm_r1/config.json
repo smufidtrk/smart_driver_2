@@ -1,0 +1,48 @@
+{
+ "title": "Outside truck, 4 new silver corners (ant1 z3, ant4 z2, ant3 z4, ant2 z5), boxes middle, labels up (assumed), sheet 3, 25 dBm S1, run 1",
+ "short": "data_outtruck_allsilver_newcorners_gt3_25dbm_r1",
+ "runs": 1,
+ "setA": {
+  "name": "aisle_corner",
+  "ports": [
+   1,
+   3,
+   5,
+   7
+  ]
+ },
+ "setB": {
+  "name": "lib",
+  "ports": [
+   2,
+   4,
+   6,
+   8
+  ]
+ },
+ "antenna_zone": {
+  "1": "NL",
+  "2": "NL",
+  "3": "L",
+  "4": "L",
+  "5": "R",
+  "6": "R",
+  "7": "NR",
+  "8": "NR"
+ },
+ "zones": [
+  "FL",
+  "NL",
+  "L",
+  "R",
+  "NR",
+  "FR"
+ ],
+ "with_antennas": [
+  "NL",
+  "L",
+  "R",
+  "NR"
+ ],
+ "photos": []
+}

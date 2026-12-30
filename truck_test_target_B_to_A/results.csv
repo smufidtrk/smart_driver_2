@@ -1,0 +1,8 @@
+name,session,power_dBm,started,result,linked,reads,weak_zircons
+S1_25dBm_run1,s1,25,2026-12-30 10:10:02,GOOD,18,17328,1
+S1_27dBm_run1,s1,27,2026-12-30 10:17:52,GOOD,18,14053,4
+S0_25dBm_run1,s0,25,2026-12-30 10:25:41,GOOD,18,11331,1
+S0_27dBm_run1,s0,27,2026-12-30 10:33:34,GOOD,18,10185,2
+split_25dBm_run1,split,25,2026-12-30 10:41:26,GOOD,18,10185,18
+split_27dBm_run1,split,27,2026-12-30 10:46:31,GOOD,18,12827,2
+split_25dBm_run1,split,25,2026-12-30 10:53:14,GOOD,18,14530,2

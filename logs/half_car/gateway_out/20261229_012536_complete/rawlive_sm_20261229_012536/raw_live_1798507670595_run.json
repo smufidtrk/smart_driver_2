@@ -1,0 +1,695 @@
+{
+  "bytes": 120825,
+  "car": 0,
+  "complete": false,
+  "down_s": 0,
+  "end_ms": 1798507843737,
+  "extended_s": 5,
+  "first_start_s": 3.8,
+  "format": "jsonl, gzip",
+  "kind": "sm run",
+  "late_start": [],
+  "link_wait_s": 8,
+  "links": [
+    {
+      "mac": "C6:89:5C:19:A7:FF",
+      "ts_ms": 1798507671293,
+      "up": true
+    },
+    {
+      "mac": "CD:D7:F3:60:76:20",
+      "ts_ms": 1798507671293,
+      "up": true
+    },
+    {
+      "mac": "CF:16:AA:4E:66:CD",
+      "ts_ms": 1798507671370,
+      "up": true
+    },
+    {
+      "mac": "D8:F0:9C:A0:F7:85",
+      "ts_ms": 1798507671397,
+      "up": true
+    },
+    {
+      "mac": "E2:97:F1:CE:DA:5C",
+      "ts_ms": 1798507671397,
+      "up": true
+    },
+    {
+      "mac": "F6:00:4D:3E:47:E3",
+      "ts_ms": 1798507671499,
+      "up": true
+    },
+    {
+      "mac": "C6:89:5C:19:A7:FF",
+      "ts_ms": 1798507671499,
+      "up": false
+    },
+    {
+      "mac": "E7:85:FC:D8:6C:A6",
+      "ts_ms": 1798507671517,
+      "up": true
+    },
+    {
+      "mac": "DD:AF:E4:BA:19:F1",
+      "ts_ms": 1798507671546,
+      "up": true
+    },
+    {
+      "mac": "CD:D7:F3:60:76:20",
+      "ts_ms": 1798507671546,
+      "up": false
+    },
+    {
+      "mac": "E2:97:F1:CE:DA:5C",
+      "ts_ms": 1798507671550,
+      "up": false
+    },
+    {
+      "mac": "F6:00:4D:3E:47:E3",
+      "ts_ms": 1798507671650,
+      "up": false
+    },
+    {
+      "mac": "FC:F8:B2:B1:19:FC",
+      "ts_ms": 1798507671650,
+      "up": true
+    },
+    {
+      "mac": "DD:AF:E4:BA:19:F1",
+      "ts_ms": 1798507671701,
+      "up": false
+    },
+    {
+      "mac": "D1:46:3C:90:0A:02",
+      "ts_ms": 1798507671773,
+      "up": true
+    },
+    {
+      "mac": "D6:65:3F:DF:00:18",
+      "ts_ms": 1798507671854,
+      "up": true
+    },
+    {
+      "mac": "C9:A6:2C:45:CD:DF",
+      "ts_ms": 1798507671880,
+      "up": true
+    },
+    {
+      "mac": "FC:F8:B2:B1:19:FC",
+      "ts_ms": 1798507671880,
+      "up": false
+    },
+    {
+      "mac": "D1:46:3C:90:0A:02",
+      "ts_ms": 1798507672011,
+      "up": false
+    },
+    {
+      "mac": "C9:A6:2C:45:CD:DF",
+      "ts_ms": 1798507672013,
+      "up": false
+    },
+    {
+      "mac": "C9:A6:2C:45:CD:DF",
+      "ts_ms": 1798507672058,
+      "up": true
+    },
+    {
+      "mac": "C8:CC:77:48:7A:92",
+      "ts_ms": 1798507672059,
+      "up": true
+    },
+    {
+      "mac": "C8:CC:77:48:7A:92",
+      "ts_ms": 1798507672216,
+      "up": false
+    },
+    {
+      "mac": "CD:D7:F3:60:76:20",
+      "ts_ms": 1798507672266,
+      "up": true
+    },
+    {
+      "mac": "CD:D7:F3:60:76:20",
+      "ts_ms": 1798507672427,
+      "up": false
+    },
+    {
+      "mac": "C5:39:7E:E5:21:F5",
+      "ts_ms": 1798507672430,
+      "up": true
+    },
+    {
+      "mac": "F6:00:4D:3E:47:E3",
+      "ts_ms": 1798507672521,
+      "up": true
+    },
+    {
+      "mac": "C8:CC:77:48:7A:92",
+      "ts_ms": 1798507672980,
+      "up": true
+    },
+    {
+      "mac": "DD:AF:E4:BA:19:F1",
+      "ts_ms": 1798507672980,
+      "up": true
+    },
+    {
+      "mac": "CD:D7:F3:60:76:20",
+      "ts_ms": 1798507672980,
+      "up": true
+    },
+    {
+      "mac": "FC:DE:CF:29:53:36",
+      "ts_ms": 1798507672980,
+      "up": true
+    },
+    {
+      "mac": "DD:AF:E4:BA:19:F1",
+      "ts_ms": 1798507672980,
+      "up": false
+    },
+    {
+      "mac": "D2:FE:ED:FF:6B:24",
+      "ts_ms": 1798507672980,
+      "up": true
+    },
+    {
+      "mac": "D2:FE:ED:FF:6B:24",
+      "ts_ms": 1798507672980,
+      "up": true
+    },
+    {
+      "mac": "FC:F8:B2:B1:19:FC",
+      "ts_ms": 1798507672980,
+      "up": true
+    },
+    {
+      "mac": "D2:FE:ED:FF:6B:24",
+      "ts_ms": 1798507673033,
+      "up": false
+    },
+    {
+      "mac": "C8:CC:77:48:7A:92",
+      "ts_ms": 1798507673133,
+      "up": true
+    },
+    {
+      "mac": "D8:F0:9C:A0:F7:85",
+      "ts_ms": 1798507673133,
+      "up": true
+    },
+    {
+      "mac": "C5:39:7E:E5:21:F5",
+      "ts_ms": 1798507673133,
+      "up": true
+    },
+    {
+      "mac": "E7:85:FC:D8:6C:A6",
+      "ts_ms": 1798507673133,
+      "up": true
+    },
+    {
+      "mac": "FC:DE:CF:29:53:36",
+      "ts_ms": 1798507673133,
+      "up": true
+    },
+    {
+      "mac": "D2:FE:ED:FF:6B:24",
+      "ts_ms": 1798507673133,
+      "up": true
+    },
+    {
+      "mac": "DD:AF:E4:BA:19:F1",
+      "ts_ms": 1798507673308,
+      "up": true
+    },
+    {
+      "mac": "C6:89:5C:19:A7:FF",
+      "ts_ms": 1798507673389,
+      "up": true
+    },
+    {
+      "mac": "F8:F0:FE:4F:4B:13",
+      "ts_ms": 1798507673901,
+      "up": true
+    },
+    {
+      "mac": "DE:E5:9D:A0:86:AF",
+      "ts_ms": 1798507673921,
+      "up": true
+    },
+    {
+      "mac": "D1:46:3C:90:0A:02",
+      "ts_ms": 1798507674569,
+      "up": true
+    },
+    {
+      "mac": "E2:97:F1:CE:DA:5C",
+      "ts_ms": 1798507674774,
+      "up": true
+    },
+    {
+      "mac": "C8:CC:77:48:7A:92",
+      "ts_ms": 1798507843960,
+      "up": false
+    },
+    {
+      "mac": "D2:FE:ED:FF:6B:24",
+      "ts_ms": 1798507843961,
+      "up": false
+    },
+    {
+      "mac": "C5:39:7E:E5:21:F5",
+      "ts_ms": 1798507843961,
+      "up": false
+    },
+    {
+      "mac": "D8:F0:9C:A0:F7:85",
+      "ts_ms": 1798507843961,
+      "up": false
+    },
+    {
+      "mac": "FC:DE:CF:29:53:36",
+      "ts_ms": 1798507844012,
+      "up": false
+    },
+    {
+      "mac": "D6:65:3F:DF:00:18",
+      "ts_ms": 1798507844061,
+      "up": false
+    },
+    {
+      "mac": "CD:D7:F3:60:76:20",
+      "ts_ms": 1798507844061,
+      "up": false
+    },
+    {
+      "mac": "FC:F8:B2:B1:19:FC",
+      "ts_ms": 1798507844061,
+      "up": false
+    },
+    {
+      "mac": "C9:A6:2C:45:CD:DF",
+      "ts_ms": 1798507844099,
+      "up": false
+    },
+    {
+      "mac": "C6:89:5C:19:A7:FF",
+      "ts_ms": 1798507844099,
+      "up": false
+    },
+    {
+      "mac": "F8:F0:FE:4F:4B:13",
+      "ts_ms": 1798507844099,
+      "up": false
+    },
+    {
+      "mac": "DE:E5:9D:A0:86:AF",
+      "ts_ms": 1798507844099,
+      "up": false
+    },
+    {
+      "mac": "F6:00:4D:3E:47:E3",
+      "ts_ms": 1798507844099,
+      "up": false
+    },
+    {
+      "mac": "DD:AF:E4:BA:19:F1",
+      "ts_ms": 1798507844099,
+      "up": false
+    },
+    {
+      "mac": "D1:46:3C:90:0A:02",
+      "ts_ms": 1798507844099,
+      "up": false
+    },
+    {
+      "mac": "E2:97:F1:CE:DA:5C",
+      "ts_ms": 1798507844099,
+      "up": false
+    },
+    {
+      "mac": "CF:16:AA:4E:66:CD",
+      "ts_ms": 1798507844118,
+      "up": false
+    },
+    {
+      "mac": "E7:85:FC:D8:6C:A6",
+      "ts_ms": 1798507844150,
+      "up": false
+    }
+  ],
+  "lost": "Sub-master health (2 min): sm run; listener up, sub-master up fw 0.4.10, BG24 A fw 0.3.4 links 0, BG24 B fw 0.3.4 links 0; reads 18230; lost: BG24 B rx overflow 1, BG24 B bad frames 1",
+  "no_read_gaps": [],
+  "no_read_s": 2,
+  "not_counted": "Zircon to BG24: a read carries no sequence number, so a read lost on Bluetooth can't be seen",
+  "reads": 18230,
+  "run_ts": "1798507670595",
+  "scan_ms": 1798507678600,
+  "scan_s": 165,
+  "secs": 160,
+  "settings": {
+    "antennas": "1-4",
+    "keep_s": 90,
+    "mode": 1,
+    "pattern": 0,
+    "q": 2,
+    "session": 1,
+    "txpwr": 25
+  },
+  "start_ms": 1798507670597,
+  "stop": "time",
+  "unlinked_s": 0,
+  "why_not": [
+    "lost on the way (see \"lost\")"
+  ],
+  "zircons": [
+    {
+      "bytes": 5464,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_C5-39-7E-E5-21-F5.jsonl.gz",
+      "first_ms": 1798507677195,
+      "in_box_json": true,
+      "last_ms": 1798507843703,
+      "link_up_ms": 1798507672430,
+      "mac": "C5:39:7E:E5:21:F5",
+      "no_read_s": 29,
+      "reads": 778,
+      "start_s": 3.9,
+      "zones": [
+        5,
+        6,
+        5,
+        6
+      ]
+    },
+    {
+      "bytes": 4753,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_C6-89-5C-19-A7-FF.jsonl.gz",
+      "first_ms": 1798507678005,
+      "in_box_json": true,
+      "last_ms": 1798507837391,
+      "link_up_ms": 1798507671293,
+      "mac": "C6:89:5C:19:A7:FF",
+      "no_read_s": 46,
+      "reads": 660,
+      "start_s": 3.8,
+      "zones": [
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "bytes": 8596,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_C8-CC-77-48-7A-92.jsonl.gz",
+      "first_ms": 1798507676927,
+      "in_box_json": true,
+      "last_ms": 1798507843790,
+      "link_up_ms": 1798507672059,
+      "mac": "C8:CC:77:48:7A:92",
+      "no_read_s": 22,
+      "reads": 1344,
+      "start_s": 4.0,
+      "zones": [
+        31,
+        32,
+        31,
+        32
+      ]
+    },
+    {
+      "bytes": 6893,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_C9-A6-2C-45-CD-DF.jsonl.gz",
+      "first_ms": 1798507675898,
+      "in_box_json": true,
+      "last_ms": 1798507843804,
+      "link_up_ms": 1798507671880,
+      "mac": "C9:A6:2C:45:CD:DF",
+      "no_read_s": 20,
+      "reads": 1034,
+      "start_s": 3.8,
+      "zones": [
+        35,
+        36,
+        35,
+        36
+      ]
+    },
+    {
+      "bytes": 7558,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_CD-D7-F3-60-76-20.jsonl.gz",
+      "first_ms": 1798507677969,
+      "in_box_json": true,
+      "last_ms": 1798507843392,
+      "link_up_ms": 1798507671293,
+      "mac": "CD:D7:F3:60:76:20",
+      "no_read_s": 44,
+      "reads": 1209,
+      "start_s": 3.8,
+      "zones": [
+        17,
+        18,
+        17,
+        18
+      ]
+    },
+    {
+      "bytes": 9406,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_CF-16-AA-4E-66-CD.jsonl.gz",
+      "first_ms": 1798507675357,
+      "in_box_json": true,
+      "last_ms": 1798507843746,
+      "link_up_ms": 1798507671370,
+      "mac": "CF:16:AA:4E:66:CD",
+      "no_read_s": 10,
+      "reads": 1387,
+      "start_s": 4.3,
+      "zones": [
+        9,
+        10,
+        9,
+        10
+      ]
+    },
+    {
+      "bytes": 2536,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_D1-46-3C-90-0A-02.jsonl.gz",
+      "first_ms": 1798507683534,
+      "in_box_json": true,
+      "last_ms": 1798507840325,
+      "link_up_ms": 1798507671773,
+      "mac": "D1:46:3C:90:0A:02",
+      "no_read_s": 91,
+      "reads": 315,
+      "start_s": 4.0,
+      "zones": [
+        27,
+        28,
+        27,
+        28
+      ]
+    },
+    {
+      "bytes": 7263,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_D2-FE-ED-FF-6B-24.jsonl.gz",
+      "first_ms": 1798507677077,
+      "in_box_json": true,
+      "last_ms": 1798507843608,
+      "link_up_ms": 1798507672980,
+      "mac": "D2:FE:ED:FF:6B:24",
+      "no_read_s": 20,
+      "reads": 1100,
+      "start_s": 3.9,
+      "zones": [
+        33,
+        34,
+        33,
+        34
+      ]
+    },
+    {
+      "bytes": 8127,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_D6-65-3F-DF-00-18.jsonl.gz",
+      "first_ms": 1798507675752,
+      "in_box_json": true,
+      "last_ms": 1798507843089,
+      "link_up_ms": 1798507671854,
+      "mac": "D6:65:3F:DF:00:18",
+      "no_read_s": 15,
+      "reads": 1292,
+      "start_s": 3.8,
+      "zones": [
+        23,
+        24,
+        23,
+        24
+      ]
+    },
+    {
+      "bytes": 9967,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_D8-F0-9C-A0-F7-85.jsonl.gz",
+      "first_ms": 1798507675493,
+      "in_box_json": true,
+      "last_ms": 1798507828018,
+      "link_up_ms": 1798507671397,
+      "mac": "D8:F0:9C:A0:F7:85",
+      "no_read_s": 27,
+      "reads": 1613,
+      "start_s": 3.9,
+      "zones": [
+        3,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "bytes": 6039,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_DD-AF-E4-BA-19-F1.jsonl.gz",
+      "first_ms": 1798507677139,
+      "in_box_json": true,
+      "last_ms": 1798507843746,
+      "link_up_ms": 1798507671546,
+      "mac": "DD:AF:E4:BA:19:F1",
+      "no_read_s": 57,
+      "reads": 957,
+      "start_s": 4.1,
+      "zones": [
+        30,
+        30,
+        29,
+        29
+      ]
+    },
+    {
+      "bytes": 9372,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_DE-E5-9D-A0-86-AF.jsonl.gz",
+      "first_ms": 1798507678566,
+      "in_box_json": true,
+      "last_ms": 1798507843805,
+      "link_up_ms": 1798507673921,
+      "mac": "DE:E5:9D:A0:86:AF",
+      "no_read_s": 11,
+      "reads": 1451,
+      "start_s": 4.1,
+      "zones": [
+        19,
+        20,
+        19,
+        20
+      ]
+    },
+    {
+      "bytes": 7543,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_E2-97-F1-CE-DA-5C.jsonl.gz",
+      "first_ms": 1798507683534,
+      "in_box_json": true,
+      "last_ms": 1798507843381,
+      "link_up_ms": 1798507671397,
+      "mac": "E2:97:F1:CE:DA:5C",
+      "no_read_s": 14,
+      "reads": 1119,
+      "start_s": 4.3,
+      "zones": [
+        21,
+        22,
+        21,
+        22
+      ]
+    },
+    {
+      "bytes": 8709,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_E7-85-FC-D8-6C-A6.jsonl.gz",
+      "first_ms": 1798507678719,
+      "in_box_json": true,
+      "last_ms": 1798507843608,
+      "link_up_ms": 1798507671517,
+      "mac": "E7:85:FC:D8:6C:A6",
+      "no_read_s": 12,
+      "reads": 1336,
+      "start_s": 3.9,
+      "zones": [
+        7,
+        8,
+        7,
+        8
+      ]
+    },
+    {
+      "bytes": 1360,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_F6-00-4D-3E-47-E3.jsonl.gz",
+      "first_ms": 1798507677139,
+      "in_box_json": true,
+      "last_ms": 1798507840934,
+      "link_up_ms": 1798507671499,
+      "mac": "F6:00:4D:3E:47:E3",
+      "no_read_s": 108,
+      "reads": 136,
+      "start_s": 3.8,
+      "zones": [
+        25,
+        26,
+        25,
+        26
+      ]
+    },
+    {
+      "bytes": 5034,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_F8-F0-FE-4F-4B-13.jsonl.gz",
+      "first_ms": 1798507678005,
+      "in_box_json": true,
+      "last_ms": 1798507843805,
+      "link_up_ms": 1798507673901,
+      "mac": "F8:F0:FE:4F:4B:13",
+      "no_read_s": 42,
+      "reads": 680,
+      "start_s": 3.9,
+      "zones": [
+        13,
+        14,
+        13,
+        14
+      ]
+    },
+    {
+      "bytes": 9051,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_FC-DE-CF-29-53-36.jsonl.gz",
+      "first_ms": 1798507678719,
+      "in_box_json": true,
+      "last_ms": 1798507843704,
+      "link_up_ms": 1798507672980,
+      "mac": "FC:DE:CF:29:53:36",
+      "no_read_s": 12,
+      "reads": 1399,
+      "start_s": 3.9,
+      "zones": [
+        11,
+        12,
+        11,
+        12
+      ]
+    },
+    {
+      "bytes": 3154,
+      "file": "/mnt/data/trkapp/smart_driver_raw_live/raw_live_1798507670595_FC-F8-B2-B1-19-FC.jsonl.gz",
+      "first_ms": 1798507676721,
+      "in_box_json": true,
+      "last_ms": 1798507842514,
+      "link_up_ms": 1798507671650,
+      "mac": "FC:F8:B2:B1:19:FC",
+      "no_read_s": 67,
+      "reads": 420,
+      "start_s": 3.9,
+      "zones": [
+        15,
+        16,
+        15,
+        16
+      ]
+    }
+  ]
+}

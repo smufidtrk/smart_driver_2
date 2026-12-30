@@ -1,0 +1,10 @@
+NanoVNA-F V2 S11, green_lib_mounted_4, 2026-12-30 11:48:00
+green mounted lib
+straight 60
+average of 4 sweeps
+range 700.0-1100.0 MHz, 201 points
+band worst -13.7 dB, mean mismatch loss 0.16 dB, grade ok
+deepest dip -26.5 dB at 872.0 MHz
+  902 MHz: S11 -14.7 dB, VSWR 1.45, Z 35.5+6.1j ohm
+  915 MHz: S11 -13.7 dB, VSWR 1.52, Z 42.7+18.0j ohm
+  928 MHz: S11 -17.4 dB, VSWR 1.31, Z 64.1+6.0j ohm

@@ -1,0 +1,7 @@
+silver_freespace  (2026-12-29 15:10:31)
+silver antenna, free space away from truck, port 1, SOL cal slot 0 at cable end, 700-1100 MHz
+range 700.0-1100.0 MHz, 201 points
+S11 minimum -23.5 dB at 1036.0 MHz
+  902 MHz: S11 -18.3 dB, VSWR 1.28
+  915 MHz: S11 -15.5 dB, VSWR 1.40
+  928 MHz: S11 -13.9 dB, VSWR 1.50

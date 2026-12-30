@@ -1,0 +1,7 @@
+bronze_freespace_uncal_501-1500  (2026-12-29 14:51:19)
+bronze antenna, free space away from truck, port 1, existing instrument calibration (unknown), 501-1500 MHz
+range 501.0-1500.0 MHz, 101 points
+S11 minimum -240.0 dB at 1100.4 MHz
+  902 MHz: S11 -23.2 dB, VSWR 1.15
+  915 MHz: S11 -15.4 dB, VSWR 1.41
+  928 MHz: S11 -15.3 dB, VSWR 1.42
